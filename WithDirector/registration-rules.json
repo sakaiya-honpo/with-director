@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "requiredCoverage": {
+    "checkedIn": "Bayer v02・ゲーム内 2028-07-14 のプレイ可能15リーグ＋必須のJ3",
+    "requiredLeagues": [
+      "Premier League",
+      "EFL Championship",
+      "EFL League One",
+      "EFL League Two",
+      "LaLiga",
+      "LaLiga 2",
+      "Bundesliga",
+      "2. Bundesliga",
+      "Serie A",
+      "Serie BKT",
+      "Ligue 1 McDonald's",
+      "Ligue 2 BKT",
+      "Ligue 3",
+      "J1 League",
+      "J2 League",
+      "J3 League"
+    ]
+  },
+  "competitions": [
+    {
+      "aliases": ["Bundesliga", "ブンデスリーガ", "ドイツ ブンデスリーガ", "2. Bundesliga", "2. ブンデスリーガ", "ブンデスリーガ2"],
+      "seasonStartYear": 2026,
+      "edition": "DFL LOS・LO 2026-04-21版",
+      "sources": [
+        { "article": "DFL Lizenzordnung Spieler § 5b", "url": "https://media.dfl.de/sites/2/2026/04/Lizenzordnung-Spieler-LOS-2026-04-21-Stand.pdf#page=12" },
+        { "article": "DFL Lizenzierungsordnung § 5 Nr. 4", "url": "https://media.dfl.de/sites/2/2026/04/Lizenzierungsordnung-LO-2026-04-21-Stand.pdf#page=16" }
+      ],
+      "checks": [
+        { "fmCode": 39, "label": "国内育成の最低人数", "standard": 8 },
+        { "fmCode": 38, "label": "クラブ育成の最低人数", "standard": 4 },
+        { "fmCode": 212, "label": "ドイツ国籍の最低人数", "standard": 12, "lowerException": 10 }
+      ],
+      "notes": [
+        "育成の基準は15〜21歳に3シーズンまたは36か月。条件を満たすクラブ育成の貸出選手を最大3人まで算入できる。",
+        "ドイツ国籍選手の原則12人は、年齢と貸出先の条件を満たす貸出が1人または2人ある場合に11人または10人。",
+        "FMの登録人数上限と登録締切はゲーム内のデータを確認する。"
+      ]
+    },
+    {
+      "aliases": ["Premier League", "English Premier League", "プレミアリーグ", "イングランド プレミアリーグ"],
+      "seasonStartYear": 2026,
+      "edition": "Premier League 2026/27公式登録リスト",
+      "sources": [
+        { "article": "Premier League公式登録リスト（登録枠、育成、U21の説明）", "url": "https://www.premierleague.com/en/news/4706139/see-all-the-202627-premier-league-squad-lists" }
+      ],
+      "checks": [
+        { "fmCode": 9, "label": "登録リストの上限", "standard": 25 }
+      ],
+      "notes": [
+        "ホームグロウンに該当しない選手は最大17人。ホームグロウンは21歳を迎えるシーズン終了までにFAまたはFAW加盟クラブで3シーズンまたは36か月の登録が要件。",
+        "2026/27は2007-01-01以降の生まれをU21枠とし、25人枠と別に登録する。"
+      ]
+    },
+    {
+      "aliases": [
+        "EFL Championship",
+        "Sky Bet Championship",
+        "チャンピオンシップ"
+      ],
+      "seasonStartYear": 2024,
+      "edition": "EFL 2024/25ハンドブック",
+      "sources": [
+        {
+          "article": "EFL Handbook, Reg. 44.9",
+          "url": "https://www.efl.com/documents/efl-handbook.pdf#page=124"
+        }
+      ],
+      "checks": [
+        {
+          "fmCode": 9,
+          "label": "登録リストの上限",
+          "standard": 25
+        },
+        {
+          "label": "ホームグロウンの最低人数",
+          "standard": 8
+        }
+      ],
+      "notes": [
+        "U21は原則登録リストの対象外。ただしチャンピオンシップへの期限付き移籍のU21は枠に入る。"
+      ]
+    },
+    {
+      "aliases": [
+        "EFL League One",
+        "Sky Bet League One",
+        "League One",
+        "EFL League Two",
+        "Sky Bet League Two",
+        "League Two",
+        "リーグ1",
+        "リーグ2"
+      ],
+      "seasonStartYear": 2024,
+      "edition": "EFL 2024/25ハンドブック",
+      "sources": [
+        {
+          "article": "EFL Handbook, Reg. 44.9",
+          "url": "https://www.efl.com/documents/efl-handbook.pdf#page=124"
+        }
+      ],
+      "checks": [
+        {
+          "fmCode": 9,
+          "label": "登録リストの上限",
+          "standard": 22
+        },
+        {
+          "label": "ホームグロウンの最低人数",
+          "standard": 8
+        }
+      ],
+      "notes": [
+        "U21とGKは登録リスト枠の対象外。"
+      ]
+    },
+    {
+      "aliases": [
+        "LaLiga",
+        "La Liga",
+        "LALIGA EA SPORTS",
+        "Primera División",
+        "ラ・リーガ"
+      ],
+      "seasonStartYear": 2026,
+      "edition": "RFEF 2026/27大会規則",
+      "sources": [
+        {
+          "article": "RFEF Circular 84, Art. 22",
+          "url": "https://rfef.es/sites/default/files/pdf/circulares/1._Circular_84_-_CNL_Primera_y_Segunda_Division___Anexo.pdf?cb=6df81e55#page=14"
+        }
+      ],
+      "checks": [
+        {
+          "fmCode": 9,
+          "label": "トップチームの登録上限",
+          "standard": 25
+        },
+        {
+          "label": "非EU等の所属枠",
+          "standard": 3
+        }
+      ],
+      "notes": [
+        "協定国の扱いは国籍と適用協定を確認する。"
+      ]
+    },
+    {
+      "aliases": [
+        "LaLiga 2",
+        "La Liga 2",
+        "LALIGA HYPERMOTION",
+        "Segunda División",
+        "ラ・リーガ2"
+      ],
+      "seasonStartYear": 2026,
+      "edition": "RFEF 2026/27大会規則",
+      "sources": [
+        {
+          "article": "RFEF Circular 84, Art. 22",
+          "url": "https://rfef.es/sites/default/files/pdf/circulares/1._Circular_84_-_CNL_Primera_y_Segunda_Division___Anexo.pdf?cb=6df81e55#page=14"
+        }
+      ],
+      "checks": [
+        {
+          "fmCode": 9,
+          "label": "トップチームの登録上限",
+          "standard": 25
+        },
+        {
+          "label": "非EU等の所属枠",
+          "standard": 2
+        }
+      ],
+      "notes": [
+        "協定国の扱いは国籍と適用協定を確認する。"
+      ]
+    },
+    {
+      "aliases": [
+        "Serie A",
+        "Serie A Enilive",
+        "セリエA"
+      ],
+      "seasonStartYear": 2026,
+      "edition": "FIGC 245/A（2026-05-26承認）",
+      "sources": [
+        {
+          "article": "FIGC Comunicato Ufficiale 245/A, Allegato A",
+          "url": "https://files.figc.it/version/c%3AZmQ5Yzc3MGItNDE1Ni00%3AYzdmYmQ0YjItMDY4MS00/245%20-%20Modifica%20disposizioni%20in%20materia%20di%20Tetto%20alle%20Rose.pdf#page=2"
+        }
+      ],
+      "checks": [
+        {
+          "fmCode": 9,
+          "label": "登録リストの上限",
+          "standard": 25
+        },
+        {
+          "label": "クラブ育成枠",
+          "standard": 4
+        },
+        {
+          "label": "イタリア国内育成枠",
+          "standard": 4
+        }
+      ],
+      "notes": [
+        "シーズン開始年の12月31日に23歳未満の選手は追加起用可。育成期間の条件は出典を参照。"
+      ]
+    },
+    {
+      "aliases": [
+        "Serie B",
+        "Serie BKT",
+        "セリエB"
+      ],
+      "seasonStartYear": 2028,
+      "edition": "FMの大会ルール 2028/29",
+      "sources": [
+        {
+          "article": "FM Serie BKT → 紹介 → ルール → 今シーズン → メンバー登録"
+        }
+      ],
+      "checks": [
+        {
+          "fmCode": 9,
+          "label": "出場登録の全体上限",
+          "standard": 99
+        },
+        {
+          "label": "23歳以上の登録上限",
+          "standard": 20
+        },
+        {
+          "label": "クラブアイコン選手を除いた23歳以上の上限",
+          "standard": 18
+        }
+      ],
+      "notes": [
+        "FMの同セーブでは2005-01-01より前の生まれが23歳以上枠。クラブアイコンはクラブ在籍4シーズン以上と表示。",
+        "FMの当該画面で、23歳未満は自動的に試合出場資格を得ると表示。"
+      ],
+      "fmObservedIn": "検証用セーブ（レバークーゼン）・ゲーム内 2028-07-14"
+    },
+    {
+      "aliases": [
+        "Ligue 1",
+        "Ligue 1 McDonald's",
+        "リーグ・アン",
+        "リーグアン"
+      ],
+      "seasonStartYear": 2026,
+      "edition": "フランス 2026/27プロ規約",
+      "sources": [
+        {
+          "article": "Charte du football professionnel, Art. 553・556",
+          "url": "https://www.unfp.org/wp-content/uploads/2026/08/CHARTE-2627.pdf#page=69"
+        }
+      ],
+      "checks": [
+        {
+          "label": "EU・EEA・協定国の対象外選手の契約上限",
+          "standard": 4
+        },
+        {
+          "label": "同対象選手の試合登録上限",
+          "standard": 4
+        }
+      ],
+      "notes": [
+        "期限付き移籍や協定の適用は個別確認。"
+      ]
+    },
+    {
+      "aliases": [
+        "Ligue 2",
+        "Ligue 2 BKT",
+        "リーグ・ドゥ",
+        "リーグドゥ"
+      ],
+      "seasonStartYear": 2026,
+      "edition": "フランス 2026/27プロ規約",
+      "sources": [
+        {
+          "article": "Charte du football professionnel, Art. 553・556",
+          "url": "https://www.unfp.org/wp-content/uploads/2026/08/CHARTE-2627.pdf#page=69"
+        }
+      ],
+      "checks": [
+        {
+          "label": "EU・EEA・協定国の対象外選手の契約上限",
+          "standard": 2
+        },
+        {
+          "label": "同対象選手の試合登録上限",
+          "standard": 2
+        }
+      ],
+      "notes": [
+        "降格したクラブには既存契約の有効期間に関する例外がある。"
+      ]
+    },
+    {
+      "aliases": [
+        "Ligue 3",
+        "Ligue 3 Betclic"
+      ],
+      "seasonStartYear": 2026,
+      "edition": "FFF Ligue 3 2026/27規約",
+      "sources": [
+        {
+          "article": "FFF Règlement administratif de la Ligue 3, Art. 50.1",
+          "url": "https://media.fff.fr/uploads/documents/partie-3-reglement-administratif-de-la-l3.pdf#page=11"
+        }
+      ],
+      "checks": [
+        {
+          "label": "EU・EEA・協定国の対象外選手の契約上限",
+          "standard": 2
+        },
+        {
+          "label": "同対象選手の試合登録上限",
+          "standard": 2
+        },
+        {
+          "label": "フルタイムのプロ契約最低人数",
+          "standard": 16
+        }
+      ],
+      "notes": [
+        "2026/27のプロ契約人数は上限なし。昇格初年度はフルタイム契約最低11人。"
+      ]
+    },
+    {
+      "aliases": [
+        "Ligue 3",
+        "Ligue 3 Betclic"
+      ],
+      "seasonStartYear": 2027,
+      "edition": "FFF Ligue 3 2027/28規約",
+      "sources": [
+        {
+          "article": "FFF Règlement administratif de la Ligue 3, Art. 50.2",
+          "url": "https://media.fff.fr/uploads/documents/partie-3-reglement-administratif-de-la-l3.pdf#page=12"
+        }
+      ],
+      "checks": [
+        {
+          "label": "リーグ3のプロ契約上限",
+          "standard": 20
+        },
+        {
+          "label": "EU・EEA・協定国の対象外選手の契約上限",
+          "standard": 2
+        },
+        {
+          "label": "同対象選手の試合登録上限",
+          "standard": 2
+        }
+      ],
+      "notes": [
+        "プロ契約の上限に年齢・地域での育成・降格時の既存契約に関する例外がある。"
+      ]
+    },
+    {
+      "aliases": [
+        "J1 League",
+        "Meiji Yasuda J1 League",
+        "J1",
+        "Ｊ１",
+        "明治安田Ｊ１リーグ"
+      ],
+      "seasonStartYear": 2026,
+      "edition": "Jリーグ 2026/27大会概要",
+      "sources": [
+        {
+          "article": "Jリーグ J1 大会概要",
+          "url": "https://www.jleague.jp/outline/j1/"
+        },
+        {
+          "article": "Jリーグ 2026/27ホームグロウン制度",
+          "url": "https://aboutj.jleague.jp/corporate/pressrelease/article/15797"
+        },
+        {
+          "article": "Jリーグ 外国籍選手と提携国枠",
+          "url": "https://www.jleague.jp/corporate/about_competitions/information/"
+        }
+      ],
+      "checks": [
+        {
+          "label": "試合エントリー人数の上限",
+          "standard": 20
+        },
+        {
+          "label": "試合エントリーの外国籍枠",
+          "standard": 5
+        },
+        {
+          "label": "ホームグロウン登録の推奨人数",
+          "standard": 4
+        }
+      ],
+      "notes": [
+        "外国籍枠は試合エントリーに適用。別途定める提携国の選手はその枠から除外。",
+        "ホームグロウンは2026/27の推奨人数。"
+      ]
+    },
+    {
+      "aliases": [
+        "J2 League",
+        "Meiji Yasuda J2 League",
+        "J2",
+        "Ｊ２",
+        "明治安田Ｊ２リーグ"
+      ],
+      "seasonStartYear": 2026,
+      "edition": "Jリーグ 2026/27大会概要",
+      "sources": [
+        {
+          "article": "Jリーグ J2 大会概要",
+          "url": "https://www.jleague.jp/outline/j2/"
+        },
+        {
+          "article": "Jリーグ 2026/27ホームグロウン制度",
+          "url": "https://aboutj.jleague.jp/corporate/pressrelease/article/15797"
+        },
+        {
+          "article": "Jリーグ 外国籍選手と提携国枠",
+          "url": "https://www.jleague.jp/corporate/about_competitions/information/"
+        }
+      ],
+      "checks": [
+        {
+          "label": "試合エントリー人数の上限",
+          "standard": 20
+        },
+        {
+          "label": "試合エントリーの外国籍枠",
+          "standard": 4
+        },
+        {
+          "label": "ホームグロウン登録の推奨人数",
+          "standard": 2
+        }
+      ],
+      "notes": [
+        "外国籍枠は試合エントリーに適用。別途定める提携国の選手はその枠から除外。",
+        "ホームグロウンは2026/27の推奨人数。"
+      ]
+    },
+    {
+      "aliases": [
+        "J3 League",
+        "Meiji Yasuda J3 League",
+        "J3",
+        "Ｊ３",
+        "明治安田Ｊ３リーグ"
+      ],
+      "seasonStartYear": 2026,
+      "edition": "Jリーグ 2026/27大会概要",
+      "sources": [
+        {
+          "article": "Jリーグ J3 大会概要",
+          "url": "https://www.jleague.jp/outline/j3/"
+        },
+        {
+          "article": "Jリーグ 2026/27ホームグロウン制度",
+          "url": "https://aboutj.jleague.jp/corporate/pressrelease/article/15797"
+        },
+        {
+          "article": "Jリーグ 外国籍選手と提携国枠",
+          "url": "https://www.jleague.jp/corporate/about_competitions/information/"
+        }
+      ],
+      "checks": [
+        {
+          "label": "試合エントリー人数の上限",
+          "standard": 20
+        },
+        {
+          "label": "試合エントリーの外国籍枠",
+          "standard": 4
+        },
+        {
+          "label": "ホームグロウン登録の推奨人数",
+          "standard": 1
+        }
+      ],
+      "notes": [
+        "外国籍枠は試合エントリーに適用。別途定める提携国の選手はその枠から除外。",
+        "ホームグロウンは2026/27の推奨人数。"
+      ]
+    },
+    {
+      "aliases": ["UEFA Champions League", "Champions League", "UEFAチャンピオンズリーグ", "チャンピオンズリーグ", "UEFA Europa League", "Europa League", "UEFAヨーロッパリーグ", "ヨーロッパリーグ", "UEFA Conference League", "Conference League", "UEFAカンファレンスリーグ", "カンファレンスリーグ"],
+      "seasonStartYear": 2026,
+      "edition": "UEFA 2026/27大会規則",
+      "sources": [
+        { "article": "UEFA Champions League Art. 31", "url": "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-31-Player-lists-Online" },
+        { "article": "UEFA Europa League Art. 31", "url": "https://documents.uefa.com/r/Regulations-of-the-UEFA-Europa-League-2026/27/Article-31-Player-lists-Online" },
+        { "article": "UEFA Conference League Art. 31", "url": "https://documents.uefa.com/r/Regulations-of-the-UEFA-Conference-League-2026/27/Article-31-Player-lists-Online" }
+      ],
+      "checks": [
+        { "fmCode": 9, "label": "リストAの上限", "standard": 25, "lowerException": 17 }
+      ],
+      "notes": [
+        "リストAは25人まで。国内育成8枠のうち協会育成は最大4枠。該当する育成選手が不足した人数だけ上限を減らす。",
+        "GKはリストAに最低2人、AとBを合わせて最低3人。",
+        "2026/27のリストBは2005-01-01以降の生まれが対象。原則、15歳以降に連続2年の出場資格、または同協会内への最長1年の貸出1回を含む連続3年。16歳には直前2年の継続登録条件もある。",
+        "締切・追加登録の例外は大会の各段階と日付に依存する。FMの対象シーズンと受付状態を確認する。"
+      ]
+    }
+  ]
+}

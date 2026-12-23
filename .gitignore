@@ -1,0 +1,9 @@
+bin/
+obj/
+dist/
+*.user
+.vs/
+# unused or for one computer only
+/DirectorJP.InputHost/
+/WithDirector/DeployResident.ps1
+/q.json

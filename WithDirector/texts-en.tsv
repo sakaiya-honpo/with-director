@@ -1,0 +1,2774 @@
+{0}の先発補強費を確認待ち	waiting for the cost of the starting {0}
+£{0}＝FMの週給の余地£{1}{2}（提示中は引かない。同じ枠の候補は1人が合意したら残りを撤回）	£{0} = FM's wage room £{1}{2} (offers on the table are not deducted; one signing per slot, the rest are withdrawn once one agrees)
+＋退団する{0}の£{1}	 + £{1} from the departing {0}
+£{0}＝FMの週給の余地£{1}−合意済みで未契約の週給£{2}	£{0} = FM's wage room £{1} − agreed but unsigned wages £{2}
+総保有コストの上限設定を確認する。	Check the limit for the total cost of ownership.
+今回の総保有コストを確認できない。	The total cost of this deal cannot be confirmed.
+進行中の案件に総保有コスト未確認のものがある。	A deal in progress has an unconfirmed total cost.
+総保有コスト：進行中£{0}＋今回£{1}が上限£{2}を超える。	Total cost: £{0} in progress + £{1} for this deal exceeds the limit of £{2}.
+代理人の回答の保存分：	Saved agent replies: 
+移籍期間を読めない間はオファーを出さない	No offers while the transfer window cannot be read
+次の移籍期間（{0}〜）に向けて{1}からオファーを出す	Offers start {1} ahead of the next transfer window (from {0})
+次の移籍期間（{0}〜）の{1}日前から照会する	Enquiries start {1} days before the next transfer window (from {0})
+移籍期間を読めない間は照会しない	No enquiries while the transfer window cannot be read
+代理人照会の記録：	Agent enquiry records: 
+役員会の方針なし	No board policy
+役員会の方針：{0}	Board policy: {0}
+移籍・契約に関わる目標なし	No objectives concerning transfers or contracts
+{0} → 獲得は{1}歳まで{2}	{0} → signings up to age {1}{2}
+（守る線）	 (hard line)
+（減点）	 (marked down)
+{0} → {1}歳以下を加点	{0} → bonus for players aged {1} or under
+{0} → 再販価値を重く見る	{0} → resale value weighs heavily
+{0} → 契約は{1}年まで	{0} → contracts up to {1} years
+{0} → 若い選手には{1}年	{0} → {1} years for young players
+契約期間が役員会の上限（{0}）を超える	contract length exceeds the board's limit ({0})
+英語	English
+{0}の知識がない	does not speak {0}
+性格 {0}	Personality: {0}
+役員会の方針を読めない。読めるまで獲得の送信を止める。	The board's policy cannot be read. Signings are on hold until it can.
+延長	Renew
+延長（許可待ち）	Renew (needs permission)
+売却	Sell
+満了で放出	Release at expiry
+様子見	Monitor
+満了1年以内	Within 1 year of expiry
+満了6か月以内	Within 6 months of expiry
+契約の期限	Contract expiry
+積極売却	Actively sell
+売却推奨	Sale recommended
+{0}で延長しない：移籍金を得られるうちに売る	no renewal at {0}: sell while there is still a fee
+SDの判断：{0}	DoF's decision: {0}
+延長評価を確認中	renewal assessment pending
+{0}。自チーム画面の「許可する」で交渉を始める	{0}. Press "Allow" on the My Team page to start talks
+監督の延長許可で延長する{0}	Renew with the manager's permission{0}
+。SDの見立て：{0}	. DoF's view: {0}
+{0}。交渉はまだまとまっていない。引き続き3か月に1回交渉する	{0}. No agreement yet; talks continue every 3 months
+{0}。許可済み、3か月に1回交渉する	{0}. Permitted; talks every 3 months
+{0}。プランナーと負傷状況から必要なGKとして残す	{0}. Kept as a needed goalkeeper, given the planner and injuries
+{0}。監督が売却不可に指定しているため満了まで残す	{0}. Kept until expiry because the manager marked him not for sale
+{0}。移籍金を得る最後の機会、安くても売る	{0}. Last chance for a fee: sell even at a low price
+{0}。今の移籍期間で売る	{0}. Sell in the current window
+{0}。次の移籍期間（{1}から）で売る	{0}. Sell in the next window (from {1})
+{0}。移籍期間を確認して売る	{0}. Sell once the window is confirmed
+{0}。満了までに移籍期間がない	{0}. No transfer window before expiry
+{0}。満了6か月前に延長か放出を決める	{0}. Decide on renewal or release 6 months before expiry
+契約の期限：満了1年以内の選手はいない	Contract expiry: nobody within 1 year of expiry
+契約の期限：満了1年以内{0}人（{1}）	Contract expiry: {0} within 1 year of expiry ({1})
+出場機会の要望なし	No playing time request
+出場機会の要望なし（SDは一番手として獲得）	No playing time request (DoF signs him as first choice)
+出場機会の要望なし（SDは控えGKとして獲得）	No playing time request (DoF signs him as backup goalkeeper)
+ユース育成として承認	Approved as a youth prospect
+ローテーション	Rotation
+バックアッパー	Backup
+カップ戦のゴールキーパー	Cup Goalkeeper
+カップ戦要員ゴールキーパー	Cup Goalkeeper
+国内カップ戦要員ゴールキーパー	Domestic Cup Goalkeeper
+控えゴールキーパー	Backup Goalkeeper
+バックアップ	Backup
+スーパーサブ	Impact Sub
+当落線上の選手	Fringe Player
+緊急時の控え	Emergency Backup
+重要な選手	Important Player
+先発レギュラー	Regular Starter
+正ゴールキーパー	First-Choice Goalkeeper
+最上位として承認：	Approved as top rank: 
+控えGKの起用条件：	Backup goalkeeper's playing time: 
+予備交渉の起用条件・約束を確認済み	Playing time and promises in pre-contract talks confirmed
+予備交渉の操作：{0} ／ 起用候補：{1}{2}    契約下書き：週給 {3}、満了 {4}、操作 {5} ／ 条項：{6}	Pre-contract actions: {0} / Playing time options: {1}{2}    Contract draft: wage {3}, expiry {4}, actions {5} / Clauses: {6}
+FMの予備交渉で起用区分を取得できない。	The playing time cannot be read from FM's pre-contract talks.
+予備交渉の起用区分「{0}」が代理人確認時の条件「{1}」と合わない。	The pre-contract playing time "{0}" does not match the agent's earlier condition "{1}".
+未取得	not read
+起用区分「{0}」。{1}	Playing time "{0}". {1}
+次回売却時の支払い率を確認できない。	The percentage of the next sale cannot be confirmed.
+条項の費用を見積もれない（週給未確認）：{0}。	The cost of the clauses cannot be estimated (wage unknown): {0}.
+条項の金額を確認待ち：{0}。	Waiting for the amount of the clauses: {0}.
+名称未確認	name unknown
+解除条項の手取りがクラブ間で合意した移籍金を下回る。	The release clause would bring in less than the fee agreed between the clubs.
+FMの起用区分の選択肢に、代理人確認時の条件「{0}」に合うものがない。	FM's playing time options contain nothing that matches the agent's condition "{0}".
+現在の獲得案件の契約段階を確認できない。	The contract stage of this signing cannot be confirmed.
+起用区分「{0}」を選んだがFMに反映されない（現在「{1}」）。	Playing time "{0}" was chosen but FM did not take it (now "{1}").
+獲得契約：{0}：起用区分「{1}」を「{2}」にした{3}	Signing contract: {0}: playing time changed from "{1}" to "{2}"{3}
+（FMの推奨で、代理人の条件に合う）。	 (FM's suggestion, matches the agent's condition).
+（代理人の条件「{0}」に合う区分）。	 (the option matching the agent's condition "{0}").
+代理人が起用区分「{0}」で返答した（SDの条件 {1}）	the agent answered with the playing time "{0}" (DoF's condition: {1})
+{0}。日付を確認できない	{0}. The date cannot be confirmed
+{0}。今日は提案し直し済み（{1}回目）	{0}. Already proposed again today (attempt {1})
+獲得契約：{0}：{1}。{2}回同じ返答、{3}ので選手の要求を受け入れる	Signing contract: {0}: {1}. Same answer {2} times, and {3}, so the player's demand is accepted
+{0}。{1}回目なので交渉を終えるが、FMに交渉中止の操作がない	{0}. Talks should end after attempt {1}, but FM offers no way to break them off
+{0}。交渉中止の前に案件を確認できない	{0}. The deal cannot be confirmed before breaking off talks
+{0}。{1}回同じ返答で、スター候補でも一番手以上でもないので交渉を中止（破断）。FMの結果を照合待ち	{0}. Same answer {1} times, and he is neither a star candidate nor better than the first choice: talks broken off. Waiting for FM's result
+{0}。交渉中止の送信結果を照合待ち	{0}. Waiting for the result of breaking off talks
+{0}。提案し直せない：{1}	{0}. Cannot propose again: {1}
+{0}。FMに提案し直す操作がない（{1}回目、{2}回を超えたら判断）	{0}. FM offers no way to propose again (attempt {1}; decision after {2})
+{0}。提案し直す前に案件を確認できない	{0}. The deal cannot be confirmed before proposing again
+{0}。提案し直した結果を照合待ち	{0}. Waiting for the result of the new proposal
+{0}。起用区分「{1}」で提案し直した（{2}回目、{3}回を超えたらスター候補などのみ受け入れ、他は交渉中止）	{0}. Proposed again with playing time "{1}" (attempt {2}; after {3} only star candidates and similar are accepted, other talks are broken off)
+スター選手候補（SDの評価でチーム最上位）な	he is a star candidate (best in the squad by the DoF's rating)
+SDの評価で今の一番手より上な	he is rated above the current first choice
+予備交渉の編集可否と約束を確認待ち。	Waiting to confirm promises and whether the pre-contract talks can be edited.
+起用条件が合わず交渉中止。FMの結果を照合待ち。	Talks broken off over playing time. Waiting for FM's result.
+予備交渉の提案済み。代理人の返答・新しい条件を確認待ち。	Pre-contract terms proposed. Waiting for the agent's reply or new terms.
+獲得契約：{0}：代理人が起用区分「{1}」のみを求めた。{2}ので選手の要求を受け入れる	Signing contract: {0}: the agent insists on the playing time "{1}". {2}, so the player's demand is accepted
+代理人の起用条件「{0}」がSDの条件と合わない。FMで交渉中止を確認待ち。	The agent's playing time "{0}" does not match the DoF's condition. Waiting to confirm the end of talks in FM.
+代理人が起用区分「{0}」のみを求めたため交渉を中止。FMの結果を照合待ち。	Talks broken off because the agent insists on the playing time "{0}". Waiting for FM's result.
+交渉中止の送信結果を照合待ち。	Waiting for the result of breaking off talks.
+予備交渉の提案前に案件を確認できない。	The deal cannot be confirmed before the pre-contract proposal.
+予備交渉の提案条件が変わった。再評価待ち。	The pre-contract terms have changed. Waiting for a new assessment.
+予備交渉の送信記録を保存できない。	The pre-contract record cannot be saved.
+予備交渉を提案した結果を照合待ち。	Waiting for the result of the pre-contract proposal.
+獲得契約：{0}：予備交渉の条件を提案。	Signing contract: {0}: pre-contract terms proposed.
+ほかの契約交渉中。	Another contract is being negotiated.
+スター選手として現在のチーム最上位になる根拠を再確認できない。提示は保留。	The grounds for Star Player status (best in the squad) cannot be confirmed again. Offer on hold.
+獲得の自動対応を確認できない。	The automatic handling of this signing cannot be confirmed.
+年齢を取得できないため役員会の契約期間上限を確認待ち。	Age unknown: waiting to confirm the board's limit on contract length.
+契約期間・週給・費用・条項を読み取れない。再確認待ち。	Contract length, wage, costs or clauses cannot be read. Waiting to check again.
+契約の週給 £{0}がSDの上限 £{1}を超える。	The contract wage £{0} exceeds the DoF's limit £{1}.
+代理人がSDの週給の上限では合意しない。	The agent does not agree at the DoF's wage limit.
+{0}契約で合意できないのは{1}回目、{2}回を超えたら交渉中止	{0} No contract agreed (attempt {1}; talks end after {2})
+{0}{1}回合意できないので、次に交渉中止の操作が出た時に終える	{0} No agreement after {1} attempts, so talks end as soon as FM offers a way to end them
+契約条件で{0}回合意できないので、次に交渉中止の操作が出た時に終える	No agreement on the contract after {0} attempts, so talks end as soon as FM offers a way to end them
+契約条件で{0}回合意できず、交渉を中止。FMの結果を照合待ち	No agreement on the contract after {0} attempts: talks broken off. Waiting for FM's result
+契約条件が合わない。交渉中止の前に案件を確認できない	The contract terms do not fit. The deal cannot be confirmed before ending the talks
+契約条件が合わず、FMで交渉の終了を確認	The contract terms did not fit, and FM confirms the end of the talks
+契約を含む総保有コスト £{0}（移籍金 £{1}、固定 £{2}、条項 £{3}）が提示時の見積もり £{4}の許容額 £{5} を超える。 FMの条項：{6}。	Total cost including the contract £{0} (fee £{1}, fixed £{2}, clauses £{3}) exceeds the allowance £{5} on the estimate £{4} at the time of the offer. FM clauses: {6}.
+金額未確認	amount unknown
+現在の財政・週給枠では提示できない。	Not affordable within the current finances and wage room.
+契約内容が変わった。再評価待ち。	The contract terms have changed. Waiting for a new assessment.
+正式オファーの送信条件または保存を確認できない。	The conditions for the formal offer, or its record, cannot be confirmed.
+正式オファーの送信結果を照合待ち。	Waiting for the result of the formal offer.
+正式オファーを送信。週給 {0}、本人の返答待ち。	Formal offer sent. Wage {0}, waiting for the player's reply.
+獲得契約：{0}：{1}	Signing contract: {0}: {1}
+代理人がいない（FMに照会の手段がない）	no agent (FM offers no way to enquire)
+FMの選手参照を照合できない	FM's player reference cannot be matched
+FMの選手と監督を同じロードで照合できない	FM's player and manager cannot be matched in the same load
+スカッド能力評価を再取得中	squad ability ratings are being read again
+代理人の拒否（{0}）から{1}日{2}。聞き直す	{1} days since the agent refused ({0}){2}. Asking again
+。FMでは本人が新契約を希望・約束あり	. In FM the player wants a new contract or was promised one
+この移籍期間は照会済み。次の移籍期間まで再照会しない	already asked in this window. No further enquiry until the next one
+FMの代理人参照を照合できない	FM's agent reference cannot be matched
+FMの代理人会話を開けない	FM's agent conversation does not open
+FMに有効な代理人の照会ボタンがない	FM has no active button to ask the agent
+代理人照会の記録を保存できないため送らない	not sent because the enquiry record cannot be saved
+常駐版からFMへ代理人照会を送れなかった	the app could not send the agent enquiry to FM
+代理人への照会は送信済み。FMの返答記録を読めない	the agent enquiry was sent. FM's record of the reply cannot be read
+延長交渉へ（編成方針と週給の範囲が合う）	On to renewal talks (squad plan and wage range fit)
+。監督の延長許可があるので、上限は役割の週給の帯の上限まで	. With the manager's permission the limit is the top of the wage band for his role
+見送り（代理人は延長の意思なしと回答{0}。FMでは本人が新契約を希望・約束あり。{1}日後に聞き直す）	Pass (the agent says he does not want to renew{0}. In FM the player wants a new contract or was promised one. Asking again in {1} days)
+見送り（本人に延長の意思がない）	Pass (the player does not want to renew)
+見送り（移籍リスト入り、または本人が退団希望）	Pass (transfer listed, or the player wants to leave)
+見送り（{0}）	Pass ({0})
+ERROR 希望週給と現契約の週給を比較できない。未提示。	ERROR The requested wage cannot be compared with the current one. No offer made.
+ERROR 給与予算またはFFPの制約。未提示。	ERROR Limited by the wage budget or FFP. No offer made.
+見送り（希望週給の下限 £{0} がSDの週給上限 £{1} を超える。{2}、給与予算の余地£{3}{4}）	Pass (the lowest wage he accepts, £{0}, exceeds the DoF's limit £{1}. {2}, wage budget room £{3}{4})
+現週給£{0}	current wage £{0}
+ERROR 希望期間が短期延長の方針を超える。未提示。	ERROR The requested length exceeds the short-renewal policy. No offer made.
+ERROR 未提示（希望期間が{0}）	ERROR No offer made (requested length {0})
+契約期間が	The contract length 
+見送り（出場時間の約束を求めるが、来季以降の編成計画にない）	Pass (he wants a playing time promise but is not in the squad plan beyond this season)
+出場時間の約束：来季1番手・主力として応じる	Playing time promise: accepted as next season's first choice or key player
+出場時間の約束：計画内の控え。今の役割までで交渉	Playing time promise: backup in the plan. Negotiable up to his current role
+出場時間の約束：編成計画の外だが監督の延長許可あり。今の役割までで交渉	Playing time promise: outside the plan but the manager permits the renewal. Negotiable up to his current role
+代理人への一括確認は実行中。	The agents are already being contacted.
+FMのセーブを確認できない。	FM's save cannot be confirmed.
+{0}  本人の状況（FM）：{1}	{0}  Player's situation (FM): {1}
+  代理人：{0}	  Agent: {0}
+{0}  ERROR 交渉前の給与予算またはFFPの制約。未提示。	{0}  ERROR Wage budget or FFP limits before talks. No offer made.
+正式提示済み・本人返答待ち	Formally offered, waiting for the player
+延長成立	Renewed
+中断	Interrupted
+確認の途中でFMの日付かセーブが変わったため中断。次の日に続ける。	Interrupted because FM's date or save changed during the check. Continues the next day.
+ERROR 代理人の回答を取得できない。未提示。	ERROR The agent's reply cannot be read. No offer made.
+ERROR 現契約の週給・満了日を確認できない。未提示。	ERROR The current wage and expiry cannot be confirmed. No offer made.
+{0}（現満了 {1} → 提示 {2}、週給 {3}）	{0} (current expiry {1} → offered {2}, wage {3})
+ERROR（FM読取失敗）	ERROR (FM read failed)
+ERROR（提示消失・延長未確認）	ERROR (offer gone, renewal not confirmed)
+中断・次の日に再開	Interrupted, resumes the next day
+ERROR（直近の交渉）	ERROR (latest talks)
+本人拒否。間隔をあけて聞き直す	Refused by the player. Asking again after a while
+旧記録・FM未照合	Old record, not matched with FM
+ERROR（提示期間を要確認）	ERROR (check the offered length)
+許可なし	Not permitted
+未提示・交渉可能	No offer yet, talks possible
+未提示・FMで交渉不可	No offer yet, talks not possible in FM
+交渉する	Negotiate
+延長 {0}：ERROR 	Renewal {0}: ERROR 
+延長 {0}：ERROR 提示契約の読取失敗。	Renewal {0}: ERROR The offered contract cannot be read.
+FM現契約の満了日 {0}	FM's current expiry {0}
+ERROR 提示契約が消えたが現満了 {0}。延長成立を確認できない。	ERROR The offered contract is gone but the current expiry is {0}. The renewal cannot be confirmed.
+契約延長	Contract renewal
+延長 {0}：{1}	Renewal {0}: {1}
+固定費の目安 £{0}（満了までの週給・忠誠ボーナス・代理人報酬）	Estimated fixed cost £{0} (wages to expiry, loyalty bonus, agent fee)
+{0}。条件付きボーナスは取得できず。	{0}. Conditional bonuses could not be read.
+。年30試合想定で £{0}（出場ボーナス {1}試合分込み）	. With 30 games a year £{0} (including appearance fees for {1} games)
+。その他の条項・ボーナスは別掲。	. Other clauses and bonuses listed separately.
+取得できず	not available
+なし	None
+現在のクラブ・選手の参照を確認できない。候補を読み直す。	The club and player references cannot be confirmed. Reading the candidates again.
+現契約の条項  {0}	Current clauses  {0}
+現契約のボーナス  {0}	Current bonuses  {0}
+下書き週給  {0}	Draft wage  {0}
+契約期間  {0}	Contract length  {0}
+忠誠ボーナス  {0}　代理人報酬  {1}	Loyalty bonus  {0}   Agent fee  {1}
+交渉の選択肢  {0}	Options  {0}
+下書きの条項・ボーナス  なし	Draft clauses and bonuses  none
+下書き  {0}  {1}	Draft  {0}  {1}
+値を取得できず	value not available
+下書きの条項・ボーナスは交渉画面で取得できる。	The draft's clauses and bonuses can be read on the negotiation screen.
+希望するポジションと役割を提供	Offer the desired position and role
+予備交渉の約束一覧を取得できない（約束 {0}、追加 {1}）。	The pre-contract promises cannot be read (promises {0}, additional {1}).
+予備交渉に約束 {0}件、追加の約束 {1}件。	Pre-contract talks contain {0} promises and {1} additional ones.
+予備交渉の約束を読めない。	The pre-contract promises cannot be read.
+予備交渉の約束「{0}」は獲る位置と合わないか、SDの権限外。{1}	The pre-contract promise "{0}" does not fit the position wanted, or is beyond the DoF's authority. {1}
+条件を提案	Suggest terms
+契約をまとめる	Finalise contract
+選手が交渉に応じる状態を確認できない。	The player's readiness to negotiate cannot be confirmed.
+新しい約束の内容を確認できない。未提示。{0}	The new promise cannot be confirmed. No offer made. {0}
+希望する出場時間が現在の起用条件と一致しない。	The requested playing time does not match the current conditions.
+予備交渉から進めなかった。	Could not move on from the pre-contract talks.
+正式交渉へ進める状態を確認できない。	The move to formal talks cannot be confirmed.
+見るだけモードでは交渉しない。	No negotiations in view-only mode.
+週給の上限が必要。	A wage limit is needed.
+現契約の起用条件を確認できない。	The current playing time cannot be confirmed.
+ほかの契約交渉を実行中。	Another contract is being negotiated.
+FMのセーブと日付を確認できない。	FM's save and date cannot be confirmed.
+現在の選手・クラブを確認できない。	The current player and club cannot be confirmed.
+FMのセーブか日付が変わったため未提示。	No offer made because FM's save or date changed.
+同じ延長条件は提示の記録あり。FMの返答を確認するまで再送しない。	The same renewal terms were already offered. Not sent again until FM's reply is confirmed.
+延長の送信記録を保存できない。未提示。	The renewal record cannot be saved. No offer made.
+ERROR 条項一覧を照合できない。未提示。	ERROR The list of clauses cannot be matched. No offer made.
+ERROR 現契約より長い契約期間を確認できない。未提示。	ERROR A longer contract than the current one cannot be confirmed. No offer made.
+SD方針：{0}。自動提示対象外。	DoF policy: {0}. Not offered automatically.
+短期延長の終了日を確認できない。	The end date of the short renewal cannot be confirmed.
+短期延長の上限を超える。	Exceeds the limit for a short renewal.
+引き留めに必要な解除条項の比較ができない。	The release clause needed to keep him cannot be compared.
+現契約の解除金額を確認できない。	The current release clause amount cannot be confirmed.
+引き留め方針に対して下書きの解除金が低い、または金額を確認できない。	The draft's release clause is too low for keeping him, or its amount cannot be confirmed.
+延長許可なし。未送信。	No permission to renew. Not sent.
+ERROR 再確認時に契約条件が変化。未送信。	ERROR The contract terms changed on the second check. Not sent.
+ERROR 契約をまとめる操作を特定できない。未送信。	ERROR The button to finalise the contract cannot be identified. Not sent.
+ERROR 週給 {0} を承認できない（上限 £{1}）。未送信。	ERROR Wage {0} cannot be approved (limit £{1}). Not sent.
+不明	unknown
+ERROR {0} 未送信。	ERROR {0} Not sent.
+ERROR セーブまたは日付が変化。未送信。	ERROR The save or date changed. Not sent.
+ERROR 旧満了日が不明。未送信。	ERROR The old expiry is unknown. Not sent.
+ERROR 契約延長の送信結果を確認できない。	ERROR The result of the renewal cannot be confirmed.
+ERROR 送信後にセーブまたは日付が変化。更新未確認。	ERROR The save or date changed after sending. Renewal not confirmed.
+延長契約を確定（監督の延長許可による）。週給 {0}、満了 {1}。	Renewal confirmed (with the manager's permission). Wage {0}, expiry {1}.
+ERROR 送信済み。FMで満了日の延長を確認できない（送信前 {0}）。	ERROR Sent, but the new expiry cannot be confirmed in FM (before {0}).
+選手契約の返答待ち。	Waiting for the player's reply.
+ERROR 契約の送信処理を呼び出せない。	ERROR The contract could not be sent.
+編集可能な契約条件を確認できない。未提示。	The editable contract terms cannot be confirmed. No offer made.
+代理人の返答で条件提示が終了。	The agent's reply ended the talks.
+返答後の編集条件を確認できない。	The editable terms after the reply cannot be confirmed.
+週給の変更を確認できない。未提示。	The wage change cannot be confirmed. No offer made.
+週給を提示可能な範囲に戻せなかった。未提示。	The wage could not be brought back into the allowed range. No offer made.
+出場ボーナスを変更できなかった。未提示。	The appearance fee could not be changed. No offer made.
+変更後の週給・条項・提示ボタンを確認できない。未提示。	The changed wage, clauses and offer button cannot be confirmed. No offer made.
+出場ボーナスの減額を確認できない。未提示。	The lower appearance fee cannot be confirmed. No offer made.
+ERROR {0}。未提示。	ERROR {0}. No offer made.
+提示ボタンの操作を確認できない。	The offer button cannot be confirmed.
+第{0}回提示　週給 {1}　出場ボーナス {2}	Offer {0}   wage {1}   appearance fee {2}
+提示イベントが通らず中断。	Interrupted because the offer did not go through.
+延長提示の送信結果が不明：	The result of the renewal offer is unknown: 
+延長提示の結果を照合待ち。同条件は再送しない。	Waiting for the result of the renewal offer. The same terms are not sent again.
+代理人が条件を受け入れた。{0}	The agent accepted the terms. {0}
+代理人の返答による変化を確認できない。	No change after the agent's reply can be confirmed.
+代理人の返答　週給 {0}	Agent's reply   wage {0}
+提示回数の上限に達した。契約未成立。	The maximum number of offers was reached. No agreement.
+スカッド能力評価：FMのトップチーム一覧から{0}人分を取得	Squad ability ratings: {0} players read from FM's first team list
+スカッド能力評価：FMへ再取得を依頼。前回の正常な評価を保持	Squad ability ratings: asked FM to read them again. The last good ratings are kept
+役員会への要求：件数未確認	Board requests: number unknown
+{0}件	{0}
+未確認	unconfirmed
+役員会への要求：進行中 {0}、履歴 {1}、予算増額の保留 {2}。今季の移籍予算残り {3}、週給余地 {4}/週、来季の移籍予算 {5}	Board requests: {0} in progress, {1} in history, {2} budget increases pending. Transfer budget left this season {3}, wage room {4}/week, next season's transfer budget {5}
+0件	0
+{0}件（{1}）	{0} ({1})
+移籍期限まで{0}日：FMに反映された移籍予算・週給予算とFFPの範囲で判断	{0} days to the deadline: decided within the transfer and wage budgets shown in FM and FFP
+役員会	Board
+スタッフ	Staff
+スカウトと分析	Scouting and Analysis
+移籍と契約	Transfers and Contracts
+メディア	Media
+トレーニング	Training
+試合	Matches
+自ら操作	Control
+{0}：担当設定を読み取れない	{0}: responsibilities cannot be read
+{0}：担当変更の応答を確認できない	{0}: no confirmation of the change of responsibility
+{0}：{1}グループを監督に設定	{0}: group {1} set to the manager
+最終決定の委任を確認できない	The delegation of final decisions cannot be confirmed
+最終決定 {0}件：SDに委任	{0} final decisions: delegated to the DoF
+担当設定を確定	Responsibilities confirmed
+担当設定の確定を確認できない	The confirmation of the responsibilities cannot be verified
+想定外のエラー：	Unexpected error: 
+想定外のエラーで終了：	Stopped by an unexpected error: 
+裏の処理のエラー：	Background error: 
+　同じエラー{0}回目	   same error, {0} times
+with Director {0}／FM {1}／ゲーム内 {2}	with Director {0} / FM {1} / in-game {2}
+停止中	not running
+起動中	running
+with Director エラー報告　{0}	with Director error report   {0}
+アプリ {0}　FM {1}　{2}	App {0}   FM {1}   {2}
+---- アプリ ----	---- App ----
+記録なし	No records
+---- FM のプラグイン ----	---- FM plugins ----
+財政を読むセーブを確認できない	The save to read the finances from cannot be confirmed
+財政のセーブ・チームを照合できない	The save and team of the finances cannot be matched
+財政を読み取れない	The finances cannot be read
+移籍予算が残っていない	no transfer budget left
+合意済みの分を入れると週給予算に余地がない	no wage room once agreed deals are included
+FFPを満たしていない	FFP is not met
+財政：{0}	Finances: {0}
+財政：FFPを満たしていない（罰則の見込み）→ 売却の承諾線を{0}倍に下げ、控え選手の貸出も給与負担が基準以上なら受ける	Finances: FFP is not met (penalty expected) → sale acceptance line lowered to {0}×, and loans of backups accepted if the wage share meets the standard
+財政：移籍予算£{0}、週給 総額£{1}（合意分込み£{2}）／予算£{3}、余地£{4}/週、今季末£{5}{6}	Finances: transfer budget £{0}, wages total £{1} (with agreed deals £{2}) / budget £{3}, room £{4}/week, end of season £{5}{6}
+　→ 補強は止める：{0}	   → signings stopped: {0}
+FMの期末残高見通し：{0}	FM's projected closing balance: {0}
+FMの表示言語：英語	FM's display language: English
+FMの表示言語：日本語	FM's display language: Japanese
+FMの言語ファイルを読めなかった：	FM's language file could not be read: 
+が次に一致	is
+市場 契約残り1年	Market: 1 year left
+契約状況	Contract Status
+契約残り（1年）	Expiring (1 Year)
+市場 未契約	Market: Unattached
+未契約	Unattached
+市場 契約満了	Market: Expired
+契約満了	Contract expiry
+市場 移籍可	Market: Transfer listed
+移籍ステータス	Transfer Status
+可	Listed
+市場 期限付移籍可	Market: Loan listed
+期限付移籍ステータス	Loan Status
+条件の追加一覧を読めない	The list of conditions cannot be read
+条件の追加一覧に「{0}」がない	The list of conditions has no "{0}"
+条件「{0}」を追加できたと確認できない	Adding the condition "{0}" cannot be confirmed
+条件「{0}」の選択肢を読めない	The options of the condition "{0}" cannot be read
+条件「{0}」の選択肢に「{1}」がない	The condition "{0}" has no option "{1}"
+条件を書き込めたと確認できない（{0} {1} {2}{3}）	Writing the condition cannot be confirmed ({0} {1} {2}{3})
+、無効	, inactive
+作成の下書きに条件「{0}」が1つだけ付いていると確認できない	The draft cannot be confirmed to carry only the condition "{0}"
+作成を送れなかった	The creation could not be sent
+フォーカスの能力・潜在	Focus ability and potential
+フォーカスの年齢	Focus age
+フォーカスが見つからない	Focus not found
+地域が空	No area
+地域{0}件は入らない（この枠は{1}件まで）	{0} areas do not fit (this focus holds up to {1})
+大会のデータが見つからない	Competition data not found
+フォーカスの地域	Focus areas
+地域を書けなかった	The areas could not be written
+フォーカスの地域の数	Number of focus areas
+地域の数を書けなかった	The number of areas could not be written
+スカウトの枠がない	No room for scouts
+スカウト{0}人は入らない（この枠は{1}人まで）	{0} scouts do not fit (this focus holds up to {1})
+フォーカスのスカウト	Focus scouts
+スカウトを書けなかった	The scouts could not be written
+フォーカスのスカウトの数	Number of focus scouts
+スカウトの数を書けなかった	The number of scouts could not be written
+手動の条件	manual conditions
+スカッドが読めていない（{0}人）	the squad has not been read ({0} players)
+能力：スカッド14番手の水準（★{0}）	Ability: level of the 14th man in the squad (★{0})
+潜在：5番手の水準（★{0}）	Potential: level of the 5th best (★{0})
+選手の実力判定	Judging Player Ability
+選手の潜在能力判定	Judging Player Potential
+SDの実力判定が高い：見抜けるので能力の線を下げて広く	DoF judges ability well: he can spot quality, so the ability line is lower and the search wider
+SDの実力判定が高くない：確実な選手だけ	DoF does not judge ability well: only safe players
+SDの潜在判定が高い：若手と伸びしろに賭ける	DoF judges potential well: bets on youth and room to grow
+SDの潜在判定が高くない：伸びしろは当てにしない	DoF does not judge potential well: room to grow is not counted on
+SDの能力値が読めないのでアプリ基準のまま	DoF's attributes cannot be read: app standard kept
+SDの年齢の傾向：{0}歳まで	DoF's age tendency: up to {0}
+SDに年齢の傾向なし：29歳まで	DoF has no age tendency: up to 29
+予備交渉	Pre-contract talks
+提示中	Offered
+照合待ち	Being checked
+加入予定	Joining
+終了	Closed
+無所属の契約	free agent contract
+事前契約	pre-contract
+無所属の契約の台帳：	Free agent records: 
+無所属の契約の台帳の保存：	Saving the free agent records: 
+{0}の今季補強費が未確認。事前契約を保留	The cost of strengthening {0} this season is unconfirmed. Pre-contract on hold
+今季の要補強に必要な移籍金・週給を確保できない	The fee and wages needed for this season's gaps cannot be secured
+加入	Joined
+自クラブの選手になった	now our player
+FM移籍活動 #{0}：{1}	FM transfer activity #{0}: {1}
+FMの契約先が自クラブに変わった	in FM his contract is now with us
+FMの契約先が他クラブに変わった	in FM his contract is now with another club
+FMで契約交渉終了を確認	the end of contract talks is confirmed in FM
+無所属ではなくなった。自クラブの加入は確認できない	he is no longer unattached. Joining us cannot be confirmed
+無所属の契約：{0}との交渉が開いている。次のオファー処理で条件を見直す	Free agent contract: talks with {0} are open. The terms are reviewed in the next round of offers
+FMで交渉が続いていない（拒否・取消）	the talks no longer continue in FM (refused or cancelled)
+見送り	Pass
+正式な提示まで進めない	it does not reach a formal offer
+FMで契約元・契約満了日を確認できない	the contract club and expiry cannot be confirmed in FM
+FMで契約交渉が可能な状態を確認できない	FM does not show that contract talks are possible
+FMに返事待ちの提示がある	FM has an offer waiting for a reply
+スター待遇の要望には応じない	the request for star status is not met
+契約の下書きから費用を確認できない	the cost cannot be confirmed from the contract draft
+現契約の満了以降に加入する条件をFMで確認できない	FM does not confirm that he joins after his current contract
+FMで補償金を確認できない	the compensation cannot be confirmed in FM
+週給£{0}が枠を超える（{1}）	wage £{0} exceeds the limit ({1})
+契約金・代理人報酬・補償金£{0}が移籍予算に収まらない	signing-on fee, agent fee and compensation £{0} do not fit the transfer budget
+送信記録を保存できない	the record cannot be saved
+{0}：{1}の契約状態を確認できない	{0}: contract state of {1} cannot be confirmed
+現契約の満了以降に加入する条件を再確認できない。	Joining after his current contract cannot be confirmed again.
+FMの補償金が変わったか確認できない。	A change of FM's compensation cannot be ruled out.
+契約金・代理人報酬・補償金が現在の移籍予算に収まらない。	Signing-on fee, agent fee and compensation do not fit the current transfer budget.
+送信結果が不明：	Result unknown: 
+交渉が進まない：	The talks do not move on: 
+遅い問い合わせ {0}ms {1} {2}	Slow request {0}ms {1} {2}
+スカッド能力評価の再取得：	Reading the squad ability ratings again: 
+見るだけモード：ゲームを変える操作は送らなかった	View-only mode: the action was not sent to the game
+見るだけモード：フォーカスは作らなかった	View-only mode: no focus was created
+作成の下書きの条件を外せたと確認できないので作らない	not created because the draft's conditions cannot be confirmed as removed
+フォーカス作成の下書きに条件が残っている（次の作成の前にもう一度外す）	The focus draft still carries conditions (removed again before the next creation)
+見るだけモード：行動は送らなかった	View-only mode: the action was not sent
+受信一覧：{0}件・{1}秒、返答対象外 {2}件{3}	Inbox: {0} messages, {1} s, {2} need no reply{3}
+、未応答 {0}	, {0} unanswered
+{0} {1}件	{0} {1}
+返答待ちメッセージ {0} を1件に特定できない	The message {0} waiting for a reply cannot be narrowed down to one
+通知が途中承諾の条件を満たさない。	The message does not meet the conditions for an interim acceptance.
+ボタン「{0}」がない（{1}）	No button "{0}" ({1})
+送れなかった：{0}	Could not send: {0}
+返答: {0}「{1}」→ {2}	Reply: {0} "{1}" → {2}
+まだ返答待ち	Still waiting for a reply
+対応済	Done
+送ったけど、まだ返答待ちのまま	Sent, but it is still waiting for a reply
+会話を終了	Conversation ended
+FMの日付を読めないため、進行を送らなかった	FM's date cannot be read, so the advance was not sent
+自動進行：オフ（日付は変わっていない）	Auto advance: off (the date has not changed)
+FMのセーブか担当チームを確認できず、進行を中断	FM's save or team cannot be confirmed; advance interrupted
+FMに進行を送信中…	Sending the advance to FM…
+FMへの進行送信：{0}秒（{1}）	Advance sent to FM: {0} s ({1})
+受付済み	accepted
+受付未確認	acceptance unconfirmed
+FMへ進行を送れなかった	The advance could not be sent to FM
+進行送信済み。FMの日付更新待ち…	Advance sent. Waiting for FM's date to change…
+FMへ進行を送ったが、日付を読み直せない。FM画面を確認	The advance was sent but the date cannot be read. Check FM
+FMを進行：{0} → {1}{2}	FM advanced: {0} → {1}{2}
+（未読メッセージを既読にして進行）	 (unread messages marked as read)
+FMが要対応で停止：{0}	FM stopped for something that needs action: {0}
+FMへ進行を送ったが、日付が変わらない。FM画面を確認	The advance was sent but the date has not changed. Check FM
+昇格	Promote
+呼び戻し	Recall
+レンタル	Loan
+フリー	Free transfer
+候補探し	Searching
+現有戦力で対応	Manage with the current squad
+長期離脱	Long-term absence
+{0}が{1}の離脱	{0} out for {1}
+{0}（{1}、{2}歳）はトップチームで使える	{0} ({1}, {2}) is good enough for the first team
+貸出中の{0}を呼び戻せる	{0} can be recalled from loan
+{0}（{1}、{2}歳）が{3}	{0} ({1}, {2}) is {3}
+無所属	unattached
+期限付移籍リストに掲載	loan listed
+所属の余剰（貸出候補）	surplus at his club (loan candidate)
+昇格・呼び戻し・レンタル・フリーの候補が今はない。獲得リストで探す	Nobody to promote, recall, loan or sign for free right now. Searching the target list
+昇格はFMで行う	Promote him in FM
+呼び戻しは自チーム画面から	Recall from the My Team page
+週次の移籍計画に載せて打診する	Approached through the weekly transfer plan
+契約はFMで行う	Sign him in FM
+長期離脱の確認：{0}の負傷の復帰予定を読めない	Long-term absence: the return date of {0} cannot be read
+負傷	injury
+同じ位置の人数は先発の2倍あるので、新しい補強はしない	the position has twice as many players as starters, so nobody new is signed
+{0}、復帰予定 {1}。同じ位置で出られるのは{2}人（先発{3}人）。{4}{5}	{0}, return {1}. {2} available in the position ({3} starters). {4}{5}
+負傷の確認：{0}/{1}人を読んだ。故障中{2}人、うち対応を決める長期離脱{3}人	Injuries: {0} of {1} players read. {2} injured, {3} of them long-term and needing action
+長期離脱の穴：{0}。獲得リストに需要を追加（有料の正式オファーは出さない）	Gap from a long-term absence: {0}. Added to the target list (no formal offers with a fee)
+期限付移籍の打診	loan enquiry
+FMの移籍活動から消えた（拒否・取消・期限切れ）	gone from FM's transfer activity (refused, cancelled or expired)
+期限付移籍の台帳：	Loan records: 
+期限付移籍の台帳の保存：	Saving the loan records: 
+主力	Key player
+期限付移籍の返答を1件に特定できない	The loan reply cannot be narrowed down to one
+返答待ちを台帳に戻せない	The waiting reply cannot be put back into the records
+期限付移籍：{0}（{1}）の返事が届いた	Loan: a reply for {0} ({1}) has arrived
+返事あり	Replied
+{0}から返事	reply from {0}
+FMで成立	Completed in FM
+FMの移籍活動で確認（{0}）	confirmed in FM's transfer activity ({0})
+期限付移籍：{0}（{1}）→ 合意（{2}）。このポジションはこれで埋まる扱い	Loan: {0} ({1}) → agreed ({2}). The position counts as filled
+合意していた加入がなくなった	the agreed signing is gone
+期限付移籍：{0}（{1}）→ {2}	Loan: {0} ({1}) → {2}
+期限付移籍：{0}の貸出候補がいない	Loan: no candidates for {0}
+交渉の下書きを戻せない：	The negotiation draft cannot be discarded: 
+期限付移籍を打診しない：{0}。{1}	No loan enquiry: {0}. {1}
+期限付移籍を打診しない：{0}。所属元のクラブを確認できない	No loan enquiry: {0}. His club cannot be confirmed
+期限付移籍を打診しない：{0}。交渉が開かない	No loan enquiry: {0}. The talks do not open
+FMで期限付移籍を打診できない	FM does not allow a loan enquiry
+期限付移籍を打診しない：{0}。打診できるか確認できない	No loan enquiry: {0}. Whether he can be approached cannot be confirmed
+期限付移籍を打診しない：{0}。編集中の下書きがある	No loan enquiry: {0}. A draft is being edited
+期限付移籍を打診しない：{0}。期限付移籍の下書きに切り替えられない	No loan enquiry: {0}. The draft cannot be switched to a loan
+SDの助言（{0}・期限付移籍）：{1}	DoF's advice ({0}, loan): {1}
+SDが貸出の条件を出さない{0}	The DoF suggests no loan terms{0}
+期限付移籍を打診しない：{0}。SDの提案条件を入れられない	No loan enquiry: {0}. The DoF's suggested terms cannot be entered
+期限付移籍を打診しない：{0}。下書きの費用を確認できない	No loan enquiry: {0}. The cost of the draft cannot be confirmed
+先発レギュラーの起用条件を設定できない	The playing time of a regular starter cannot be set
+控えの起用条件を設定できない	The playing time of a backup cannot be set
+先発補強	starter
+控え補強	backup
+FMが移籍予算超過と表示する条件	terms that FM shows as over the transfer budget
+移籍予算に収まらない	outside the transfer budget
+週あたりの負担£{0}が週給の枠を超える（{1}）	the weekly cost £{0} exceeds the wage room ({1})
+{0}の週負担£{1}が役割別上限£{2}を超える	{0}: weekly cost £{1} exceeds the limit for the role £{2}
+期限付移籍を打診しない：{0}。「オファー」を特定できない	No loan enquiry: {0}. The "Offer" button cannot be identified
+先発ローンの条件確認済み。既存案件のFM状態を照合待ち	Starter loan terms confirmed. Waiting to match the existing deal in FM
+期限付移籍を打診しない：{0}。送信記録を保存できない	No loan enquiry: {0}. The record cannot be saved
+期限付移籍の送信結果が不明：{0}。	Result of the loan enquiry unknown: {0}.
+{0}へ{1}の{2}として打診。月の負担 {3}、移籍予算の負担£{4}	{0} approached for {1} ({2}). Monthly cost {3}, from the transfer budget £{4}
+期限付移籍を打診：{0}（{1}）{2}	Loan enquiry: {0} ({1}) {2}
+。FMで照合待ち	. Being checked in FM
+期限付移籍：{0}（{1}）の返事に返答していない。{2}。FMで確認	Loan: the reply for {0} ({1}) was not answered. {2}. Check in FM
+保留	On hold
+返答の記録を保存できない	the reply record cannot be saved
+「{0}」の送信後もFMで返答待ち（{1}）	still waiting in FM after sending "{0}" ({1})
+期限付移籍：{0}（{1}）へ{2}。{3}。{4}	Loan: {0} ({1}): {2}. {3}. {4}
+契約交渉を開始	start contract talks
+交渉を打ち切る	break off talks
+{0}は今季の補強の対象から外れた	{0} is no longer needed this season
+{0}の先発補強が解消した	the need for a starting {0} is gone
+{0}は先発レギュラーが必要で、打診は控えとしての条件	{0} needs a regular starter and the enquiry was for a backup
+承諾の通知に「{0}」を返せない（{1}）	"{0}" cannot be sent in reply to the acceptance ({1})
+{0}の補強が必要なので{1}	{0} needs strengthening: {1}
+{0}ので{1}	{0}: {1}
+{0}は補強の対象から外れた	{0} is no longer a target position
+撤回	Withdrawn
+期限付移籍：{0}（{1}）→ {2}（{3}）	Loan: {0} ({1}) → {2} ({3})
+交渉開始	Talks started
+どの打診の返事か確認できない	it is unclear which enquiry the reply belongs to
+交渉の下書きを特定できない	the negotiation draft cannot be identified
+相手の条件を読み取れない	the other club's terms cannot be read
+相手の条件 月の負担{0}、移籍予算から£{1}{2}{3}	their terms: {0} a month, £{1} from the transfer budget{2}{3}
+、買取義務£{0}	, obligation to buy £{0}
+、買取オプション£{0}	, option to buy £{0}
+、出場時間の約束 {0}	, playing time promise {0}
+承諾	Accept
+{0}。当方の提示に近く、{1}の予算と起用条件に収まる	{0}. Close to our offer and within the budget and playing time for {1}
+{0}。{1}の予算と起用条件に収まる（{2}）	{0}. Within the budget and playing time for {1} ({2})
+対案の回数は使い切った	no counter-offers left
+対案は書けない：{0}	no counter-offer possible: {0}
+{0}。対案を送れない：{1}	{0}. The counter-offer cannot be sent: {1}
+出場時間の約束（{0}）が{1}の条件に合わない	the playing time promise ({0}) does not fit the conditions for {1}
+週負担が{0}の上限£{1}を超える	the weekly cost exceeds the limit for {0} (£{1})
+返事の交渉を開けない	the negotiation of the reply does not open
+「オファー」がない（{0}）	no "Offer" button ({0})
+編集中の下書きがある	a draft is being edited
+期限付移籍：{0}（{1}）の送れなかった下書きを戻して、対案を作り直す	Loan: discarding the unsent draft for {0} ({1}) and preparing the counter-offer again
+下書きを読み取れない	the draft cannot be read
+出場時間の約束を直せない	the playing time promise cannot be corrected
+給与率と月額を下げられない	the wage share and monthly fee cannot be lowered
+書いた条件を読み戻せない（読み戻した月の負担 {0}、出場時間の約束 {1}）	the written terms cannot be read back (monthly cost {0}, playing time promise {1})
+取得不可	unavailable
+「オファー」を特定できない	the "Offer" button cannot be identified
+期限付移籍の対案の送信結果が不明：{0}。	Result of the loan counter-offer unknown: {0}.
+月の負担 {0} → {1}、出場時間 {2} で対案（{3}/{4}回目）	counter-offer with monthly cost {0} → {1} and playing time {2} (round {3} of {4})
+期限付移籍：{0}（{1}）へ{2}{3}	Loan: {0} ({1}): {2}{3}
+。FMで送信確認	. Check in FM whether it was sent
+対案	Counter-offer
+レンタル呼び戻し	Loan recall
+呼び戻しの記録：	Recall records: 
+見るだけモードのため送らない	Not sent in view-only mode
+呼び戻しを処理中	A recall is being processed
+FMのセーブか日付が変わった。再読み込みが必要	FM's save or date changed. Read it again
+呼び戻しの記録を読めないため送らない	Not sent because the recall records cannot be read
+呼び戻しは依頼済み。日付が進むと復帰を確認する	Recall already requested. The return is checked once the date moves on
+FMの貸出一覧にいないため送らない	Not sent because he is not in FM's list of loaned players
+FMの参照を読めないため送らない	Not sent because FM's reference cannot be read
+FMの貸出情報を読めないため送らない	Not sent because FM's loan details cannot be read
+FMが呼び戻しを不可としている	FM does not allow a recall
+呼び戻しの可否を読めないため送らない	Not sent because it is unclear whether he can be recalled
+ローンマネージャーがいないクラブでの呼び戻しは未確認のため送らない	Not sent because recalls at a club without a loan manager are untested
+FMへ呼び戻しを送れなかった	The recall could not be sent to FM
+呼び戻しを依頼した。復帰は日付が進んでから確認する	Recall requested. The return is checked once the date moves on
+依頼	Requested
+{0}への貸出を監督の指示で呼び戻し	recalled from the loan to {0} on the manager's order
+レンタル：{0}（{1}）：{2}	Loan: {0} ({1}): {2}
+呼び戻し：	Recall: 
+呼び戻しの記録を保存できない	The recall record cannot be saved
+復帰を確認できない（FMではまだ貸出中）	Return not confirmed (still on loan in FM)
+復帰を確認	Return confirmed
+貸出一覧から外れたが、自クラブの所属を確認できない	No longer in the loan list, but his return to the club cannot be confirmed
+復帰	Returned
+{0}に依頼した{1}からの呼び戻し：{2}	recall from {1}, requested on {0}: {2}
+レンタル：{0}：呼び戻し後の{1}	Loan: {0}: {1} after the recall
+呼び戻しの確認：	Checking recalls: 
+レンタル再貸出	New loan
+再貸出の記録：	New loan records: 
+再貸出：{0}：今季の編成計画を読めないため保留	New loan: {0}: on hold because this season's squad plan cannot be read
+残留	Stays
+今季の編成で{0} {1}番手のため再貸出しない	not loaned again: number {1} at {0} this season
+再貸出：{0}：FMの移籍ステータスを確認できないため保留	New loan: {0}: on hold because FM's transfer status cannot be confirmed
+早期復帰。貸出先変更と判断し、今季の編成の2番手以内にいない。{0}	Returned early. Treated as a change of loan club, and not among the top 2 in his position this season. {0}
+再貸出：{0}：{1}	New loan: {0}: {1}
+再貸出：	New loan: 
+掲載済み	Already listed
+FMで期限付移籍可。貸出先からの打診を待つ	Available for loan in FM. Waiting for enquiries
+FMで期限付移籍不可の指定あり	Marked as unavailable for loan in FM
+掲載	Listed
+FMで期限付移籍可に変更。貸出先からの打診を待つ	Set to available for loan in FM. Waiting for enquiries
+貸出履歴：	Loan history: 
+貸出履歴の形式を確認できない。	The format of the loan history cannot be confirmed.
+レンタル：貸出一覧を取得できない	Loans: the list of loaned players cannot be read
+FMレポートに成長停滞の指摘あり	FM's report points to stalled development
+FMレポートに成長・経験の前向きな所見あり	FM's report speaks well of his development and experience
+成長の所見を確認できない	no word on his development
+呼び戻しを検討	Consider a recall
+移籍先確保まで貸出継続	Stay on loan until a move is secured
+貸出レポートに起用位置の不一致。	The loan report shows him playing out of position.
+今季の自クラブ計画で2番手以内。復帰後の出場機会と登録を確認	Top 2 in his position in this season's plan. Check playing time and registration after his return
+今季の自クラブに上位の起用枠なし。次の貸出先での起用を確認してから動く	No place near the top of this season's plan. Act once playing time at the next loan club is certain
+{0} {1}番手	{0}, number {1}
+レンタル：{0}/{1}人を評価	Loans: {0} of {1} players assessed
+回復後に再評価	Assess again after recovery
+FMで故障中。出場機会と成長は復帰後に確認	Injured in FM. Playing time and development are checked after his return
+貸出先変更	Change loan club
+出場機会が少ない。継続して出場できるクラブを探す	Little playing time. Looking for a club where he plays regularly
+FMレポートに成長停滞の指摘。より成長できる環境を探す	FM's report points to stalled development. Looking for a better place to grow
+来季の編成で2番手以内。出場時間・評価・成長所見が揃った	Top 2 in his position next season. Playing time, ratings and development all confirmed
+レンタル継続	Stay on loan
+出場時間の根拠が不足。試合と成長所見を追加確認	Not enough evidence on playing time. Watching further matches and development
+貸出先で経験を積んでいる。来季の枠とパフォーマンスを再確認	Gaining experience on loan. Next season's place and performances are checked again
+現状を維持し、次の成長レポートを確認	No change. Waiting for the next development report
+{0}：{1}、先発ローン{2}、登録できる内部候補 {3}	{0}: {1}, starter on loan {2}, players in the club who can be registered {3}
+完全移籍の進行案件なし	no permanent transfer in progress
+進行中	In progress
+未確保	not secured
+補強期限まで{0}日。先発未確保。{1}。現有戦力で進む場合は進行ボタンで再開	{0} days to the signing deadline. Starter not secured. {1}. Press the advance button to go on with the current squad
+自動進行：オフ	Auto advance: off
+自動進行：オン	Auto advance: on
+セーブか担当チームが変わったため、自動進行を停止	Auto advance stopped because the save or team changed
+。SDが自動返答を確認中（処理後に進行再開）	. The DoF is checking automatic replies (advance resumes afterwards)
+。自動進行はオンのまま待機（FMで対応されたら続ける）	. Auto advance stays on and waits (continues once handled in FM)
+。{0}秒後にもう一度進める	. Trying again in {0} seconds
+{0}。{1}回進まないため、自動進行を停止	{0}. No progress {1} times, auto advance stopped
+貸出打診	loan enquiry
+移動	move
+{0}する選手をスカッドから選ぶ	Choose a player from the squad for the {0}
+スカッドのセーブ・日付が変わった。自チームを開き直す	The squad's save or date changed. Open My Team again
+FMで{0}が可能な提携先を確認できない	No affiliate that allows a {0} can be confirmed in FM
+{0}の提携先	Affiliates for the {0}
+{0}を送る	Send the {0}
+提携先への{0}を確認できない	The {0} to the affiliate cannot be confirmed
+提携先への{0}：	{0} to an affiliate: 
+SDに任せる	Leave it to the DoF
+育成貸出を自動で打診	Offer youth loans
+スカウト・獲得・オファー対応・FMの担当設定をSDに任せる。採用フォーカスと個別スカウト、獲得オファーと選手契約の提示、届いた売却・貸出オファーへの途中対応、提携先への育成貸出打診、未設定のクラブでのFM担当設定をまとめて切り替える。最終決定の担当は「設定」で決める。	Leave scouting, signings, offers and FM's responsibilities to the DoF. Switches recruitment focuses, scouting of players, transfer offers and contract offers, replies to sale and loan offers, youth loans to affiliates, and FM's responsibilities at clubs not set up yet. Who makes the final decision is set under "Settings".
+提携先へ育成貸出を自動で打診する。週次にスカッドとユースから育成貸出の候補を選び、FMで貸出が可能な提携先へ打診する。	Offers youth loans to affiliates automatically. Once a week it picks candidates from the squad and the youth teams and approaches affiliates where FM allows a loan.
+移籍リストへ自動掲載	Transfer listing
+移籍リストへの自動掲載：オン	Automatic transfer listing: on
+移籍リストへの自動掲載：オフ（SDは新しく掲載しない）	Automatic transfer listing: off (the DoF lists nobody new)
+SDが自分の判断で選手を移籍リストに載せるかどうか。オフでも代理人への確認とオファー対応は続き、監督が「積極売却」に指定した選手は掲載なしでクラブへ売り込む。SDが載せて理由がなくなった掲載は外す。	Whether the DoF puts players on the transfer list on his own. When off, agent enquiries and offers go on, and players the manager marked "Actively sell" are offered to clubs without being listed. Listings by the DoF are removed once the reason is gone.
+FMの自動照合：	Automatic check with FM: 
+獲得オファー	Transfer offers
+担当設定	Responsibilities
+FMの自動照合（{0}）	Automatic check with FM ({0})
+  {0}　読み取り未確認	  {0}   not read
+  {0}　一致 {1}/{2}件	  {0}   {1} of {2} match
+    {0}　FM {1} ／ アプリ設定 {2}	    {0}   FM {1} / app setting {2}
+監督	Manager
+スタッフ委任	Delegated to staff
+選手	Player
+満了日	Expiry
+現在の週給	Current wage
+契約方針	Contract policy
+契約管理	Contracts
+対象を読む	Read candidates
+下書きを確認	Check draft
+下書きを確認する選手を選ぶ。	Choose a player whose draft to check.
+SD に条件交渉を任せる	Let the DoF negotiate
+SDが延長を勧める選手を選ぶ。	Choose a player the DoF recommends renewing.
+契約交渉 {0}：{1}	Contract talks {0}: {1}
+代理人と一括協議	Talk to all agents
+SD に一括延長交渉を任せる	Let the DoF negotiate all renewals
+契約管理：{0}	Contracts: {0}
+£{0}/週	£{0}/week
+契約方針を取得できなかった	The contract policy could not be read
+延長候補 {0}人	{0} renewal candidates
+所属	Club
+年齢	Age
+判定	Verdict
+理由	Reason
+気になる点	Concerns
+件名	Subject
+差出人	From
+FMで選べる返答	Replies available in FM
+常に手前	Always on top
+with Director（見るだけ）	with Director (view only)
+今すぐ更新	Update now
+FM進行 オフ	FM advance off
+担当ディレクター	Director in charge
+不在	Vacant
+確認中	Checking
+FM進行 オン（押すと停止）	FM advance on (press to stop)
+{0}　｜　自動進行オン	{0}   |   auto advance on
+次の進行を準備中…	Preparing the next advance…
+待機中	Idle
+FMのセーブ・担当チーム・日付が変わり、進行予約を解除	The booked advance was cancelled because FM's save, team or date changed
+進行前にFMの日付と担当チームを確認中…	Checking FM's date and team before advancing…
+クラブと編成を更新中…	Updating club and squad…
+FM中継に接続できない。FMを起動してセーブを開く。	Cannot reach FM. Start FM and open a save.
+FMのセーブ名・日付を確認中	Checking FM's save name and date
+FMの担当チームを確認中	Checking the team you manage in FM
+SD・役員会の方針の読み取り：	Reading the DoF and the board's policy: 
+選手の契約を確認中…	Checking player contracts…
+移籍オファーと放出予定を確認中…	Checking transfer offers and planned departures…
+移籍期間と役員会の方針を確認中…	Checking the transfer window and the board's policy…
+クラブ文脈の読み取り：	Reading the club context: 
+クラブ状況	Club
+FMの変化を確認中…	Checking for changes in FM…
+変化の確認	Checking for changes
+貸出の要対応を確認中…	Checking loans that need action…
+貸出の要対応確認：	Loans that need action: 
+貸出の要対応	Loans that need action
+獲得の返答を確認中…	Checking replies to our offers…
+獲得オファーの返答確認：	Checking replies to our offers: 
+獲得の返答	Replies to our offers
+更新	Update
+日付が変わった：{0}	New date: {0}
+セーブの記録：{0}のセーブを読み込んだので、記録をその時点に切り替えた。{1}までの記録は別に保管	Save records: the save of {0} was loaded, so the records were switched to that point. The records up to {1} are kept separately
+セーブの記録の切り替え：	Switching the save's records: 
+セーブの記録の控え：	Copy of the save's records: 
+セーブの記録の整理：	Tidying the save's records: 
+セーブの記録の一覧：	List of the save's records: 
+未充足の補強候補を確認中…	Checking candidates for open positions…
+未充足の補強候補：	Candidates for open positions: 
+未充足の補強候補	Candidates for open positions
+受信と監督の対応待ちを確認中…	Checking the inbox and what waits for the manager…
+受信	Inbox
+監督の対応待ち	Waiting for the manager
+日次処理の終了：{0}秒（{1}。次の週次の処理は{2}）内訳 {3}	Daily round finished: {0} s ({1}. Next weekly round {2}). {3}
+FMに変化あり、返答のみ	changes in FM, replies only
+変化なし	no change
+スカウト・獲得候補を更新中…	Updating scouts and targets…
+獲得リスト：今日の放出の確認で作り直したばかりなので、そのまま使う	Target list: just rebuilt by today's check of departures, so it is used as it is
+獲得リスト：FMのスカッド能力評価を再取得中。代理人照会を保留	Target list: FM's squad ability ratings are being read again. Agent enquiries on hold
+獲得リスト：スカウトの確認は月1回（前回 {0}）。表示は前回のまま	Target list: monthly scout review (last {0}). The previous list is still displayed.
+、移籍期間外	, outside the window
+、移籍期間を読めない	, window unknown
+要補強フォーカスの対象：{0}	Positions for need focuses: {0}
+{0}（番号{1}）	{0} (number {1})
+獲得・スカウト・照合	Signings, scouting, checks
+日次処理の終了：{0}秒（週次の処理）内訳 {1}	Daily round finished: {0} s (weekly round). {1}
+更新: 	Update: 
+FMを進行できなかった。更新処理でエラー。自動進行を停止	FM could not be advanced because the update failed. Auto advance stopped
+FMへの進行送信でエラー。自動進行を停止	Sending the advance to FM failed. Auto advance stopped
+FMへの進行送信：	Sending the advance to FM: 
+前回移籍後の成績	Record since his last transfer
+交渉中の相手クラブの選手はいない	No player of a club we are negotiating with
+　なし	  none
+返答待ちはない	Nothing is waiting for a reply
+FMのセーブ名・クラブ・日付を確認できなかった	FM's save name, club and date could not be confirmed
+FMセーブ {0}	FM save {0}
+アプリの保存キー {0}	App save key {0}
+アプリのセーブ情報 {0}	App save data {0}
+FMユースインテーク：候補一覧を確認できない	FM youth intake: the list of candidates cannot be confirmed
+FMユースインテーク：{0}人（選手ID {1}）	FM youth intake: {0} players (player ID {1})
+受信一覧 {0}件、{1}秒	Inbox {0} messages, {1} s
+件名 {0}件、返答可能 {1}件、ボタン取得 {2}件	Subjects {0}, can be answered {1}, buttons read {2}
+  要対応 #{0} {1}（カード {2}／種別 {3}、選手ID {4}、ボタン {5}）	  Needs action #{0} {1} (card {2} / type {3}, player ID {4}, buttons {5})
+FMで貸出中 {0}人（貸出先を確認済み）	On loan in FM: {0} players (loan clubs confirmed)
+  選手ID {0} → {1}、貸出契約終了 {2}、FMの現在の呼び戻し可否 {3}、{4}（{5}）	  Player ID {0} → {1}, loan ends {2}, recall allowed in FM now {3}, {4} ({5})
+不可	no
+スカウト{0}人、進行中{1}件（手動{2}件、要補強{3}件）	{0} scouts, {1} in progress ({2} manual, {3} for needs)
+アプリ	app
+手動	manual
+状態不明	state unknown
+{0} {1} {2}（{3}）担当{4}：{5}	{0} {1} {2} ({3}) scout {4}: {5}
+これから作る	to be created
+外す：{0}	removed: {0}
+種別	Type
+SDの理由	DoF's reason
+SDの提案	DoF's proposal
+提案を読む	Read proposals
+希望額つきで掲載	List with asking price
+TransferRoomへ売り込み	Offer on TransferRoom
+延長を実行	Renew
+FMのクラブ情報を取得できない。	FM's club data could not be read.
+売却・延長の提案を取得中…	Reading sale and renewal proposals…
+クラブか日付が変わった。提案を読み直す。	The club or date changed. Read the proposals again.
+提案の取得に失敗。詳細はログ。	The proposals could not be read. Details in the log.
+SDの提案：	DoF's proposals: 
+提案 {0}件	{0} proposals
+売却提案を選ぶ。	Choose a sale proposal.
+{0}の売却操作を確認中…	Checking the sale of {0}…
+売却 {0}：{1}	Sale {0}: {1}
+延長提案を選ぶ。	Choose a renewal proposal.
+{0}の{1}を確認中…	Checking {1} for {0}…
+SDの提案 {0}：{1}	DoF's proposal {0}: {1}
+実行結果を確認できない。詳細はログ。	The result cannot be confirmed. Details in the log.
+SDの提案 {0}：	DoF's proposal {0}: 
+日付	Date
+選手名	Player
+種類	Type
+結果	Result
+選んだ記録の理由	Reason for the chosen entry
+監督の対応待ち（FMが返事を待っている）	Waiting for the manager (FM expects a reply)
+ログ	Log
+エラー報告を作る	Create error report
+エラー報告を作った。不具合を知らせる時に、開いたフォルダーの error-report.txt を添付する。自動では送らない。	The error report was created. To report a problem, attach error-report.txt from the folder that opened. Nothing is sent automatically.
+行を選ぶと、理由の全文をここに出す。	Choose a row to see the full reason here.
+交渉の記録はまだない。	No negotiations recorded yet.
+交渉ログを読めない。{0}	The negotiation log cannot be read. {0}
+ログ（待ち{0}）	Log ({0} waiting)
+with Director：監督の対応待ち	with Director: waiting for the manager
+位置	Position
+役割	Role
+週給	Wage
+監督の許可	Manager's permission
+本人の意思	Player's wishes
+状況	Status
+直近の交渉	Latest talks
+次の交渉	Next talks
+SDの延長判断	DoF on renewal
+選んだ選手の延長の状況	Renewal of the chosen player
+状況　	Status   
+直近　	Latest   
+選手を選ぶと、交渉の全文をここに出す。	Choose a player to see the full negotiation here.
+読み直す	Read again
+FMの現契約・正式提示を照合中	Checking current and offered contracts in FM
+ERROR FMの接続先を確認できない。前回の表示を維持	ERROR FM cannot be reached. The last view is kept
+ERROR FMのクラブ・日付が変化。再読取が必要	ERROR The club or date changed in FM. Read again
+延長しない（{0}）	No renewal ({0})
+新契約を希望	Wants a new contract
+次の週次	Next weekly round
+{0}以降	From {0}
+許可中	Permitted
+スカッド評価がまだない	No squad assessment yet
+対象の選手がいない	No players
+許可中 {0}人・本人拒否 {1}人・ERROR {2}人{3}	Permitted {0}, refused by player {1}, ERROR {2}{3}
+。読み取り専用	. View only
+。交渉は3か月に1回、提示結果は日次で確認。許可は自チームで切り替える	. Talks every 3 months, results checked daily. Permission is switched on the My Team page
+ポジション	Position
+SD方針	DoF's policy
+編成計画	Squad Plan
+FMから更新	Update from FM
+FMのプランナーと貸出実績を取得中…	Reading FM's planner and loan records…
+FMのスカッドを取得できない。	FM's squad cannot be read.
+クラブ、日付かセーブが変わった。再読み込みが必要。	The club, date or save changed. Read again.
+編成計画の取得に失敗。詳細はログ。	The squad plan could not be read. Details in the log.
+編成計画：	Squad plan: 
+プランナーを取得できない。	The planner cannot be read.
+計画 {0}人 ／ 補強 {1}枠	{0} players planned / {1} slots to fill
+国	Nation
+大会	Competition
+担当スカウト	Scout
+状態	Status
+知識のある国を担当させる	Assign scouts to countries they know
+採用は別の国を知るスカウトを優先	For hiring, prefer scouts who know other countries
+条件：アプリが決める	Conditions: set by the app
+条件：SDの能力で決める	Conditions: from the DoF's attributes
+条件：手動	Conditions: manual
+スカウト	Scouts
+最優先	Top
+スタンダード	Standard
+継続	Ongoing
+能力	Ability
+潜在	Potential
+優先度	Priority
+整理して作り直す	Clear and recreate
+進行中の採用フォーカスを全部完了させて、範囲と予算に合わせて作り直す？\n完了させたフォーカスは戻せない。	Complete all recruitment focuses in progress and create them again to fit the range and budget?\nCompleted focuses cannot be brought back.
+今すぐ反映	Apply now
+範囲と予算はゲーム内の設定を読む。自国はリーグ全部（ビッグ5は1部）とカップ、他国はリーグ、ユースは一つにまとめる	Range and budget are read from the game. Own country: all leagues (big five: top division) and the cup. Other countries: leagues. Youth competitions are put in one focus
+→ {0}〜{1}歳　能力★{2}　潜在★{3}　（{4}）	→ aged {0}–{1}   ability ★{2}   potential ★{3}   ({4})
+条件：{0}	Conditions: {0}
+スカウト範囲：{0}（{1}）　スカウト予算：€{2}　{3} / {4}{5}	Scouting range: {0} ({1})   Scouting budget: €{2}   {3} / {4}{5}
+　フォーカスは上限	   Focus limit reached
+（FMに任せる）	 (left to FM)
+範囲内に大会がない	No competitions within range
+スカウト：{0}	Scouts: {0}
+計画：{0} {1} 担当 {2} {3}	Plan: {0} {1} scout {2} {3}
+作る	create
+詳しいスカウトがいない国：{0}	Countries no scout knows well: {0}
+タブ	Tab
+責任	Responsibility
+担当	In charge
+あるべき	Should be
+最終決定はプレイヤーが決める	The player makes the final decision
+最終決定もSDに委任する	Delegate the final decision to the DoF too
+最終決定：SDに委任	Final decision: delegated to the DoF
+最終決定：プレイヤー	Final decision: player
+設定どおりに揃える	Apply settings
+スカウト・移籍と契約の担当を変更するには「設定どおりに揃える」を押す。	Press "Apply settings" to change who is in charge of scouting, transfers and contracts.
+（固定）	 (fixed)
+クラブ名を読めないため、初回の担当設定はまだ適用しない	The club name cannot be read, so the first set-up of responsibilities is not applied yet
+{0}：このセーブの初回の担当設定を適用	{0}: first set-up of responsibilities applied for this save
+[候補] {0}	[Candidate] {0}
+[試し] {0}：{1}（{2}）—「{3}」 ボタン：{4}	[Trial] {0}: {1} ({2}) — "{3}" Buttons: {4}
+クラブ読み込み: 	Loading club: 
+放出予定：{0} → {1}（{2}、クラブ間合意）。数と比較相手から外す	Planned departure: {0} → {1} ({2}, agreed between clubs). No longer counted or compared with
+移籍	transfer
+貸出	loan
+放出予定の取り消し：{0}（{1}）。数に戻す。出した獲得オファーはそのまま	Planned departure cancelled: {0} ({1}). Counted again. Offers already made stay
+放出で必要になった補強：{0}{1}	Needed because of a departure: {0}{1}
+（主力が残らない。背伸びも対象）	 (no key player left. Ambitious targets count too)
+放出予定：{0}の退団後もトップチームのGKが{1}人残る	Planned departure: {1} first-team goalkeepers remain after {0} leaves
+放出予定：{0}は控えで、同じポジションに2人以上残る。代わりは探さない	Planned departure: {0} is a backup and at least 2 players remain in his position. No replacement is sought
+保存した回答：放出で補強が必要になったポジションの候補{0}人を再確認	Saved replies: checking {0} candidates again for positions opened by departures
+放出予定の確認：	Checking planned departures: 
+{0} {1}秒	{0} {1} s
+財政とスカッドを確認中…	Checking finances and squad…
+財政・スカッド	Finances and squad
+大会登録を確認中…	Checking competition registration…
+大会登録：	Competition registration: 
+大会登録	Competition registration
+ERROR 延長の提示確認 	ERROR Checking renewal offers 
+週次：提携先への育成貸出を確認中…	Weekly: checking youth loans to affiliates…
+提携先への育成貸出：	Youth loans to affiliates: 
+提携先への育成貸出	Youth loans to affiliates
+受けたオファーを確認中…	Checking offers received…
+移籍オファーの返答確認：	Checking replies on transfer offers: 
+受けたオファー	Offers received
+負傷と打診を確認中…	Checking injuries and enquiries…
+長期離脱の確認：	Checking long-term absences: 
+採用フォーカスを更新中…	Updating recruitment focuses…
+採用フォーカス	Recruitment focuses
+採用フォーカスの更新：	Updating recruitment focuses: 
+期限付き打診	Loan enquiries
+無所属・事前契約	Free agents and pre-contracts
+期限付き打診・無所属の確認：	Checking loan enquiries and free agents: 
+放出予定と補充を確認中…	Checking departures and replacements…
+登録枠の調整：	Adjusting registration slots: 
+退団の補充	Replacing departures
+週次：期限付移籍の状態を確認中…	Weekly: checking the state of loans…
+期限付移籍の状態	State of loans
+3か月ごとの契約確認：満了が近い選手を確認中…	Quarterly contract check: looking at contracts close to expiry…
+週次：移籍計画と売り先を確認中…	Weekly: checking the transfer plan and buyers…
+移籍計画	Transfer Plan
+3か月ごとの契約確認：契約更新を確認中…	Quarterly contract check: looking at renewals…
+契約確認：3か月ごとの確認を終えた。次は{0}以降の週次	Contract check: quarterly check finished. Next in the weekly round from {0}
+契約更新	Renewals
+週次：獲得候補と代理人を確認中…	Weekly: checking targets and agents…
+獲得候補	Targets
+月次：個別スカウトを確認中…	Checking monthly individual scouting requests…
+個別スカウト	Scouted players
+フォーカスの自動作成: 	Creating focuses automatically: 
+判断	Decisions
+メッセージ	Messages
+左	Left
+右	Right
+選手の獲得判断と代理人回答	Decisions on targets and agents' replies
+候補を読み込む	Load targets
+£{0}〜{1}/週	£{0}–{1}/week
+希望週給未確認	wage demand unknown
+判断を見る	Show decision
+SDが途中対応。保留案件と最終決定は FM で確認。	The DoF handles the interim steps. Check held cases and final decisions in FM.
+返答待ちのオファーはない	No offers waiting for a reply
+獲得リスト	Targets
+代理人に照会・更新	Ask agents and update
+総保有コスト上限（£）	Total cost limit (£)
+上限を保存	Save limit
+ポンドの正の整数を入力。空欄で解除。	Enter a whole amount in pounds. Leave empty to remove it.
+上限 £{0}	Limit £{0}
+上限を解除	Limit removed
+ポジション別の獲得候補	Targets by position
+前回の回答	Earlier replies
+SDの推奨外	not recommended by the DoF
+獲得候補を読み込み中…	Loading targets…
+FMのスカッド能力評価を再取得中。獲得リストの更新・代理人照会は保留	FM's squad ability ratings are being read again. Target list and agent enquiries on hold
+{0} {1}/{2}人	{0} {1}/{2}
+代理人に確認中	Asking the agents
+代理人の回答を読み込み中	Loading the agents' replies
+獲得リスト：候補{0}人（推薦B以上{1}人）、保存した代理人の回答 {2}人、FMで確認 {3}人（SDが追う{4}人）{5}、{6}／所要 代理人の先読み {7}秒、FMで確認 {8}秒、保存した回答の判定 {9}秒	Target list: {0} candidates ({1} rated B or better), saved agent replies {2}, checked in FM {3} ({4} followed by the DoF){5}, {6} / time: agents read ahead {7} s, checked in FM {8} s, saved replies judged {9} s
+・回答の読み込みのみ{0}	 · replies only{0}
+代理人への照会：移籍期間の前なので始める（{0}開始、SDは{1}日前から動く）	Agent enquiries: starting because the window is near (opens {0}, the DoF acts {1} days before)
+{0}人：{1}（例 {2}）	{0}: {1} (e.g. {2})
+獲得候補の照会と条件：{0}	Enquiries and terms of targets: {0}
+条件適合	Terms fit
+要補強 {0}（週給の枠 {1}）の候補{2}人：{3}	Need {0} (wage room {1}), {2} candidates: {3}
+FMのセーブか日付が変わった。候補を更新する。	FM's save or date changed. Update the targets.
+獲得候補の更新を中断。詳細はログ。	The update of the targets was interrupted. Details in the log.
+候補なし	No candidates
+{0}  {1}人{2}{3}{4}	{0}  {1}{2}{3}{4}
+  要補強	  needed
+{0}、候補{1}人{2}	{0}, {1} candidates{2}
+、要補強	, needed
+配置未確認  {0}人	Position unknown  {0}
+\n獲得は停止中。財政 {0}	\nSignings are stopped. Finances {0}
+照会対象 {0}人、加入意思あり {1}人、比較候補 {2}人（オファー対象 {3}人、待ち {4}人、要調整 {5}人、シャドウ {6}人）{7}加入の意思なし {8}人、代理人なし {9}人、その他の回答未確認 {10}人	{0} to ask, {1} willing to join, {2} to compare ({3} for an offer, {4} waiting, {5} to adjust, {6} shadow){7}{8} not willing, {9} without agent, {10} other replies unknown
+交渉中	Negotiating
+オファー対象	For an offer
+オファー対象（要調整・後回し）	For an offer (after adjustment, later)
+待ち（{0}）	Waiting ({0})
+要調整	To adjust
+シャドウ（SD見送り）	Shadow (passed by the DoF)
+シャドウ（推奨外）	Shadow (not recommended)
+再オファー待ち（決裂・撤回・FMでの終了）	Waiting for a new offer (broken off, withdrawn or ended in FM)
+配置未確認	Position unknown
+{0}  ·  要補強	{0}  ·  needed
+このポジションの候補なし	No candidates in this position
+ ・ {0}歳	 · aged {0}
+SDの判断  {0}	DoF's decision  {0}
+オファー順  このポジションで{0}番目 ・ {1}	Offer order  number {0} in this position · {1}
+オファー  {0}{1}	Offer  {0}{1}
+今は出さない ・ 	not now · 
+先発強化候補。起用の約束と代理人の希望を照合	Candidate to strengthen the starters. Promises are checked against the agent's wishes
+獲得時の起用  控え・カップ戦要員	Role if signed  backup or cup player
+獲得時の起用  ローテーション・控え（先発確約なし）	Role if signed  rotation or backup (no starter promise)
+FMの代理人回答日  {0}	Agent's reply in FM  {0}
+今日の候補を読み込む前の表示	Shown until today's candidates are read
+シャドウリスト  {0}	Shadow list  {0}
+条件の調整  {0}	Adjusting terms  {0}
+言語  {0}	Languages  {0}
+性格  {0}	Personality  {0}
+加点  {0}	Plus  {0}
+自クラブ育成	trained at our club
+国内育成	trained in the country
+加点	Plus
+減点	Minus
+移籍金の想定上限 £{0} が移籍予算 £{1} を超える。	The expected fee limit £{0} exceeds the transfer budget £{1}.
+移籍金の想定上限 £{0} ＋提示中の上限 £{1} が移籍予算 £{2} を超える。	The expected fee limit £{0} + limits already offered £{1} exceed the transfer budget £{2}.
+代理人  {0}	Agent  {0}
+加入への関心  {0}	Interest in joining  {0}
+代理人  未確認	Agent  unconfirmed
+スカウト  {0} ・ {1}	Scout  {0} · {1}
+区分	Type
+対象	Subject
+方針	Policy
+作り直す	Recreate
+プランナーを読み直して計画を作成中…	Reading the planner again and creating the plan…
+日次処理が終わりしだい作り直す…	The plan is drawn again once the day's work is done…
+移籍期間の計画：	Plan for the transfer window: 
+選んだ計画の理由	Reason for the chosen plan
+この移籍期間の計画はまだない。週次の処理で作る。	There is no plan for this window yet. The weekly round creates it.
+{0}時点の計画（移籍期間 {1}〜{2}）	Plan as of {0} (window {1}–{2})
+売却の方針	Sale policy
+延長交渉	Renewal talks
+SD市場価値	DoF's value
+SDの売却判断	DoF's sale decision
+本人の状況（FM）	Player's situation (FM)
+許可する	Allow
+売却不可	Not for sale
+オファー次第	Offers only
+選んだ選手の判断	Decision on the chosen player
+スカッド	Squad
+返答待ち	Waiting for a reply
+スカウト部門	Scouting department
+自チーム	My Team
+自チームの選手を1人選択	Choose one player of your team
+{0}をTransferRoomへ売り込み	Offer {0} on TransferRoom
+買取義務付きレンタル	Loan with obligation to buy
+買取オプション付きレンタル	Loan with option to buy
+条件を送信	Send terms
+買取金額（£）	Purchase fee (£)
+提携先に貸出打診	Offer loan to affiliate
+提携先へ移動	Move to affiliate
+買取付きで売り込み	Loan with purchase
+{0}：積極売却。オファーへの返答に適用	{0}: actively sell. Applied to replies to offers
+選手を選ぶと、SDの判断の全文をここに出す。	Choose a player to see the DoF's full decision here.
+延長　{0}	Renewal   {0}
+売却　{0}　{1}	Sale   {0}   {1}
+本人　{0}	Player   {0}
+・本人拒否 {0}	 · refused {0}
+{0}：延長交渉の許可を取り消した	{0}: permission for renewal talks withdrawn
+{0}：延長交渉を許可	{0}: renewal talks allowed
+{0}：延長交渉を許可。今のSDの判断は「{1}」。延長候補になれば交渉する	{0}: renewal talks allowed. The DoF currently says "{1}". Talks start once he is a renewal candidate
+ERROR 現契約と提示中の契約を照合できない。未送信。	ERROR The current and offered contracts cannot be matched. Not sent.
+ERROR FMで新規提示できない状態。未送信。	ERROR FM does not allow a new offer. Not sent.
+条件不適合	Terms do not fit
+交渉結果	Result of talks
+{0}：延長の条件を確認中…	{0}: checking the renewal terms…
+延長 {0}：	Renewal {0}: 
+売却不可（監督指定）	Not for sale (set by the manager)
+積極売却（監督指定）	Actively sell (set by the manager)
+オファー次第（SDの判断）	Offers only (DoF decides)
+{0}（監督指定）	{0} (set by the manager)
+満了日不明	expiry unknown
+満了	expired
+本日満了	expires today
+残{0}日	{0} days left
+残{0}年	{0} y left
+FMの能力評価を再取得中。前回の正常な評価を表示	FM's ability ratings are being read again. Showing the last good ratings
+FMのスカッドを取得できない	FM's squad cannot be read
+（件名を読めない）	(subject unreadable)
+対応待ち	Needs action
+最終決定は監督。FMで承認するか取り消すかを選ぶ	The final decision is the manager's. Approve or cancel it in FM
+SDは返答していない。FMで確認	The DoF has not replied. Check in FM
+SDの直近の判断：{0}（{1}）。FMで確認	DoF's latest decision: {0} ({1}). Check in FM
+読み取り専用。実行は保留。	View only. Action on hold.
+売却候補かSDの理由が変わった。提案を読み直す。	The sale candidate or the DoF's reason changed. Read the proposals again.
+延長候補かSDの理由が変わった。提案を読み直す。	The renewal candidate or the DoF's reason changed. Read the proposals again.
+延長の確認を完了。結果はログ。	The renewal check is complete. The result is in the log.
+FMのセーブが変わった。提案を読み直す。	FM's save changed. Read the proposals again.
+見るだけモード：{0} は書かなかった	View-only mode: {0} was not written
+返答の記録を保存できないため送信を保留	Sending on hold because the reply record cannot be saved
+交渉：{0}：送信結果が不明：	Negotiation: {0}: result unknown: 
+{0}。FMオファー #{1} の結果を次回確認	{0}. The result of FM offer #{1} is checked next time
+合意	Agreed
+成立	Completed
+決裂	Broken off
+対案確認	Checking counter-offer
+{0}（FM移籍活動で相手の返答待ちを確認）	{0} (waiting for the other club, confirmed in FM's transfer activity)
+{0}（FM移籍活動で確認）	{0} (confirmed in FM's transfer activity)
+送信意図 {0}。FM移籍活動で {1} を確認	Intended {0}. {1} confirmed in FM's transfer activity
+獲得契約：「{0}」を引き継げない：{1}。FMで確認	Signing contract: "{0}" cannot be taken over: {1}. Check in FM
+通知から選手を特定できない	the player cannot be identified from the message
+FMの移籍活動で契約段階の獲得を1件に特定できない（{0}件）	the signing at the contract stage cannot be narrowed down to one in FM's transfer activity ({0})
+獲得契約：{0}：SDが終えた案件のため交渉を打ち切る（{1}）。{2}	Signing contract: {0}: talks broken off because the DoF had closed this deal ({1}). {2}
+通知と移籍活動の合意額を再照合中	matching the agreed fee between the message and the transfer activity again
+合意した移籍金を読めない	the agreed fee cannot be read
+選手の情報を読めない	the player's data cannot be read
+契約交渉の宛先を作れない	the contract talks cannot be addressed
+週給の余地がない	no wage room
+週給の上限を決められない	the wage limit cannot be set
+アプリ外で始まった合意をSDが引き継いだ	the DoF took over an agreement started outside the app
+一番手として迎える	joins as first choice
+控えとして迎える	joins as backup
+ローテーション・控えの扱いで迎える	joins for rotation or as backup
+代理人の希望は起用方針に合う	the agent's wishes fit the plan for his playing time
+代理人の条件はそのままでは合わない（{0}）ので、SDの条件を出して交渉する	the agent's terms do not fit as they are ({0}), so the DoF negotiates with his own terms
+週給の上限£{0}{1}	wage limit £{0}{1}
+（希望£{0}より下。{1}の給与の帯と週給の余地から）	 (below the requested £{0}, from the wage band for {1} and the wage room)
+獲得契約：{0}（{1}）：アプリ外で始まった合意をSDが引き継ぐ。移籍金£{2}、{3}	Signing contract: {0} ({1}): the DoF takes over an agreement started outside the app. Fee £{2}, {3}
+獲得選手の契約	Signing's contract
+SDが引き継ぎ	Taken over by the DoF
+送信結果を照合待ち	Waiting for the result
+本人の返答待ち	Waiting for the player
+ERROR 獲得選手を照合できない	ERROR The signing cannot be matched
+提示時の移籍金上限を確認できないため自動交渉を保留	Automatic talks on hold because the fee limit at the time of the offer cannot be confirmed
+合意した移籍金が上限を超えるため選手契約を保留	Player contract on hold because the agreed fee exceeds the limit
+合意した移籍金の総額	agreed total fee
+代理人の週給上限	agent's wage limit
+提示時の総費用の見積もり	total cost estimate at the time of the offer
+起用の希望	playing time wanted
+FMのオファーID	FM offer ID
+選手契約は手動で確認：{0}が無い	Check the player contract by hand: {0} missing
+起用条件が合わず、FMで予備交渉の終了を確認	The playing time did not fit, and FM confirms the end of the pre-contract talks
+交渉：{0}（{1}）→ {2}：{3}	Negotiation: {0} ({1}) → {2}: {3}
+{0}は{1}の契約を先に進めているため、正式提示は保留	The formal offer is on hold because {0} is negotiating with {1} first
+獲得契約：{0}：FMで本人の返答待ちを再確認	Signing contract: {0}: FM confirms again that the player's reply is pending
+FMで契約オファー送信を確認。	The contract offer is confirmed as sent in FM.
+条件確認中	Checking terms
+FMの移籍活動で取消を確認	cancellation confirmed in FM's transfer activity
+FMの移籍活動にオファー（#	the offer (#
+獲得台帳の形式を確認できない。	The format of the signing records cannot be confirmed.
+獲得台帳に空の案件がある。	The signing records contain an empty deal.
+交渉台帳の読み取り：	Reading the negotiation records: 
+交渉台帳の保存：	Saving the negotiation records: 
+{0}億	{0}00M
+{0}への初回送信をFM移籍活動で確認中。	Checking the first offer to {0} in FM's transfer activity.
+対案を作れない（送信前のFMオファー状態を特定できない）	No counter-offer possible (the state of FM's offer before sending cannot be identified)
+対案を作れない（頭金と分割込みの確定額を確認できない）	No counter-offer possible (the guaranteed total with upfront fee and instalments cannot be confirmed)
+対案を作れない（下書きの想定総額 {0} が相手の提示£{1}と合わない）	No counter-offer possible (the draft's expected total {0} does not match their offer £{1})
+対案を作れない（財政を読み取れない）	No counter-offer possible (the finances cannot be read)
+対案を作れない（総額 £{0} は分割でも今の予算と来季以降に収まらない）	No counter-offer possible (total £{0} does not fit the current and coming budgets even in instalments)
+対案を作れない（頭金と分割払いを上限内に調整する下書きを確認できない）	No counter-offer possible (a draft with upfront fee and instalments within the limit cannot be confirmed)
+対案を送れない（{0}）。下書きはFMで確認	The counter-offer cannot be sent ({0}). Check the draft in FM
+対案を送れない（{0}）。下書きを戻した	The counter-offer cannot be sent ({0}). The draft was discarded
+対案を作れない（セーブか案件が変わった）	No counter-offer possible (the save or deal changed)
+分割払いの下書きを書いて読み戻せない	the instalments written to the draft cannot be read back
+対案を作れない（分割払いの下書きが変わった）	No counter-offer possible (the instalments in the draft changed)
+対案を送れない（FMの返答状況が変わった）。下書きはFMで確認	The counter-offer cannot be sent (the state in FM changed). Check the draft in FM
+変更後の頭金と分割込みの確定額を確認できない	the guaranteed total after the change cannot be confirmed
+追加調整後の頭金と分割込みの確定額を確認できない	the guaranteed total after the further adjustment cannot be confirmed
+変更後の想定総額 £{0} が上限 £{1} を超える	the expected total after the change £{0} exceeds the limit £{1}
+変更後の想定総額を読み直せない	the expected total after the change cannot be read again
+追加条項が確認できない	the additional clauses cannot be confirmed
+追加条項込みの想定総額か確定額を照合できない	the expected or guaranteed total with additional clauses cannot be matched
+変更後の分割条項を確認できない	the changed instalments cannot be confirmed
+オファー交渉	Transfer talks
+オファー	Offer
+ボタン {0}	button {0}
+{0}に組み替え	restructured as {0}
+頭金を£{0}から£{1}に変更	upfront fee changed from £{0} to £{1}
+頭金£{0}と分割£{1}に変更	changed to £{0} upfront and £{1} in instalments
+、追加条項 {0}	, additional clauses {0}
+相手の要求 想定総額{0}が上限{1}を超えるため	because their demand, expected total {0}, exceeds the limit {1}
+相手の条件の頭金が移籍予算の残りを超えるため	because the upfront fee in their terms exceeds the remaining transfer budget
+{0}、{1}して対案（{2}/{3}回目）	{0}, counter-offer {1} (round {2} of {3})
+送信記録ができない	the record cannot be saved
+{0}。FMで送信確認	{0}. Sent according to FM
+{0}。FMで照合待ち	{0}. Being checked in FM
+{0}。FMで別の結果を確認	{0}. FM shows a different result
+先発補強の切替日。条件を確認した期限付移籍へ切替	The date to change plans for the starter has come. Switching to the confirmed loan
+撤回前にオファーID・選手・買い手・売り手が一致するFMの行を確認できない	FM's row with the same offer ID, player, buyer and seller cannot be confirmed before withdrawing
+交渉：{0}（{1}）：{2}	Negotiation: {0} ({1}): {2}
+{0}は{1}で先に合意したため、選手との交渉を打ち切る（{2}）	Talks with the player are broken off because {1} was agreed first for {0} ({2})
+延期を承諾	Delay accepted
+獲得契約：{0}：「{1}」→ 延期を承諾して合意を保つ（{2}）。{3}	Signing contract: {0}: "{1}" → delay accepted, the agreement stands ({2}). {3}
+契約交渉の開始通知を1件に特定できない。FMで確認	The message starting contract talks cannot be narrowed down to one. Check in FM
+獲得契約：{0}：契約交渉を開始（{1}）	Signing contract: {0}: contract talks started ({1})
+相手の返事を1件に特定できないため返答していない（一致{0}件）。FMで確認	Not answered because the other club's reply cannot be narrowed down to one ({0} match). Check in FM
+相手の返答に対応するFMオファーを開けない。再照合待ち	The FM offer behind their reply does not open. Waiting to check again
+FMの返答総額を再照合。交渉画面£{0}、通知£{1}	Checking the total of the reply in FM again. Negotiation screen £{0}, message £{1}
+財政を読み取れないため返答を保留	Reply on hold because the finances cannot be read
+上限を決められないため返答を保留	Reply on hold because no limit can be set
+交渉：{0}（{1}）→ {2}	Negotiation: {0} ({1}) → {2}
+対案の範囲内だが送れないため返答を保留。{0}	Within range for a counter-offer, but it cannot be sent, so the reply is on hold. {0}
+撤回前に相手の要求総額と予算判定を再照合中	Checking their total demand against the budget again before withdrawing
+返答前にオファーID・選手・買い手・売り手が一致するFMの行を確認できない	FM's row with the same offer ID, player, buyer and seller cannot be confirmed before replying
+相手の条件 総額{0}（上限{1}）を承諾	Their terms accepted, total {0} (limit {1})
+{0}は他の選手で合意済み	{0}: already agreed with another player
+移籍予算を超える（相手の条件 総額{0}）	Exceeds the transfer budget (their terms, total {0})
+相手の条件 総額{0}が上限{1}を超える	Their terms, total {0}, exceed the limit {1}
+交渉：{0}への返答：{1}	Negotiation: reply to {0}: {1}
+{0}への初回送信をFM移籍活動で確認（#{1}）。移籍金の上限 {2}。	First offer to {0} confirmed in FM's transfer activity (#{1}). Fee limit {2}.
+FMの移籍活動で提示中を確認	Offer on the table, confirmed in FM's transfer activity
+移籍活動から一時的に消えたため、選手契約と移籍予算の確保を維持して再照合	Gone from the transfer activity for the moment, so the player contract and reserved budget are kept and checked again
+{0}{1}）が無いことを再確認。次の候補へ進む	{0}{1}) confirmed as gone. Moving on to the next target
+  台帳に記録なし	  no records
+  獲得の自動処理を保留：台帳にFMのゲーム内日付より後の記録あり	  Automatic signings on hold: a record is dated later than FM's in-game date
+台帳の日付 {0} はFMのゲーム内日付より後（照合保留）	record dated {0}, later than FM's in-game date (check on hold)
+一致	match
+予備交渉の終了を確認済み	end of pre-contract talks confirmed
+状態差あり	different state
+FMの自チーム所属を確認	FM shows him at our club
+初回送信の結果を照合待ち	waiting for the result of the first offer
+FMオファーID未記録	FM offer ID not recorded
+FMで未確認	not confirmed in FM
+FMの表示を確認	as shown in FM
+ ／ 返答 {0}の結果を照合待ち	 / waiting for the result of the reply {0}
+合意総額を確認待ち	waiting for the agreed total
+  {0} {1}{2}　台帳 {3}{4}　{5}{6}	  {0} {1}{2}   records {3}{4}   {5}{6}
+ ／ 選手契約 {0}	 / player contract {0}
+    台帳の終了根拠：{0}	    reason for closing in the records: {0}
+同じFMオファーの選手契約段階を再確認	the player contract stage of the same FM offer is confirmed again
+FMの移籍活動で拒否を確認	refusal confirmed in FM's transfer activity
+獲得契約：{0}：売り手が保留したまま取消になり不成立。保留の理由：{1}	Signing contract: {0}: fell through, cancelled while the seller had it on hold. Reason for the hold: {1}
+FMの移籍活動で成立を確認	completion confirmed in FM's transfer activity
+FMの移籍活動で選手の契約合意を確認	the player's agreement is confirmed in FM's transfer activity
+本人合意・労働許可待ち	player agreed, waiting for the work permit
+FMの最終承認段階	final approval in FM
+獲得契約：{0}：FMの移籍活動で{1}を確認	Signing contract: {0}: {1} confirmed in FM's transfer activity
+FMの移籍活動で確認。	Confirmed in FM's transfer activity.
+FMの移籍活動で選手契約段階を確認	player contract stage confirmed in FM's transfer activity
+獲得契約：{0}の合意額を同じFMオファーで照合 £{1} → £{2}	Signing contract: agreed fee for {0} matched with the same FM offer £{1} → £{2}
+交渉：{0}の相手クラブをFMのオファー#{1}に合わせる（{2}→{3}）	Negotiation: the club of {0} is set to match FM offer #{1} ({2}→{3})
+移籍が成立（{0}←{1}、移籍金{2}）	transfer completed ({0}←{1}, fee {2})
+相手が拒否した（メモリの記録）	refused by the other club (record in memory)
+合意済み・未実行（発効{0}）	agreed, not yet carried out (effective {0})
+交渉：メモリの記録を読めなかった：	Negotiation: the record in memory could not be read: 
+相手の要求総額とFMの交渉画面を再照合中	Checking their total demand against FM's negotiation screen again
+要求の承諾前に一致するFMの移籍活動を確認できない	The matching FM transfer activity cannot be confirmed before accepting their demand
+想定総額{0}（上限{1}：SD{2}・妥当額{3}×{4}）で要求を承諾	demand accepted at an expected total of {0} (limit {1}: DoF {2}, fair value {3}×{4})
+要求を承諾	Demand accepted
+移籍予算を超える（想定総額{0}）	exceeds the transfer budget (expected total {0})
+想定総額{0}が上限{1}（SD{2}・妥当額{3}×{4}）を超える	expected total {0} exceeds the limit {1} (DoF {2}, fair value {3}×{4})
+{0}は同じ役割の他の選手で合意したため撤回	withdrawn because another player was agreed for the same role: {0}
+SD方針：{0}	DoF's policy: {0}
+提示は保留（契約期間は監督が調整）	Offer on hold (the manager adjusts the contract length)
+未提示	No offer made
+ERROR 送信済み。FMで契約更新を確認できなかった。	ERROR Sent, but the renewal could not be confirmed in FM.
+契約の最終確定待ち。	Waiting for the contract to be finalised.
+旧記録に契約の送信・成立を確認できる情報なし。	The old record does not show whether the contract was sent or signed.
+{0} 契約成立は未確認。	{0} Signing not confirmed.
+ERROR 交渉結果を取得できない。	ERROR The result of the talks cannot be read.
+旧記録	Old record
+旧版の記録に提示・成立の証拠なし	The old version's record has no proof of an offer or a signing
+理由の記録なし	no reason recorded
+交渉ログの保存：	Saving the negotiation log: 
+高額なら売却	Sell for a high fee
+加入から1年たっていないので、こちらからは売りに出さない	Signed less than a year ago, so we do not offer him for sale
+若手指導が高いSDは若い獲得を2年見る。こちらからは売りに出さない	A DoF good with youngsters gives young signings 2 years. We do not offer him for sale
+リーグ戦{0}試合出場で£{1}	£{1} after {0} league appearances
+{0}の{1}%	{1}% of {0}
+次回売却益	profit from the next sale
+次回移籍金	the next transfer fee
+頭金£{0}と12か月ごとの分割{1}回（合計£{2}）	£{0} upfront and {1} yearly instalments (total £{2})
+買い戻し額£{0}	buy-back £{0}
+提携先への育成貸出：{0}。{1}	Youth loan to affiliate: {0}. {1}
+{0}は、	{0} is offered
+レンタル期間中、	during the loan
+として扱うという条件を提示	as playing time
+育成貸出の打診	Youth loan enquiry
+選手移動	Player move
+提携先への{0}を開始できない	The {0} to the affiliate cannot be started
+現在のFMセーブ・提携条件を確認できない	The current FM save and affiliation terms cannot be confirmed
+当クラブ所属で貸出中でない選手を確認できない	No player of our club who is not on loan can be confirmed
+FMの育成貸出打診と行き先を照合できない	The youth loan enquiry and its destination cannot be matched in FM
+{0}の起用条件「{1}」のため保留。先発レギュラー以上が必要	On hold because the playing time at {0} is "{1}". Regular starter or better is needed
+FMの操作と選んだ提携先を照合できない	The FM action and the chosen affiliate cannot be matched
+進行中の放出があるか、FMの移籍活動を確認できない	A departure is in progress, or FM's transfer activity cannot be confirmed
+FMセーブ・育成貸出の設定や候補が変わった	The FM save, the youth loan setting or the candidate changed
+プランナー外か期限付移籍可の条件を再確認できない	Being outside the planner or available for loan cannot be confirmed again
+設定が変わったか、前回の育成貸出打診の照合期間中	The setting changed, or the last youth loan enquiry is still being checked
+打診先か起用条件が変わった	The club approached or the playing time changed
+同じ日の操作を記録済み、またはセーブを確認できない	Already done on the same day, or the save cannot be confirmed
+{0}への移動をFMで確認	The move to {0} is confirmed in FM
+{0}への{1}をFMが受理（{2}）。結果は照合待ち	FM accepted the {1} to {0} ({2}). Waiting for the result
+{0}への{1}の送信結果を確認できない	The result of the {1} to {0} cannot be confirmed
+{0}への{1}をFMが受理。結果は照合待ち	FM accepted the {1} to {0}. Waiting for the result
+意図と違う状態：{0}	Not the intended state: {0}
+見送り（移籍活動から消えた）	Passed (gone from the transfer activity)
+移籍：{0}：照合待ちの返答をFMで確認：{1}（FMオファー #{2}）	Transfer: {0}: pending reply confirmed in FM: {1} (FM offer #{2})
+FM移籍活動で返答を確認。FMオファー #{0}。	Reply confirmed in FM's transfer activity. FM offer #{0}.
+契約段階	Contract stage
+拒否	Refused
+相手の返答待ち	Waiting for the other club
+契約要望	Contract request
+が個人的な問題に関する話し合いを希望	 wants to talk about a personal matter
+面談の開始を照合待ち	waiting to confirm the start of the meeting
+返答を照合待ち	waiting to check the reply
+SD保留	Held by the DoF
+同じ選手の契約評価を確認できない	No contract assessment for the same player can be confirmed
+SDは契約見直しを推奨	The DoF recommends a new contract
+SDは更新見送りを推奨	The DoF recommends no renewal
+SDは現契約の維持を推奨	The DoF recommends keeping the current contract
+SDは契約判断を保留	The DoF holds the contract decision
+更新交渉の許可あり。条件を確認してから進める	Renewal talks are permitted. Terms are checked before going on
+更新交渉の許可待ち。選手には交渉開始を約束しない	Waiting for permission to renew. No talks are promised to the player
+。FMの会話中継を確認待ち	. Waiting for the conversation link to FM
+。FMで対応できる返答を確認待ち	. Waiting to see which replies FM offers
+FMで返答の結果を確認	The result of the reply is confirmed in FM
+面談に返答済み	Meeting answered
+契約要望後の延長交渉：{0}：{1}	Renewal talks after a contract request: {0}: {1}
+面談後の交渉結果	Result of the talks after the meeting
+残りすべての移籍オファーを拒否	Reject all remaining transfer offers
+FMのSDに委任	Left to FM's DoF
+トップチームの評価に入っていない選手。判断材料がないためFMのSDに任せる	He is not in the first team's ratings. Nothing to judge by, so it is left to FM's DoF
+現行契約の満了後に加入するためのオファー。移籍金がなく対案の対象がないため、FMの担当者に任せる	An offer to join after his current contract. There is no fee to counter, so it is left to FM's staff
+SD保留（正式オファーの照合待ち）	Held by the DoF (formal offer being checked)
+FMの移籍活動を確認待ち	Waiting for FM's transfer activity
+{0}。FMオファー #{1} {2}。{3}	{0}. FM offer #{1} {2}. {3}
+売却後{0}は{1}人、{2}、週給£{3}が浮く、提示{4}／SD評価額{5}（{6}）	{1} {0} after the sale, {2}, wages £{3} saved, offer {4} / DoF's valuation {5} ({6})
+代わりなし	no replacement
+代わりあり	replacement available
+{0}倍	{0}×
+比較不可	not comparable
+非売却	Not for sale
+承諾を推奨	Acceptance recommended
+SDが対案	Counter-offer by the DoF
+（FFP未達で×{0}）	 (×{0} because FFP is not met)
+売却不可の選手は拒否	Offers for players not for sale are rejected
+非売却はSD評価額の{0}倍以上で承諾、未満は拒否{1}	Not for sale: accepted from {0}× the DoF's valuation, rejected below{1}
+売却推奨はSD評価額の{0}倍以上で承諾、{1}倍以上は対案、未満は拒否{2}	Sale recommended: accepted from {0}× the DoF's valuation, counter-offer from {1}×, rejected below{2}
+高額なら売却はSD評価額の{0}倍以上で承諾、{1}倍以上は対案、未満は拒否{2}	Sell for a high fee: accepted from {0}× the DoF's valuation, counter-offer from {1}×, rejected below{2}
+積極売却はSD評価額の{0}倍以上で承諾、未満は対案{1}	Actively sell: accepted from {0}× the DoF's valuation, counter-offer below{1}
+{0}はSD評価額の{1}倍以上で承諾、未満は拒否{2}	{0}: accepted from {1}× the DoF's valuation, rejected below{2}
+。{0}、売却基準に{1}上乗せ	. {0}, {1} added to the sale standard
+金額をSD評価額と比べられないので見送り	passed because the amount cannot be compared with the DoF's valuation
+（代役の費用を下回らない線）	 (not below the cost of a replacement)
+。大会登録の枠を超えるので放出する選手{0}	. To be released because the registration limit is exceeded{0}
+（締切まであと{0}日。近づくほど承諾の線を下げる）	 ({0} days to the deadline. The acceptance line drops as it gets closer)
+{0}（{1}、{2}歳）。{3}。判断基準：{4}{5}。{6}	{0} ({1}, {2}). {3}. Standard: {4}{5}. {6}
+買取条件付き貸出	loan with purchase terms
+売却（分割払い付き）	sale (with instalments)
+移籍：{0}	Transfer: {0}
+再起動前と同じFMの状態（移籍の動き・要対応）：今日の返答と放出の確認は済んでいるので読み直さない	FM is in the same state as before the restart (transfer moves, action needed): today's replies and departures are already checked and not read again
+移籍：{0}：{1}（{2}）	Transfer: {0}: {1} ({2})
+。FM移籍活動で見送りの結果を照合待ち	. Waiting for the rejection in FM's transfer activity
+SDが進行必須の貸出を見送り	The DoF turns down a loan that blocked progress
+。すでに他クラブが契約手続き中のため、FMの要対応オファーを拒否	. Another club is already completing a contract, so the offer needing action in FM is rejected
+。保証買取額がSDの売却条件を満たす根拠がなく、FMの要対応オファーを拒否	. Nothing shows that the guaranteed purchase fee meets the DoF's sale terms, so the offer needing action in FM is rejected
+。他クラブが契約手続き中。FMの要対応通知から個別のオファーを拒否	. Another club is completing a contract. The offer is rejected from FM's message needing action
+。保証額の明細 {0}	. Guaranteed amount in detail: {0}
+{0}、{1}に移籍オファー	{0}, transfer offer for {1}
+SDが条件確認	Terms being checked by the DoF
+{0}。FMオファー #{1}。FM移籍活動に要返答の売却オファー	{0}. FM offer #{1}. A sale offer needs a reply in FM's transfer activity
+FMの状態を確認できない	the state in FM cannot be confirmed
+{0}。FMオファー #{1}（{2}）。{3}	{0}. FM offer #{1} ({2}). {3}
+FMで正式対案後の返答待ち	waiting for a reply after the formal counter-offer in FM
+要返答：{0}{1}	Reply needed: {0}{1}
+出場時の相手給与負担 {0}％	their share of wages when he plays {0}%
+給与負担未確認	wage share unknown
+買取条項付き。SDが起用・給与・買取条件を評価	With purchase clause. The DoF weighs playing time, wages and purchase terms
+育成貸出候補。起用見込みを確認して最終判断	Candidate for a youth loan. Final decision after checking playing time
+チームの戦力と起用条件を確認して最終判断	Final decision after checking the squad's strength and playing time
+、買取額に含めない条項 {0}	, clauses not counted in the purchase fee {0}
+、起用 {0}、給与負担 出場時{1}%／未出場時{2}%	, playing time {0}, wage share when playing {1}% / not playing {2}%
+条件承諾済み	Terms accepted
+FMの返答状態を確認待ち	Waiting for the state of the reply in FM
+{0}。FMオファー #{1}。月額 {2}。{3}{4}。{5}	{0}. FM offer #{1}. Monthly fee {2}. {3}{4}. {5}
+FMで最終承認待ち	Waiting for final approval in FM
+FMで承認の反映待ち	Waiting for the approval to show in FM
+FMで承認段階を確認中	Checking the approval stage in FM
+契約手続き中	Completing the contract
+FMで対案後の返答待ち	waiting for a reply after the counter-offer in FM
+FM放出の移籍活動 {0}件、{1}秒	FM transfer activity, departures: {0}, {1} s
+買取条項の詳細を取得できない	details of the purchase clause cannot be read
+{0}（保証買取額 £{1}）	{0} (guaranteed purchase fee £{1})
+複数条項の適用順を確認待ち	waiting to confirm the order in which several clauses apply
+保証買取額を確認できない	the guaranteed purchase fee cannot be confirmed
+合意済みの出場時間	agreed playing time
+出場時の給与率	wage share when playing
+未出場時の給与率	wage share when not playing
+。FMの受信オファーが判断時と一致しないため対案を出さない	. No counter-offer because the offer in FM no longer matches the one judged
+。FMの下書きを戻したが条件が受信オファーと一致しない	. FM's draft was discarded but the terms do not match the offer received
+。FMの対案開始条件を確認できない（{0}）	. FM's conditions for starting a counter-offer cannot be confirmed ({0})
+。対案を出せず、保証される買取額がSDの売却下限に届くため今の条件で承諾（{0}）	. No counter-offer is possible and the guaranteed purchase fee reaches the DoF's minimum, so the current terms are accepted ({0})
+。対案を出せず、保証される買取額がSDの売却下限に届かないため見送り	. No counter-offer is possible and the guaranteed purchase fee does not reach the DoF's minimum, so it is rejected
+SDが見送り（基準未満・対案不可）	Rejected by the DoF (below standard, no counter-offer possible)
+対案の結果を照合待ち	Waiting for the result of the counter-offer
+。この条件への対案を本日送信済み。FMの反映待ち	. A counter-offer to these terms was already sent today. Waiting for FM
+対案に応じず	Counter-offer not accepted
+。対案に相手が応じず元の条件のままのため見送り（{0}）	. Rejected because they did not respond to the counter-offer and the terms are unchanged ({0})
+SDが見送り（対案に応じず）	Rejected by the DoF (counter-offer not accepted)
+。FMで起用条件を変更できない	. The playing time cannot be changed in FM
+。FMの起用条件変更を照合できない	. The change of playing time cannot be verified in FM
+。出場時の給与負担を変更できない	. The wage share when playing cannot be changed
+。未出場時の給与負担を変更できない	. The wage share when not playing cannot be changed
+。買取額を書き換えられない	. The purchase fee cannot be changed
+。この受信条件には対案処理の記録あり	. A counter-offer to these terms is already recorded
+。送信履歴を保存できないため対案を保留	. Counter-offer on hold because the record cannot be saved
+。起用 {0}、給与負担 {1}%／{2}%{3}で正式対案。FM移籍活動で交渉済み	. Formal counter-offer with playing time {0}, wage share {1}%/{2}%{3}. Negotiated according to FM's transfer activity
+。FM移籍活動で対案後の状態をまだ確認できない	. The state after the counter-offer cannot be confirmed in FM's transfer activity yet
+、買取額 {0}	, purchase fee {0}
+提携クラブ：FMの一覧を確認できなかった	Affiliates: FM's list could not be confirmed
+提携クラブ：FMで確認 {0}件	Affiliates: {0} confirmed in FM
+  {0}、FMの提携条件 {1}{2}	  {0}, terms in FM {1}{2}
+クラブID {0}	club ID {0}
+表示なし	not shown
+（自クラブから貸し出せる）	 (takes our players on loan)
+提携クラブ：FMの一覧と条件欄を照合できなかった	Affiliates: FM's list and terms could not be matched
+提携クラブ：自クラブから貸し出せる提携先 {0}（FMの提携条件）。同条件の育成貸出で優先	Affiliates: {0} take our players on loan (FM's terms). Preferred for youth loans on equal terms
+提携クラブの貸出設定：	Loans to affiliates: 
+SDが見送り（貸出対象外）	Rejected by the DoF (not for loan)
+SDが見送り（今季のプランナーの選手）	Rejected by the DoF (in this season's planner)
+。今季のチームプランナーにいて、監督が貸出可にしていない	. He is in this season's team planner and the manager has not made him available for loan
+SDが見送り（欧州大会の自クラブ育成枠）	Rejected by the DoF (club-trained place for Europe)
+SDが買取付き貸出の見送りを判断	Loan with purchase rejected by the DoF
+。監督の売却不可方針により買取付き貸出を見送る	. Loan with purchase rejected because the manager marked him not for sale
+。買取の最大額 £{0} がSDの売却基準 £{1} に届かない	. The highest purchase fee £{0} does not reach the DoF's sale standard £{1}
+SDが買取付き貸出を見送り	Loan with purchase rejected by the DoF
+SD保留（起用・給与条件を取得できない）	Held by the DoF (playing time and wage terms cannot be read)
+他の貸出先と契約手続き中	completing a contract with another loan club
+SDが見送り（他クラブと契約手続き中）	Rejected by the DoF (completing a contract with another club)
+SDが見送り（ユースで育てる）	Rejected by the DoF (developed in the youth team)
+。ユース評価：{0}。クラブに残す	. Youth assessment: {0}. He stays at the club
+SDが見送り（戦力として残す）	Rejected by the DoF (needed in the squad)
+。戦力として残す（{0}、{1}、{2}{3}番手）	. Needed in the squad ({0}, {1}, {2}{3} in line)
+。自クラブから貸し出せる提携先として優先	. Preferred as an affiliate that takes our players on loan
+対案候補	Counter-offer candidate
+SD保留（他クラブと契約手続き中）	Held by the DoF (completing a contract with another club)
+SD保留（保証買取額を確認できない）	Held by the DoF (guaranteed purchase fee cannot be confirmed)
+SD保留（売却対象・下限を確認）	Held by the DoF (checking whether he is for sale and at what minimum)
+SD保留（保証買取額が売却下限未満）	Held by the DoF (guaranteed purchase fee below the minimum)
+。SDの売却下限 £{0}	. DoF's minimum £{0}
+保証される買取額を確定できない	the guaranteed purchase fee cannot be settled
+売却対象の選手ではない	he is not for sale
+保証される買取額がSDの売却下限に届かない	the guaranteed purchase fee does not reach the DoF's minimum
+。{0}ため見送り（{1}）	. Rejected: {0} ({1})
+SDが見送り（{0}）	Rejected by the DoF ({0})
+貸出を推奨	Loan recommended
+条件付き買取の貸出を推奨	Loan with conditional purchase recommended
+買取義務付き貸出を推奨	Loan with obligation to buy recommended
+見送りを送信。	Rejection sent.
+自動オファー対応がオフ。	Automatic replies to offers are off.
+現在の期限付きオファーを確認できない。	The current loan offer cannot be confirmed.
+買取条件が変わったため再評価待ち。	The purchase terms changed. Waiting for a new assessment.
+FMで返答できる状態ではない。	FM does not allow a reply right now.
+他クラブの契約手続きを確認できない。	The contract with the other club cannot be confirmed.
+貸出条件が変わったため再評価待ち。	The loan terms changed. Waiting for a new assessment.
+個別の通知を一意に確認できない。	The message for this offer cannot be narrowed down to one.
+個別のオファー交渉画面を確認できない。	The negotiation screen of this offer cannot be confirmed.
+個別の拒否ボタンを確認できない。	The reject button of this offer cannot be confirmed.
+FM移籍活動で見送りの結果を照合待ち。	Waiting for the rejection in FM's transfer activity.
+期限付きオファーを選ぶ。	Choose a loan offer.
+この選手は契約手続き中。	This player is completing a contract.
+FMの下書きを戻したが条件が受信オファーと一致しない。	FM's draft was discarded but the terms do not match the offer received.
+個別の承諾通知を一意に確認できない。	The acceptance message for this offer cannot be narrowed down to one.
+FMの受信条件を承諾できる状態ではない（{0}）。	The terms received cannot be accepted in FM ({0}).
+現在のオファーを承諾できない。	The current offer cannot be accepted.
+個別の途中承諾ボタンを確認できない。	The interim accept button of this offer cannot be confirmed.
+個別オファーの承諾を送信	Acceptance of the offer sent
+送信を確認できない	sending cannot be confirmed
+条件を承諾。契約手続き中。	Terms accepted. Completing the contract.
+FM移籍活動で承諾後の状態を照合待ち。{0}	Waiting for the state after acceptance in FM's transfer activity. {0}
+頭金 {0}（£{1}）	upfront {0} (£{1})
+算定した確定移籍金 £{0}	calculated guaranteed fee £{0}
+SDが見送り	Rejected by the DoF
+。FM移籍活動で拒否を確認	. Rejection confirmed in FM's transfer activity
+。拒否操作の応答あり、FMで照合待ち	. FM responded to the rejection; being checked in FM
+。拒否操作の応答を確認できない	. No response to the rejection can be confirmed
+プランナーと負傷状況から必要なGKとして残す	Kept as a needed goalkeeper, given the planner and injuries
+FMで期限付移籍で加入中	here on loan according to FM
+。FMで契約の所属を確認できない	. His contract club cannot be confirmed in FM
+。旧台帳の対案額が現在のFMオファーと同じ案件か確認待ち	. Waiting to confirm whether the counter-offer in the old records belongs to the same FM offer
+SDが再提示を承諾	Improved offer accepted by the DoF
+返答の結果を照合待ち	Waiting for the result of the reply
+{0}。FMオファー #{1}。対案に応じた再提示 £{2}、SDの下限 £{3}。通知で「{4}」（{5}）{6}	{0}. FM offer #{1}. Improved offer £{2} after our counter, DoF's minimum £{3}. "{4}" in the message ({5}){6}
+{0}。FMオファー #{1}。FMの下書きが編集中。受信した条件を確認待ち	{0}. FM offer #{1}. FM's draft is being edited. Waiting to confirm the terms received
+（分割込み）	 (including instalments)
+{0}。FMオファー #{1}。確定移籍金 £{2}{3}。{4}	{0}. FM offer #{1}. Guaranteed fee £{2}{3}. {4}
+。分割払い込みの確定移籍金を確認できない	. The guaranteed fee including instalments cannot be confirmed
+。主力売却の確定額を確認できない	. The guaranteed amount for selling a key player cannot be confirmed
+。保証額を確認できず保留	. On hold because the guaranteed amount cannot be confirmed
+。{0}の契約中オファーの保証額 £{1}	. Guaranteed amount of the offer from {0} now at the contract stage £{1}
+。将来の復帰に備え、保証額を維持して買い戻しを打診	. Buy-back proposed with the guaranteed amount kept, in view of a later return
+売却条件を承諾可能	Sale terms acceptable
+SDが見送り（他クラブの条件が上）	Rejected by the DoF (another club offers better terms)
+SDが最良の条件を承諾	Best terms accepted by the DoF
+{0}。FMオファー #{1}。現在の保証額 £{2}、SDの下限 £{3}。{4}の条件を満たす{5}{6}	{0}. FM offer #{1}. Current guaranteed amount £{2}, DoF's minimum £{3}. Meets the conditions for {4}{5}{6}
+。他クラブと契約手続き中	. Completing a contract with another club
+。{0}の方が高い	. {0} offers more
+。競合{0}件の中で保証額が最も高い	. Highest guaranteed amount among {0} rival offers
+。対案{0}に相手が応じず、保証額 £{1} は下限 £{2} 未満のまま	. No response to counter-offer {0}; the guaranteed amount £{1} stays below the minimum £{2}
+売却対案 #{0} {1} 目標：合計 {2}（SD評価額 {3}）＝ 確定 {4}{5}	Sale counter-offer #{0} {1} target: total {2} (DoF's valuation {3}) = guaranteed {4}{5}
+ ＋ 相手の出場数ボーナス {0}	 + their appearance bonus {0}
+ ＋ 出場数ボーナス {0}	 + appearance bonus {0}
+売却対案 #{0} {1} 増額後：FM応答 {2}、指定頭金 {3}、FM頭金 {4}、確定総額 {5}。承諾下限 {6}、交渉目標 {7}	Sale counter-offer #{0} {1} after the raise: FM response {2}, upfront asked {3}, upfront in FM {4}, guaranteed total {5}. Minimum {6}, target {7}
+あり	yes
+増額後の頭金と分割総額を照合できない	the raised upfront fee and instalments cannot be matched
+売却対案 #{0} {1} 増額：FM応答 {2}、指定 {3}、頭金 {4}、確定総額 {5}。直前 {6}、承諾下限 {7}、交渉目標 {8}	Sale counter-offer #{0} {1} raise: FM response {2}, asked {3}, upfront {4}, guaranteed total {5}. Before {6}, minimum {7}, target {8}
+売却対案 #{0} {1} 増額{2}回目：FM応答 {3}、頭金 {4}、確定総額 {5}。直前 {6}、承諾下限 {7}、交渉目標 {8}	Sale counter-offer #{0} {1} raise {2}: FM response {3}, upfront {4}, guaranteed total {5}. Before {6}, minimum {7}, target {8}
+頭金増額の応答を確認できない	no response to the raised upfront fee can be confirmed
+増額後の確定総額を取得できない	the guaranteed total after the raise cannot be read
+増額後の確定総額が直前の金額を超えない	the guaranteed total after the raise is not above the one before
+売却条項の変更を照合できない	the change of the sale clauses cannot be matched
+買い戻しを付けられない	a buy-back cannot be added
+。売却条項を追加：{0}	. Sale clauses added: {0}
+売却対案 #{0} {1} 条項：{2}	Sale counter-offer #{0} {1} clauses: {2}
+売却対案 #{0} {1} 送信前：確定総額 {2}、承諾下限 {3}、交渉ボタン {4}（{5}）	Sale counter-offer #{0} {1} before sending: guaranteed total {2}, minimum {3}, negotiate button {4} ({5})
+取得	read
+特定できない	cannot be identified
+対案保留	Counter-offer on hold
+。送信直前の再照合で停止（状態 {0}、確定総額 {1}、下書き {2}）	. Stopped by the last check before sending (state {0}, guaranteed total {1}, draft {2})
+売却対案 #{0} {1}：{2}	Sale counter-offer #{0} {1}: {2}
+。この受信条件への対案は送信済みのため保留	. On hold because a counter-offer to these terms was already sent
+SDが対案送信	Counter-offer sent by the DoF
+。保証額 £{0} で正式対案。FM移籍活動で相手の返答待ち	. Formal counter-offer with a guaranteed £{0}. Waiting for the other club in FM's transfer activity
+。対案操作の応答あり、FMで照合待ち	. FM responded to the counter-offer; being checked in FM
+。対案操作の応答を確認できない	. No response to the counter-offer can be confirmed
+。確定総額 {0}、承諾下限 {1}、交渉ボタン {2}{3}	. Guaranteed total {0}, minimum {1}, negotiate button {2}{3}
+。買い戻し交渉不可。元の保証額を再確認し通常の売却判断に戻す	. A buy-back cannot be negotiated. The original guaranteed amount is checked again and the normal sale decision applies
+。売却オファー通知が複数あり承諾対象を特定できない	. Several messages about sale offers; the one to accept cannot be identified
+。保証額が変わったため再評価待ち	. The guaranteed amount changed. Waiting for a new assessment
+。FM移籍活動で個別の途中承諾ボタンを確認待ち	. Waiting for the interim accept button in FM's transfer activity
+移籍活動から送信	sent from the transfer activity
+移籍活動での操作を照合待ち	waiting for the result of the action in the transfer activity
+承諾の結果を照合待ち	waiting for the result of the acceptance
+。売却条件の途中承諾操作（{0}）	. Interim acceptance of the sale terms ({0})
+{0} #{1} 選手{2} {3}←{4} {5} 段階{6} {7}{8}	{0} #{1} player {2} {3}←{4} {5} stage {6} {7}{8}
+入	in
+出	out
+（契約満了前）	 (before the contract expires)
+ 発効{0}	 effective {0}
+移籍オファー：FMの移籍オファーの一覧が見つからない	Transfer offers: FM's list of transfer offers was not found
+（フリー）	 (free)
+今季	This season
+来季	Next season
+再来季	Season after next
+プランナー：{0}が読めない	Planner: {0} cannot be read
+プランナー：{0} {1}の選手を取得できない	Planner: the players of {0} {1} cannot be read
+プランナー：FMのセーブを照合できない	Planner: FM's save cannot be matched
+【プランナー {0}】	[Planner {0}]
+  {0}（{1}、層{2}）：{3}	  {0} ({1}, depth {2}): {3}
+{0}（トップチーム外）	{0} (outside the first team)
+(推奨)	 (recommended)
+（推奨）	 (recommended)
+基準日の年齢を確認できない	the age on the reference date cannot be confirmed
+基準日時点で{0}歳。免除の年齢上限{1}歳を超える	{0} on the reference date. Over the exemption age {1}
+基準日時点で{0}歳。クラブ加入日は未確認	{0} on the reference date. Date of joining the club unknown
+基準日時点で{0}歳。取得したクラブ加入日からは在籍{1}年に届かない	{0} on the reference date. Less than {1} years at the club by the joining date read
+基準日時点で{0}歳。取得したクラブ加入日は在籍年数の基準内。FMの免除適用は確認待ち	{0} on the reference date. The joining date read meets the required years. Waiting to confirm FM's exemption
+大会登録：{0}のFM規定欄が前回確認から更新。最新のFM表示を使用	Competition registration: FM's rules for {0} changed since the last check. The latest ones in FM are used
+大会登録規定の履歴：	History of registration rules: 
+FMに登録枠が満員との表示あり。該当大会と選手の登録条件を確認	FM shows that the registration slots are full. Check the competition and the player's registration
+{0}の登録上限に到達。選手の免除と空き枠を確認	The registration limit of {0} is reached. Check exemptions and free slots
+{0}の確認時点で{1}は登録上限。現在の空き枠と選手の免除を確認	{1} was at the registration limit when checked on {0}. Check current free slots and exemptions
+{0}日（FM表示）	{0} days (as shown in FM)
+受付中	open
+受付外	closed
+大会登録規定：大会別の情報を確認できない	Registration rules: no details by competition can be confirmed
+大会登録規定：中継で確認した大会{0}件{1}	Registration rules: {0} competitions confirmed{1}
+（大会名未確認{0}件）	 ({0} without a confirmed name)
+{0}/{1}人	{0}/{1}
+登録人数未確認	number registered unknown
+、締切 {0}	, deadline {0}
+、締切表示 {0}	, deadline shown {0}
+  {0}：{1}、登録期間 {2}{3}	  {0}: {1}, registration window {2}{3}
+    FM登録済一覧 {0}人、未登録一覧 {1}人	    Registered in FM {0}, unregistered {1}
+（登録済一覧と一致 {0}人）	 ({0} match the registered list)
+    FM規定別の選手一覧　{0} {1}人{2}	    Players by FM rule   {0} {1}{2}
+  リーグの現状：{0}	  League now: {0}
+選手の大会登録資料　ID {0}	Registration data of the player   ID {0}
+セーブが変わったため選手の登録資料は保留	Registration data on hold because the save changed
+登録済一覧	registered list
+未登録一覧	unregistered list
+必要	needed
+不要	not needed
+  {0}　{1}　{2}。生年月日 {3}、クラブ加入日 {4}、国籍 {5}、労働許可 {6}	  {0}   {1}   {2}. Born {3}, joined the club {4}, nationality {5}, work permit {6}
+    年齢・在籍による登録免除　{0}	    Exempt by age or years at the club   {0}
+    育成区分 {0}／育成クラブ {1}／育成国 {2}	    Home-grown status {0} / trained at {1} / trained in {2}
+    FM登録画面の状態 {0}	    State on FM's registration screen {0}
+  大会別の登録済・未登録一覧で選手を確認できない	  The player is in neither the registered nor the unregistered lists
+規則データベース：必須リーグ {0}/{1}件（{2}）{3}	Rules database: required leagues {0}/{1} ({2}){3}
+。未収録 {0}	. Missing {0}
+{0} 資料 {1}（FMの対応項目未確認）	{0} document {1} (matching item in FM unconfirmed)
+例外・減枠の範囲（適用条件は未確認）	Range of exceptions and reductions (conditions unconfirmed)
+差あり・FM優先	differs, FM takes priority
+{0} FM {1}／資料 {2}（{3}）	{0} FM {1} / document {2} ({3})
+    実規則照合：{0}を読めない	    Check against real rules: {0} cannot be read
+    規則データベース未収録。現行FMの規定を使用	    Not in the rules database. FM's current rules are used
+    規則データベース未収録。現行FMの規定は未確認	    Not in the rules database. FM's current rules are unconfirmed
+、別シーズンまたは日付未確認のため参考照合	, for reference only because the season or date differs or is unknown
+公式資料	Official document
+FM観測記録 {0}	Observed in FM {0}
+現行FM優先	FM takes priority
+現行FM規定未確認	FM's current rules unconfirmed
+    規定照合（{0}、{1}{2}、{3}）　{4}	    Rule check ({0}, {1}{2}, {3})   {4}
+    実規則の補足：{0}	    Note on the real rules: {0}
+    出典：{0}{1}	    Source: {0}{1}
+大会登録の枠を超えるので放出する	released because the registration limit is exceeded
+{0}の大会登録に空きがない（登録対象{1}人、上限{2}人。未登録と加入予定を含む）。放出が先	{0} has no free registration slot ({1} to register, limit {2}, including unregistered and incoming players). Departures come first
+{0}の国外育成の登録枠に空きがない（{1}人、上限{2}人。未登録と加入予定を含む）。放出が先	{0} has no free slot for players trained abroad ({1}, limit {2}, including unregistered and incoming players). Departures come first
+大会登録：登録の一覧を読めないため前の内容のまま	Competition registration: the last contents are kept because the lists cannot be read
+登録締切日：FMの登録枠を確認できないため獲得を保留	Registration deadline day: signings on hold because FM's slots cannot be confirmed
+登録締切日：{0}	Registration deadline day: {0}
+登録	Registration
+欧州大会への備え	Preparing for Europe
+国内育成のみ{0}人、自クラブ育成{1}人（別途貸出{2}人）	trained in the country only {0}, trained at our club {1} (plus {2} on loan)
+編成目安{0}人。登録資格・免除は別途判定。在籍 {1}{2}	Target {0}. Eligibility and exemptions are judged separately. At the club {1}{2}
+。貸出中 {0}	. On loan {0}
+全員登録できる	all can be registered
+あと{0}人の放出が必要	{0} more must leave
+{0}登録対象{1}人（上限{2}人）、うち国外育成{3}人（上限{4}人）。未登録と加入予定を含み、合意済みの放出を除く{5}{6}{7}{8}{9}	{0}{1} to register (limit {2}), {3} of them trained abroad (limit {4}). Includes unregistered and incoming players, without agreed departures{5}{6}{7}{8}{9}
+締切{0}の時点で	At the deadline {0}: 
+。貸出から戻る{0}人（{1}）を含む	. Includes {0} returning from loan ({1})
+。FMの一覧は昨季のままなので、今季から登録の要る{0}人（{1}）を足す	. FM's list is still last season's, so {0} who need registration from this season are added ({1})
+。満了で退団する{0}人（{1}）を除く	. {0} leaving at the end of their contracts are excluded ({1})
+。FMで未登録{0}人	. {0} unregistered in FM
+。放出する選手：{0}{1}。締切に向けて放出・貸出で調整する	. To be released: {0}{1}. Sold or loaned before the deadline
+選べる選手がいない	nobody can be chosen
+。足りない分は監督の判断が必要	. The rest needs the manager's decision
+大会登録：{0}：{1}。{2}{3}	Competition registration: {0}: {1}. {2}{3}
+。締切まであと{0}日	. {0} days to the deadline
+同ポジションの控え候補なし	no backup candidate in the position
+控え候補 {0}	backup candidate {0}
+主力の解除条項発動：{0} → {1}。FMの通知と移籍活動が一致。{2}	Release clause of a key player triggered: {0} → {1}. FM's message and transfer activity match. {2}
+控え候補 {0}）	backup candidate {0})
+同等に近い控えは未確認）	no backup of nearly equal quality confirmed)
+主力の解除条項：{0}/{1}人確認{2}	Release clauses of key players: {0}/{1} confirmed{2}
+再起動用の保存分：	State saved for restarts: 
+代理人に市場の関心を確認	Agent asked about interest in the market
+関心あり	Interested
+本人に移籍の意思がない	the player does not want to move
+代理人がいない	No agent
+ほかの返答	Other reply
+{0}の記録：	{0} records: 
+代理人（{0}）：{1}	Agent ({0}): {1}
+{0}：{1}：返答を読めない（{2}）	{0}: {1}: the reply cannot be read ({2})
+→ オファーを待つと返答	→ he says he will wait for offers
+売却の基準価値の記録：	Sale valuation records: 
+SD評価額を固定：{0}：£{1}（{2}の移籍期間終了まで）	DoF's valuation fixed: {0}: £{1} (until the end of the {2} window)
+ - 市場価値	 - Market Value
+見るだけモード。	View-only mode.
+移籍リストへの自動掲載はオフ。	Automatic transfer listing is off.
+売却操作を実行中。	A sale action is in progress.
+トップチームの選手を確認できない。	The first-team player cannot be confirmed.
+FMで期限付移籍での加入中、または契約の所属を確認できないため売却保留。	Sale on hold because he is here on loan in FM, or his contract club cannot be confirmed.
+プランナーと負傷状況から必要なGKとして残す。	Kept as a needed goalkeeper, given the planner and injuries.
+SDの評価額を出せない。	The DoF cannot value him.
+掲載の状態が変わった。	The listing changed.
+移籍リストから外した。	Removed from the transfer list.
+希望額がSDの掲載と違うので、監督の掲載として残す。	The asking price differs from the DoF's listing, so it is kept as the manager's.
+掲載されていない。	Not listed.
+掲載下書きの本人を確認できない。	The player in the listing draft cannot be confirmed.
+FMの掲載選択肢に「ステータス未設定」がない。	FM's listing options contain no "Not set".
+別の掲載下書きを編集中。	Another listing draft is being edited.
+セーブが変わったため保留。	On hold because the save changed.
+掲載下書きの状態を確認できない。確定は保留。	The listing draft cannot be confirmed. Confirmation on hold.
+確定後の掲載状態を確認できない。	The listing cannot be confirmed afterwards.
+掲載済み。希望額 £{0}。	Already listed. Asking price £{0}.
+既存の掲載を確認できない。	The existing listing cannot be confirmed.
+現在の掲載状態を確認できない。	The current listing cannot be confirmed.
+掲載下書きの本人を確認できないか、編集中の下書きがある。	The player in the listing draft cannot be confirmed, or a draft is being edited.
+FMの掲載選択肢か市場価値を取得できない。	FM's listing options or the market value cannot be read.
+引き下げ先の希望額が FM の選択肢にない。	FM has no option for the lower asking price.
+セーブが変わったため掲載を保留。	Listing on hold because the save changed.
+掲載下書きの希望額・状態を確認できない。確定は保留。	The asking price or state of the listing draft cannot be confirmed. Confirmation on hold.
+既存の掲載が変わったため希望額の変更を保留。	The asking price stays because the existing listing changed.
+希望額を £{0} から £{1} に下げた。	Asking price lowered from £{0} to £{1}.
+希望額を £{0} に設定。	Asking price set to £{0}.
+移籍リストに掲載。希望額 £{0}。	Transfer listed. Asking price £{0}.
+この1週間にTransferRoomへ売り込み済み。	Already offered on TransferRoom within the last week.
+希望額つきの掲載を先に確認する。	The listing with asking price is checked first.
+監督の積極売却の指定か、掲載の状態を確認できない。	The manager's "Actively sell" order or the listing status cannot be confirmed.
+FMの売り込みの下書きを編集中。	The offer to clubs is being edited in FM.
+売り込みの希望額をFMで確認できない。	The asking price of the offer cannot be confirmed in FM.
+セーブか売却の指定が変わったため売り込みを保留。	On hold because the save or the order to sell changed.
+TransferRoomの送信ボタンがない。次の日付で再確認する。	TransferRoom has no send button. Checked again on the next date.
+セーブ・選手・掲載条件が変わったため売り込みを保留。	On hold because the save, player or listing changed.
+TransferRoomの送信ボタンかセーブを確認できない。	The TransferRoom send button or the save cannot be confirmed.
+売却条項を照合できないため売り込みを保留。	On hold because the sale clauses cannot be matched.
+セーブが変わったため売り込みを保留。	On hold because the save changed.
+TransferRoomの送信ボタンを確認できない。	The TransferRoom send button cannot be confirmed.
+TransferRoomの送信記録を保存できない。	The TransferRoom record cannot be saved.
+、条項 {0}	, clauses {0}
+TransferRoomの送信イベントをFMが受理。掲載希望額 £{0}{1}、結果は照合待ち。	FM accepted the TransferRoom offer. Asking price £{0}{1}, waiting for the result.
+TransferRoomの送信イベントをFMが受理。掲載なし、希望額 £{0}{1}、結果は照合待ち。	FM accepted the TransferRoom offer. Not listed, asking price £{0}{1}, waiting for the result.
+TransferRoomへの送信結果を照合待ち。	Waiting for the result of the TransferRoom offer.
+貸出の売り込みを保留	Loan offer on hold
+自クラブの売却可能な選手を確認できない	No sellable player of our club can be confirmed
+掲載状態を確認待ち	Waiting to confirm the listing
+進行中の売却・貸出案件を照合待ち	Waiting to check sales and loans in progress
+既存の移籍案件を優先。売り込みを保留	The existing transfer deal comes first. Offer on hold
+FMの貸出下書きを確認待ち	Waiting to confirm FM's loan draft
+貸出への切替を確認できない	The switch to a loan cannot be confirmed
+{0}の条項・金額をFMで確認できない。未送信	The clauses and amount of {0} cannot be confirmed in FM. Not sent
+貸出条件の再照合待ち	Waiting to check the loan terms again
+TransferRoomの送信操作を確認できない	The TransferRoom send action cannot be confirmed
+同条件の送信記録を確認待ち	Waiting to check the record of the same terms
+送信操作をFMが受理	FM accepted the action
+・自クラブ育成	, trained at our club
+・国内育成	, trained in the country
+売ると{0}は{1}人	After the sale {1} remain for {0}
+{0}になり、同等か半星以内の代役を確認できないので高額でなければ売らない	{0}, and no replacement of equal quality or within half a star is confirmed, so he is sold only for a high fee
+{0}になるが、代役 {1}（{2}）	{0}, but there is a replacement: {1} ({2})
+同等か半星以内の代役を確認できない{0}	no replacement of equal quality or within half a star is confirmed{0}
+。売却後に層が薄くなるため上積み	. Raised because the squad gets thin after the sale
+代役 {0}（{1}、{2}）{3}	Replacement {0} ({1}, {2}){3}
+同等以上	equal or better
+半星以内	within half a star
+、契約残り1年以内	, contract ends within 1 year
+貸出終了後の現スカッド評価	current squad rating after the loan
+現スカッドの控え	backup in the current squad
+ユースの昇格・来季計画	youth promotion or next season's plan
+獲得・期限付移籍の交渉中	transfer or loan being negotiated
+代理人・移籍予算を確認済み	agent and transfer budget confirmed
+同格クラブの同じ位置・同水準	same position and level at comparable clubs
+同格クラブの同じ位置・近い水準	same position and similar level at comparable clubs
+同格クラブの同水準	same level at comparable clubs
+同じ位置・同水準	same position and level
+相場	Market
+代役	Replacement
+SD評価額£{0}（相場・代役を読めない）	DoF's valuation £{0} (market and replacement unknown)
+移籍期間中は£{0}で固定。	Fixed at £{0} during the window.
+{0}{1}人の相場£{2}に自クラブの上乗せ（自チームの相場との差から）	{0}: market £{2} from {1} players, plus our club's premium (from the difference to the market of our own squad)
+相場は比較できる選手が少なく、代役の費用£{0}（{1}）から	too few comparable players for a market price, so from the cost of a replacement £{0} ({1})
+相場も代役も読めず、FMの価値で仮置き	neither market nor replacement known, FM's value used for now
+SD評価額£{0}（{1}{2}{3}{4}	DoF's valuation £{0} ({1}{2}{3}{4}
+。代役の費用£{0}（{1}）	. Cost of a replacement £{0} ({1})
+。獲れる代役は未確認	. No signable replacement confirmed
+契約残りは不明	contract length unknown
+契約残り約{0}年で大きく減額	large discount for about {0} years left on the contract
+契約残り約{0}年でやや減額	small discount for about {0} years left on the contract
+契約残り約{0}年	about {0} years left on the contract
+契約残り約{0}年で上積み	raised for about {0} years left on the contract
+{0}歳で伸びしろを上積み	raised for room to grow at {0}
+{0}歳で売り時を過ぎて減額	discount at {0}, past the best time to sell
+{0}歳（相場は同年代で比較）	aged {0} (market compared within the same age group)
+{0}歳で年齢の補正なし	no age adjustment at {0}
+セーブ情報の保存：	Saving the save data: 
+スカウト部門: {0}項目、個別スカウト{1}人	Scouting department: {0} items, {1} scouted players
+スカウト部門: 	Scouting department: 
+イングランド	England
+スペイン	Spain
+ドイツ	Germany
+イタリア	Italy
+フランス	France
+ポルトガル	Portugal
+オランダ	Netherlands
+ベルギー	Belgium
+ブラジル	Brazil
+アルゼンチン	Argentina
+トルコ	Türkiye
+スコットランド	Scotland
+オーストリア	Austria
+スイス	Switzerland
+デンマーク	Denmark
+クロアチア	Croatia
+セルビア	Serbia
+チェコ	Czechia
+ギリシャ	Greece
+ウクライナ	Ukraine
+アメリカ	U.S.A.
+メキシコ	Mexico
+コロンビア	Colombia
+ウルグアイ	Uruguay
+ノルウェー	Norway
+スウェーデン	Sweden
+ポーランド	Poland
+サウジアラビア	Saudi Arabia
+日本	Japan
+韓国	South Korea
+国際試合	International
+ヨーロッパ	Europe
+アフリカ	Africa
+アジア	Asia
+南アメリカ	South America
+北アメリカ	North America
+北中米カリブ海	CONCACAF
+オセアニア	Oceania
+世界	World
+ユース大会	Youth competitions
+大陸大会	Continental competition
+カップ戦・大陸大会をまとめて	Domestic and continental cups combined
+ユース大会をまとめて（SDの若手の傾向）	Youth competitions combined (DoF's liking for young players)
+国内	Domestic
+近隣の地域	Neighbouring regions
+大陸（推定）	Continent (estimated)
+世界（推定）	World (estimated)
+国内の一部（推定）	Part of the country (estimated)
+地元（推定）	Local (estimated)
+最小（推定）	Minimum (estimated)
+{0}部	Division {0}
+自国の	own country's
+その国の	that country's
+その国（リーグを大会で選べないため国で）	that country (its league cannot be chosen as a competition)
+FMを再起動してプラグインが新しくなってから一つにまとめて作る	combined once FM is restarted with the new plugin
+手動フォーカスがカバー	covered by a manual focus
+この国・大会のフォーカスが進行中	a focus on this country or competition is in progress
+（詳しい空き担当がいないので代わり）	 (stand-in, no free scout knows it well)
+上限内で空いている担当がいない	no free scout within the limit
+ウェールズ	Wales
+北アイルランド	Northern Ireland
+アイルランド	Ireland
+{0}：フォーカスを完了にした（{1}）	{0}: focus completed ({1})
+カップ戦は自国のみ	cups only for our own country
+{0}：まとめたフォーカスを作れなかった。次の日付で作り直す	{0}: the combined focus could not be created. Tried again on the next date
+{0}は一つのフォーカスにまとめた	{0} are combined in one focus
+補強の判定から外れた	no longer judged a need
+同じフォーカスが重複している	the same focus exists twice
+今は{0}（{1}）にする	it is now {0} ({1})
+{0}（#{1}）：{2}ので完了にした	{0} (#{1}): completed because {2}
+{0}（#{1}）：完了を送ったがFMではまだ進行中。次の確認でもう一度完了にする	{0} (#{1}): completion sent, but still in progress in FM. Completed again at the next check
+フォーカスの処理は実行中なので今回は飛ばす	Focuses are already being processed, so this round is skipped
+SDを読めていないためフォーカスの確認は次の機会に行う	Focuses are checked next time because the DoF has not been read
+プランナーを読めていないためフォーカスの確認は次の日付で行う	Focuses are checked on the next date because the planner has not been read
+大会・スカウト・予算を読み取れないためフォーカスは変更しない（大会の国{0}、スカウト{1}人、予算{2}）	Focuses stay unchanged because competitions, scouts or budget cannot be read (countries {0}, scouts {1}, budget {2})
+フォーカスを今の規則で作り直すため、アプリが作った{0}件を完了にした	{0} focuses made by the app were completed to be created again under the current rules
+市場調査型 A：継続、ポジション不問、15〜50歳、能力・潜在とも★0.5	Market survey A: ongoing, any position, aged 15–50, ability and potential ★0.5
+計画から外れたアプリのフォーカス{0}件を完了にした：{1}	{0} focuses of the app no longer in the plan were completed: {1}
+フォーカスの確認（{0}）：要補強{1}件{2}{3}{4}	Focus check ({0}): {1} needs{2}{3}{4}
+、市場調査も確認	, market surveys checked too
+、市場調査は3か月ごと（前回 {0}）	, market surveys every 3 months (last {0})
+。次の確認は{0}か月後（新しい要補強が出たらその時）	. Next check in {0} months (earlier if a new need appears)
+。作れなかったものは次の確認で再試行	. Those that could not be created are tried again at the next check
+FMはスタッフの上限と表示しているが、条件付きの継続フォーカス{0}件は作る（結果が届くのは遅くなる可能性）	FM shows the staff at full capacity, but {0} ongoing focuses with conditions are still created (results may come later)
+{0}（継続、{1}={2}）のフォーカスを作成中…	Creating the focus {0} (ongoing, {1}={2})…
+{0}：作成の下書きに地域が残っているか確認できないので作らない	{0}: not created because the draft may still contain areas
+{0}：作成したフォーカスを一覧で確認できない	{0}: the new focus cannot be confirmed in the list
+{0}：作成したフォーカスに条件が付いたと確認できないので完了にした	{0}: completed because the new focus cannot be confirmed to carry its condition
+{0}：作成と条件を確認	{0}: creation and condition confirmed
+重要リーグ（2人担当）	Important league (2 scouts)
+{0}：2人担当のフォーカスを作ったので古い方を完了にした	{0}: a focus with 2 scouts was created, so the old one was completed
+{0}：{1}・{2}の2人担当で作り直した	{0}: created again with 2 scouts, {1} and {2}
+{0}：2人担当で作れなかったので、今のフォーカスのまま	{0}: no focus with 2 scouts could be created, so the current one stays
+{0} のフォーカスを作成中…	Creating the focus {0}…
+作るものがない	Nothing to create
+条件が決まらないので止めた：{0}	Stopped because the conditions cannot be settled: {0}
+枠{0}件に{1}大会を{2}件でまとめる。条件：{3}	{1} competitions grouped into {2} of {0} focuses. Conditions: {3}
+見つからない	not found
+大会番号がない	no competition number
+書き換えできず（{0}）：{1} → 作り直す	Could not be changed ({0}): {1} → created again
+書き換え：{0} → {1}（{2}{3}）	Changed: {0} → {1} ({2}{3})
+スカウトはそのまま	same scouts
+、スカウト：{0}	, scouts: {0}
+完了：{0}	Completed: {0}
+作成できず：{0} → {1}	Not created: {0} → {1}
+作成：{0}（枠を{1}地域で確保、整える：地域 {2}、スカウト {3}）	Created: {0} (room for {1} areas, adjusted: areas {2}, scouts {3})
+{0} #{1}：担当{2}人 {3}（{4}）	{0} #{1}: {2} scouts {3} ({4})
+{0}：変更後のFM担当 {1}	{0}: scouts in FM after the change {1}
+スカウト担当：FMのメモリで見つからない、または監督が複数人にしたフォーカス{0}件はそのまま（{1}）	Scout assignment: {0} focuses stay as they are because they were not found in FM's memory or the manager gave them several scouts ({1})
+スカウト担当：2人に増やす席がないフォーカス（{0}）。2人担当で作り直す	Scout assignment: focuses without room for a second scout ({0}). Created again with 2 scouts
+スカウトの番号がない	no scout number
+担当の付け替えができない：{0}（{1}）	Scouts cannot be reassigned: {0} ({1})
+{0}は{1}の知識 {2}	{0}: knowledge of {1} {2}
+担当の付け替え：{0}{1}	Scouts reassigned: {0}{1}
+スカウトの担当を割り振り直した：{0}件{1}。FMでの担当 {2}	Scout assignment redistributed: {0}{1}. Scouts in FM {2}
+（できなかった {0}件）	 ({0} not possible)
+十分	good
+少し	little
+自国のリーグ	Own country's league
+評判を読めない	reputation unknown
+戦力になる水準に届かない	below the level we need
+格上のリーグで獲得は難しい	stronger league, signings are difficult
+獲得できる範囲、市場の規模が近い	within reach, similar market size
+獲得できる範囲	within reach
+リーグの見立て：{0}リーグを獲得先の候補にした（読んだ{1}リーグ）。2人で見る重要リーグ：{2}	Leagues: {0} leagues chosen as markets ({1} read). Important leagues with two scouts: {2}
+リーグの見立てを読めない：{0}	The leagues cannot be judged: {0}
+自国の{0}部	own country, division {0}
+その国の{0}部：{1}	that country's division {0}: {1}
+スカウトの人数に対して優先度が低い	low priority for the number of scouts
+その国の{0}部	that country's division {0}
+来季補強 	Next: 
+控え補強 	Cover: 
+要補強 	Need: 
+ゴールキーパー	Goalkeeper
+センターバック	Centre Back
+左FB	left FB
+右FB	right FB
+左W	left W
+右W	right W
+右サイドバック	Right Back
+左サイドバック	Left Back
+守備的ミッドフィルダー	Defensive Midfielder
+セントラルミッドフィルダー	Central Midfielder
+攻撃的ミッドフィルダー	Attacking Midfielder
+右ウイング	Right Winger
+左ウイング	Left Winger
+ストライカー	Striker
+要補強フォーカス：{0}はポジションの番号を照合できないため作らない（プランナー{1}）	Need focus: not created for {0} because the position number cannot be matched (planner {1})
+{0}：{1}ため{2}で作り直す	{0}: created again as {2} because {1}
+来季以降の補強になった	it became a need for later seasons
+控えを本職の人数で数えられる	cover can be counted among natural players
+今季の補強で、控えも足りない	it is a need for this season and cover is short too
+要補強フォーカス：条件が決まらないので作らない：{0}	Need focuses: not created because the conditions cannot be settled: {0}
+{0}：{1}に必要なスカウト{2}人を確保できないため保留	{0}: on hold because the {2} scouts needed for {1} are not free
+{0}（{1}）のフォーカスを作成中…	Creating the focus {0} ({1})…
+要補強フォーカスを確認：{0}（#{1}）	Need focus confirmed: {0} (#{1})
+{0}（{1}、{2}歳、{3}）推薦{4}・知識{5}{6}{7}	{0} ({1}, {2}, {3}) recommendation {4}, knowledge {5}{6}{7}
+・スカウト中	, being scouted
+続行	Continue
+スカウト判断	Scouting decision
+スカウトを依頼：	Scouting requested: 
+スカウト依頼に失敗：	Scouting request failed: 
+SDの情報なし（アプリ標準）	no information on the DoF (app standard)
+SDの見方：{0}	How the DoF judges: {0}
+高い	high
+低い	low
+普通	average
+実力判定が{0}：スカウトの星の幅の{1}で見る	Judging ability {0}: he looks at the {1} of the scouts' star range
+上側	upper end
+下側	lower end
+中ほど	middle
+潜在判定が{0}：伸びしろを{1}	Judging potential {0}: room to grow is {1}
+信じる	trusted
+割り引く	discounted
+そのまま見る	taken as it is
+データ分析	Analysing Data
+データ分析が高い：見立ての幅はデータで補える	Analysing data high: data makes up for the width of the estimates
+交渉	Negotiating
+交渉が{0}：{1}	Negotiating {0}: {1}
+獲得の対案は低めから、売却の対案は強気、延長の初回提示は抑える	low counter-offers when buying, bold ones when selling, modest first renewal offers
+相手の条件に寄った対案になる	counter-offers lean towards the other side's terms
+標準の駆け引き	standard bargaining
+意志の強さ	Determination
+意志の強さが{0}：対案・再提示は最大{1}回	Determination {0}: up to {1} counter-offers or new offers
+若手指導	Working With Youngsters
+若手指導が{0}：ユースは{1}	Working with youngsters {0}: youth players are {1}
+1年長く育てる	developed one year longer
+見切りを1年早める	given up on one year earlier
+標準の年齢で見極める	judged at the standard age
+選手獲得	Player recruitment
+選手獲得：{0}	Player recruitment: {0}
+関心が薄い選手も口説く	he persuades players with little interest too
+関心が薄い選手は追わない	he does not chase players with little interest
+人材管理	People Management
+人材管理が{0}：ベテランのスカッドプレイヤーは{1}まで	People management {0}: up to {1} veteran squad players
+3人	3
+2人	2
+人材管理が{0}：性格の懸念は{1}見る	People management {0}: concerns about personality weigh {1}
+軽く	lightly
+重く	heavily
+そのまま	as they are
+順応	Adaptability
+順応が{0}：言語と順応の懸念は{1}見る	Adaptability {0}: concerns about language and settling in weigh {1}
+傾向：{0} → トップチームの獲得は{1}歳まで	Tendency: {0} → first-team signings up to age {1}
+傾向：{0} → 再販価値を重く見る	Tendency: {0} → resale value weighs heavily
+傾向：{0} → 若手の割高は許す	Tendency: {0} → accepts high prices for young players
+傾向：{0} → 若手の余剰はレンタル優先	Tendency: {0} → surplus young players go on loan first
+傾向：{0} → 初回対案を上限から{1}引く	Tendency: {0} → first counter-offer {1} below the limit
+分割払い：予算が足りない時は{0}年の分割{1}	Instalments: over {0} years when the budget is short{1}
+、後の季に回す額は控えめ	, with modest amounts left for later seasons
+期限付移籍の返事：当方の提示に近い条件は受け、重ければ給与率と月額を下げて対案{0}	Replies to loans: terms close to our offer are accepted, heavier ones get a counter-offer with a lower wage share and monthly fee{0}
+（受ける幅は狭め）	 (narrow range of acceptance)
+若手の売却：伸びしろ、自クラブ育成、来季の計画から買い戻しと次回売却の取り分を判断	Selling young players: buy-back and next-sale shares depend on room to grow, club training and next season's plan
+掲載の記録：	Listing records: 
+完全移籍	Permanent transfer
+売り込みできない	Cannot be offered
+希望額がなく、入れ直せない。{0}	There is no asking price and it cannot be set. {0}
+希望額の設定	Asking price set
+{0}移籍リストに希望額がなかった。	{0}There was no asking price on the transfer list.
+希望額の引き下げ	Asking price lowered
+{0}登録の締切まであと{1}日。	{0}{1} days to the registration deadline.
+移籍リストの希望額を確認できない。	The asking price on the transfer list cannot be confirmed.
+市場終了まで{0}日。{1}	{0} days until the window closes. {1}
+クラブへの売り込み	Offered to clubs
+登録枠の調整	Registration slots
+登録枠の調整：{0}：{1}（締切まであと{2}日）	Registration slots: {0}: {1} ({2} days to the deadline)
+期限付移籍で加入中の選手	he is here on loan
+プランナーと負傷状況から必要なGK	he is a needed goalkeeper, given the planner and injuries
+この移籍期間に加入した選手	he joined in this window
+起用か登録をする選手（SDの方針は{0}）	he will be played or registered (DoF's policy: {0})
+SDの判断で掲載を外す：{0}：{1}（{2}）	Removed from the list by the DoF: {0}: {1} ({2})
+移籍リスト掲載	Transfer listing
+掲載を外した	Removed from the list
+。移籍期間の終わりが近い	. The window closes soon
+。代理人に確認しても移籍先が決まらない	. No new club although the agent was asked
+SDの判断で掲載：{0}：{1}{2}	Listed by the DoF: {0}: {1}{2}
+心理戦	Mind games
+トレーニングのハードさ	Training intensity
+威厳	Authority
+SDの固有IDがない	the DoF's unique ID is missing
+FMのメモリを開けない	FM's memory cannot be opened
+SDの能力値の場所が見つからない（FMの版が変わった可能性）	the DoF's attributes were not found (FM's version may have changed)
+SDの能力値を読めない	the DoF's attributes cannot be read
+能力値の並びが一致しない（{0}：画面{1}／メモリ{2}）。ビルドで配置が変わった可能性	the attributes do not line up ({0}: screen {1} / memory {2}). The layout may have changed with the build
+傾向の並びが中継の傾向と一致しない	the tendencies do not match those from the relay
+SDの隠し値：{0}	DoF's hidden values: {0}
+SDの傾向を読めない：傾向による判定なしで進める	The DoF's tendencies cannot be read: judged without them
+トップチーム用にU-24選手と契約する	Signs players under 24 for the first team
+若い監督を雇う	Hires young managers
+クラブと同じ国から監督を雇う	Hires managers from the club's own country
+服装：スーツ	Wears a suit
+創造性を尊重する	Respects creativity
+マンマークを使う	Uses man marking
+オフサイドトラップを使う	Uses the offside trap
+リードを奪ったら引いて守る	Sits back when leading
+控え選手を使う	Uses backup players
+若手を多く獲得し、選手売却による利益を追求	Signs many young players and seeks profit from sales
+トップチーム用にU-22選手と契約する	Signs players under 22 for the first team
+サポーターの意見を考慮	Considers the supporters' opinion
+傾向{0}	Tendency {0}
+SD・テクニカルディレクターがいない	There is no sporting or technical director
+{0}の能力値を読めない	The attributes of the {0} cannot be read
+SDのプロフィールなし	No DoF profile
+　傾向：{0}	   Tendencies: {0}
+設定を読めないので初期値で始める：	The settings cannot be read, so the defaults are used: 
+長期故障中のため獲得対象外	not a target because of a long-term injury
+ERROR 負傷の有無を確認できない。自動提示停止	ERROR It cannot be confirmed whether he is injured. No automatic offers
+ERROR 負傷中、復帰時期を確認できない。自動提示停止	ERROR Injured, return date unknown. No automatic offers
+長期離脱の可能性（{0}）。自動提示停止	Possible long-term absence ({0}). No automatic offers
+ERROR 負傷確認時に選手・セーブを照合できない。自動提示停止	ERROR Player and save cannot be matched during the injury check. No automatic offers
+代役の大会登録が未確認。登録情報の再取得後に判断	The registration of the replacement is unconfirmed. Decided once the registration data is read again
+締切が近く、登録・起用できる同水準の代役が揃わない。現選手を確保し、代役加入後に再評価	The deadline is close and no registrable replacement of the same level is ready. The current player stays until a replacement joins
+登録・起用可能な先発の代役が不足。代役加入後の売却、加入延期または貸し戻しを検討	No starter ready to replace him can be registered and played. Consider a sale after a replacement joins, a delayed move or a loan back
+現契約の週給を再取得後に残留費用を比較	The cost of keeping him is compared once the current wage is read again
+満了まで先発が必要。期限付代役の費用が未確認のため残留	A starter is needed until his contract ends. He stays because the cost of a loan replacement is unknown
+満了まで残留。代役費用£{0}が移籍収入と残り給与の合計£{1}を超える	He stays until expiry. A replacement costs £{0}, more than the fee and remaining wages together £{1}
+{0}の先発{1}枠に既に{2}人の主力待遇（{3}）。追加の先発約束を保留	{0}: {2} players already have starter status for {1} starting places ({3}). No further starter promise
+不満「{0}」	Unhappy: "{0}"
+監督の約束「{0}」	Manager's promise: "{0}"
+{0}（確認 {1}）	{0} (checked {1})
+負傷なし	not injured
+負傷状態未確認（前回 {0} {1}）	injury state unknown (last {0} {1})
+負傷状態未確認（履歴なし）	injury state unknown (no history)
+監督が積極売却に指定	marked "Actively sell" by the manager
+監督が売却不可に指定	marked "Not for sale" by the manager
+FMで期限付移籍で加入中（売却対象外）	here on loan in FM (cannot be sold)
+FMで契約の所属を確認できないため売却保留	sale on hold because his contract club cannot be confirmed in FM
+今季のチームプランナーにいるので、売るのは高額の打診だけ	in this season's team planner, so sold only for a high offer
+今季のチームプランナーにいるので、監督が貸出可にしない限り貸し出さない	in this season's team planner, so not loaned unless the manager makes him available
+監督の指定がオファー次第なので、積極的には売らない（打診があれば判断）	marked "Offers only" by the manager, so not actively sold (decided when an offer comes)
+{0}{1}番手	{0} number {1}
+スカッド能力評価：FMから{0}人分を再取得	Squad ability ratings: {0} players read again from FM
+余剰	Surplus
+レンタル優先	Loan first
+コーチの評価がまだない（加入直後）ので売却対象にしない	not for sale because the coaches have not rated him yet (just joined)
+売却益重視：29歳以上の控えは価値が下がる前に売る	Focus on sale profit: backups aged 29 or over are sold before they lose value
+給与が役割に見合わない	wage out of line with his role
+不満を抱えて士気が低い（退団希望の可能性）	unhappy with low morale (may want to leave)
+移籍リスト入り	Transfer listed
+同じ位置の序列で控えの枠の外	outside the backup places in his position
+士気が低い	low morale
+代わりがいない	no replacement
+来季以降のプランナーに入っていない	not in the planner beyond this season
+プランナーに入っているが契約が先に切れる	in the planner, but his contract ends earlier
+計画に選手なし	no player in the plan
+貸出・契約状況を含めて使える選手がいない	no available player, given loans and contracts
+{0}（層{1}）	{0} (depth {1})
+{0}：{1}（層{2}）	{0}: {1} (depth {2})
+{0}：{1}が{2}へ{3}予定（残り{4}人{5}）	{0}: {1} is due to go to {2} on {3} ({4} left{5})
+、最低{0}人	, at least {0}
+GK：トップチームに{0}人（最低{1}人）	GK: {0} in the first team (at least {1})
+{0}：控え{1}人（目安{2}人、昇格候補込み）	{0}: {1} backups (target {2}, including promotion candidates)
+先発{0}枠に起用可能な主力{1}人{2}{3}	{1} key players for {0} starting places{2}{3}
+（残る選手なし）	 (nobody left)
+{0}は{1}	{0} is {1}
+。{0}は今季プランナーで別の位置の1番手	. {0} is first choice in another position in this season's planner
+。状態未確認{0}人：{1}	. State unknown for {0}: {1}
+・登録未確認	, registration unknown
+・待遇未確認 {0} {1}	, status unknown {0} {1}
+スカッド評価：前回（{0}）のまま。顔ぶれの変化なし（移籍期間は週1回、期間外は月1回）	Squad assessment: unchanged since {0}. Same players (weekly during the window, monthly outside it)
+給与体系：{0}	Wage structure: {0}
+契約：{0} → {1}	Contract: {0} → {1}
+選手ID {0}	player ID {0}
+再編	Rebuild
+補強	Strengthen
+プランナーに候補選手がいない	no candidate in the planner
+昇格・復帰を確認待ち	waiting to confirm promotion or return
+{0}のプランナーで1番手。所属と出場・成長の情報を確認する	First choice in the planner for {0}. Club, playing time and development are checked
+貸出契約終了 {0}。	Loan ends {0}.
+貸出契約終了日未確認。	End of loan unknown.
+昇格・復帰候補	Promotion or return candidate
+{0}のプランナーで1番手。{1}{2}での出場 {3}分、平均評価 {4}。{5}。{6}	First choice in the planner for {0}. {3} minutes for {1}{2}, average rating {4}. {5}. {6}
+{0}の契約がシーズン開始前に満了	the contract of {0} ends before the season starts
+プランナーの1番手が{0}から交代	first choice in the planner changes from {0}
+世代交代を検討	Consider a change of generation
+維持	Keep
+プランナー1番手。補強警告がなく期末まで契約あり	First choice in the planner. No warning, contract runs through the season
+スカッド評価：{0}人（主力{1}、控え{2}、余剰{3}）	Squad assessment: {0} players (key {1}, backup {2}, surplus {3})
+プランナー：補強が必要なポジションなし	Planner: no position needs strengthening
+プランナー：{0}	Planner: {0}
+{0} {1}/{2} {3}（{4}歳、★{5}/{6}）{7}　週給£{8}　価値£{9}　契約{10}（残{11}年）　計画：{12}　売却：{13}{14}{15}	{0} {1}/{2} {3} ({4}, ★{5}/{6}){7}   wage £{8}   value £{9}   contract {10} ({11} years left)   plan: {12}   sale: {13}{14}{15}
+　契約：{0}	   contract: {0}
+主将	Captain
+副主将	Vice-Captain
+短期で延長	Short renewal
+延長する	Renew
+、役員会の上限{0}年	, board limit {0} years
+契約満了日を取得できない	The expiry date cannot be read
+契約満了（現契約を確認）	Contract expired (checking the current one)
+延長しない（監督が積極売却に指定）	No renewal (marked "Actively sell" by the manager)
+延長しない（移籍リスト入り）	No renewal (transfer listed)
+延長しない（退団の懸念）	No renewal (he may want to leave)
+年齢を取得できない	The age cannot be read
+早期、	early, 
+{0}、満了1年以内、短期契約	{0}, expires within 1 year, short contract
+{0}から正式オファー	formal offer from {0}
+他クラブ{0}件が関心	{0} other clubs interested
+{0}引き留め、{1}{2}	{0}keep him, {1}{2}
+、来季1番手	, first choice next season
+、今後の戦力	, part of the future squad
+{0}若手が主力に定着、リーグ出場{1}→{2}試合	{0}young player established as a key player, league appearances {1}→{2}
+{0}好成績と給与の見直し、リーグ{1}試合 平均{2}、同位置の主力より低い週給	{0}good form and wage review, {1} league games, average {2}, paid less than key players in his position
+{0}の経験とリーダーシップ{1}	{0}experience and leadership{1}
+、満了1年以内	, expires within 1 year
+契約が{0}の計画より先に満了{1}	the contract ends before the {0} plan{1}
+、来季1番手の後継候補なし	, no successor for next season's first choice
+来季1番手、後継候補なし、満了1年以内	First choice next season, no successor, expires within 1 year
+延長しない（来季以降の計画外、満了前に売却検討）	No renewal (not planned beyond this season, sale considered before expiry)
+延長しない（来季以降の計画外）	No renewal (not planned beyond this season)
+現契約を維持（編成計画の期間をカバー）	Keep the current contract (covers the squad plan)
+主力を確保、満了1年以内	Secure a key player, expires within 1 year
+主力を確保	Secure a key player
+育成継続、現在能力に対して伸びしろあり	Continue development, room to grow beyond his current ability
+延長しない（給与が役割に見合わない）	No renewal (wage out of line with his role)
+延長しない（編成上の余剰）	No renewal (surplus in the squad)
+満了6か月以内、同じ位置の主力と控えが足りない	Expires within 6 months, and key players or backups are short in his position
+延長しない（満了6か月以内、同じ位置の人数は足りる）	No renewal (expires within 6 months, enough players in his position)
+様子見（控え、起用状況を再評価）	Monitor (backup, playing time assessed again)
+現契約を維持（満了まで{0}年）	Keep the current contract ({0} years left)
+現週給£{0}、{1}	Current wage £{0}, {1}
+スカッド評価の保存：	Saving the squad assessment: 
+スカッド評価：再起動前の評価（{0}）を読み戻した	Squad assessment: the one from before the restart ({0}) was loaded
+スカッド評価の読み戻し：	Loading the squad assessment: 
+。本人：{0}	. Player: {0}
+診断：不満の一覧 {0}人。不満の形：{1}	Diagnosis: list of concerns {0}. Form of concerns: {1}
+選手の状況（FM）：{0}：{1}{2}	Player's situation (FM): {0}: {1}{2}
+。延長許可あり：代理人に聞き直して交渉する（合意・破談はSDの判断）	. Renewal permitted: the agent is asked again and talks go on (the DoF decides)
+。延長は許可されていない：監督の判断待ち	. Renewal not permitted: waiting for the manager's decision
+選手の状況（FM）：{0}：不満・約束の表示が消えた	Player's situation (FM): {0}: the concern or promise is gone
+ベテランのスカッドプレイヤー（性格「{0}」）	Veteran squad player (personality "{0}")
+UEFAチャンピオンズリーグ	UEFA Champions League
+UEFAヨーロッパリーグ	UEFA Europa League
+UEFAカンファレンスリーグ	UEFA Conference League
+SDの契約方針：{0}{1}	DoF's contract policy: {0}{1}
+大規模クラブ。解除金付き契約は自動提示しない	Large club. No automatic offers with release clauses
+解除金と投資額を比較	Release clause weighed against the investment
+。{0}、自クラブ育成の編成目安{1}人	. {0}, target of {1} club-trained players
+国外育成枠に余裕なし	no room for players trained abroad
+国内育成枠	Place for players trained in the country
+国内育成（{0}）	Trained in the country ({0})
+自クラブ育成（{0}）	Trained at our club ({0})
+自クラブ育成（{0}、本人以外に残る見込み{1}人、目安{2}人）	Trained at our club ({0}, {1} others expected to stay, target {2})
+欧州大会	European competition
+ERROR クラブ規模を確認できない。解除条項付き契約は未提示。	ERROR The club's size cannot be confirmed. No offer with a release clause.
+SD方針：大規模クラブのため「{0}」付きでは自動提示しない。解除条項なしで再交渉が必要。	DoF's policy: a large club makes no automatic offer with "{0}". It must be negotiated without a release clause.
+控えに確保（{0}、{1}との能力差は半星以内）	Keep as backup ({0}, within half a star of {1})
+該当者なし	none
+保有選手の残留見込み（期限付加入を除く）。自クラブ育成 {0}。貸出中・復帰予定は別枠。登録資格は別途確認	Players expected to stay (without loans in). Trained at our club {0}. Players on loan and due back are separate. Eligibility is checked separately
+。編成目安{0}人、あと{1}人	. Target {0}, {1} more
+国内育成のみ{0}人／自クラブ育成{1}人	Trained in the country only {0} / trained at our club {1}
+契約満了に備える	Prepare for the end of the contract
+育成枠の代替を検討	Consider a substitute for the club-trained place
+自クラブ育成。{0}。{1}	Trained at our club. {0}. {1}
+期末までに満了	expires by the end of the season
+残留を見込まず集計	not counted as staying
+契約状況を確認	check the contract
+復帰後の起用を検討	Consider playing him after his return
+自クラブ育成。貸出終了予定と保有契約を確認。復帰確定後に人数へ反映	Trained at our club. Check the end of the loan and his contract. Counted once his return is certain
+内部昇格を検討	Consider an internal promotion
+自クラブ育成。{0}。昇格前の人数には含めない	Trained at our club. {0}. Not counted before promotion
+内部昇格・復帰を優先	Internal promotion and returns first
+不足だけで補強枠は増やさない。既存の補強ポジションで元所属の自クラブ育成選手も比較	A shortage alone adds no signing. For existing needs, former club-trained players are compared too
+移籍の送信記録：	Transfer records: 
+買取義務金 	obligation to buy 
+起用の要望なし	No playing time request
+控え程度	Backup level
+カップ戦先発	Starter in cups
+先発クラス	Starter level
+スター待遇	Star status
+起用の要望を確認中	Checking the playing time request
+FMのセーブ・日付が変わった	FM's save or date changed
+{0}、前契約£{1}の{2}倍を希望（通常の移籍は{3}倍）	{0}, wants {2}× his last wage of £{1} (a normal move brings {3}×)
+代理人の回答を確認できない	the agent's reply cannot be confirmed
+選手に加入の意思がない	the player does not want to join
+加入への関心が低い	little interest in joining
+希望週給を比較できない	the requested wage cannot be compared
+希望週給の下限 £{0} が給与枠 £{1} を超える	the lowest requested wage £{0} exceeds the wage room £{1}
+希望週給の下限 £{0} が給与体系を崩す（{1}）	the lowest requested wage £{0} breaks the wage structure ({1})
+希望週給の下限 £{0} が、予算に余裕がある時の控えの上限 £{1}（主力の週給の中央値）を超える	the lowest requested wage £{0} is over the limit for cover while the budget is ample, £{1} (the regulars' median wage)
+、給与体系で上限£{0}（{1}の帯）	, limited to £{0} by the wage structure (band for {1})
+有望	Prospect
+正GKが残るため、控え・カップ戦要員の条件のみ	the first-choice goalkeeper stays, so only backup or cup status is possible
+先発確約はできない。ローテーション以下の条件が必要	no starter promise possible. Rotation or lower is needed
+層の強化でスター待遇は確約しない	no star status for squad depth
+スター選手の希望。チーム全体で最上位になる根拠を確認できない	he wants star status, but being the best in the squad cannot be confirmed
+スター選手の扱いを希望。SDの評価で現在の一番手を上回らない	he wants star status, but the DoF does not rate him above the current first choice
+先発を希望。SDの評価で現在の一番手を上回らない	he wants to start, but the DoF does not rate him above the current first choice
+継続的な出場を希望。編成上は控え	he wants to play regularly, but is planned as backup
+希望週給の上限 £{0} が給与枠 £{1} を超える	the highest requested wage £{0} exceeds the wage room £{1}
+希望する出場機会を確認できない	the playing time he wants cannot be confirmed
+スター選手	Star Player
+希望する出場機会を契約の起用区分に対応づけられない	the playing time he wants matches none of the contract options
+候補に残す	stays a candidate
+希望週給 £{0}〜£{1}{2}、{3}	requested wage £{0}–£{1}{2}, {3}
+出場機会の要望なし（全要望を確認）	no playing time request (all requests checked)
+起用方針に合う	fits the plan for his playing time
+{0}（{1}、{2}歳、{3}）{4}：{5}　評価{6}　知識{7}　週給£{8}　総保有{9}［{10}］	{0} ({1}, {2}, {3}) {4}: {5}   rating {6}   knowledge {7}   wage £{8}   total cost {9} [{10}]
+合意の引き継ぎ	Taking over an agreement
+スカウト報告がない	no scout report
+センター：{0}	Recruitment centre: {0}
+要補強：	Need: 
+市場調査 A：	Market survey A: 
+採用フォーカス：	Recruitment focus: 
+フォーカス{0}件	{0} focuses
+軽い読み取り	quick read
+スカウト情報を照合できない	the scouting data cannot be matched
+スカウト報告を照合できない	the scout report cannot be matched
+全項目	full read
+既存のスカウト報告	existing scout reports
+補強候補（次の見直しは翌月）：{0}人（前回の読み取りを使用{1}、軽い読み取り{2}、全項目{3}）{4}／判定 獲る{5}・背伸び{6}・先にスカウト{7}・見送り{8}{9}／読み取り時間 {10}	Targets (next review next month): {0} (last read used for {1}, quick read {2}, full read {3}){4} / verdicts: sign {5}, ambitious {6}, scout first {7}, pass {8}{9} / reading time {10}
+／入口で除外 {0}	 / excluded at the start {0}
+言語と性格：クラブの国の言語 {0}、知識あり{1}人・知識なしで減点{2}人・選手の言語が未取得{3}人（今回読み足し{4}人）	Language and personality: language of the club's country {0}, {1} speak it, {2} marked down for not speaking it, {3} unknown ({4} read this time)
+以前の候補のスカウト報告	scout reports of earlier candidates
+補強候補：推薦一覧から外れた既存のスカウト報告{0}人を再評価（保存した回答の選手 {1}人）	Targets: {0} existing scout reports no longer in the recommendations assessed again ({1} with saved replies)
+補強候補：保存した読み取り{0}人を読み戻した	Targets: {0} saved reads loaded
+補強候補の保存を読めない：	The saved targets cannot be read: 
+補強候補を保存できない：	The targets cannot be saved: 
+自クラブの選手	already our player
+ポジションが分からない	position unknown
+役員会の年齢の線を超える	over the board's age limit
+オファーを出した：	Offers made: 
+来季以降の補強は今季の補強が済み、予算に余裕がある時だけ	Needs of later seasons are filled only once this season's are done and the budget allows it
+自動獲得の設定、クラブ、日付かセーブが変わった。	The automatic signing setting, club, date or save changed.
+{0}の獲得を保留。{1}	Signing of {0} on hold. {1}
+トップチームの補強を優先し、育成枠のオファーは見送り	No offer for a youth place, the first team comes first
+選手層が足りているため計画外の獲得を保留	Signings outside the plan on hold because the squad is deep enough
+現在の補強計画の対象外	not in the current plan
+出さない（控え）：{0}。昇格候補の評価待ち	No offer (backup): {0}. Waiting for the assessment of promotion candidates
+出さない：{0}。{1}	No offer: {0}. {1}
+出さない（起用・条件）：{0}。{1}	No offer (playing time, terms): {0}. {1}
+出さない（起用・条件）：{0}。チーム全体で最上位になる根拠を確認できない	No offer (playing time, terms): {0}. Being the best in the squad cannot be confirmed
+出さない：{0}。移籍元のクラブ・年齢を確認できない	No offer: {0}. His club or age cannot be confirmed
+オファーの交渉を作れなかった：{0}	The offer could not be set up: {0}
+交渉が開かない：{0}	The talks do not open: {0}
+出さない（ユース）：{0}。FMで編集中	No offer (youth): {0}. Being edited in FM
+移籍の下書きを確認できない：{0}	The transfer draft cannot be confirmed: {0}
+SDの助言（{0}）：{1}	DoF's advice ({0}): {1}
+オファーは出さない（財政）：{0}	No offer (finances): {0}
+出さない（上限）：{0}。FMのSDの助言から移籍金上限を確認できない	No offer (limit): {0}. The fee limit cannot be read from the DoF's advice in FM
+SDの上限（{0}）：{1}	DoF's limit ({0}): {1}
+SDの妥当額（{0}）：{1}	DoF's fair value ({0}): {1}
+助言から読めない。スカウト評価で {0}	not readable from the advice; {0} from the scouts' valuation
+出さない（控え）：{0}。層の強化に使える移籍金上限が未確認	No offer (backup): {0}. The fee limit for squad depth is unconfirmed
+出さない（上限）：{0}。SDの助言も評価額も読めず、上限を決められない	No offer (limit): {0}. Neither advice nor valuation can be read, so no limit can be set
+出さない（予算）：{0}。交渉中の上限の合計{1}＋今回{2}が移籍予算{3}を超え、分割でも収まらない	No offer (budget): {0}. The limits in progress {1} + this one {2} exceed the transfer budget {3}, even in instalments
+出さない（週給）：{0}。想定週給£{1}が枠を超える（{2}）	No offer (wage): {0}. The expected wage £{1} exceeds the wage room ({2})
+移籍金上限と想定週給の概算。ボーナス・代理人報酬は未取得	estimate from fee limit and expected wage. Bonuses and agent fee not read
+移籍金上限と契約下書きの見積もり。その他の条件付き費用は別	estimate from fee limit and contract draft. Other conditional costs are extra
+SDの提案条件を入れられなかった：{0}	The DoF's suggested terms could not be entered: {0}
+FMの既存オファーを確認中：{0}	Checking an existing offer in FM: {0}
+出さない（移籍金）：{0}。{1}	No offer (fee): {0}. {1}
+出さない（予算）：{0}。分割に組み替える下書きの移籍金を確認できないか、上限を超える	No offer (budget): {0}. The fee of the instalment draft cannot be confirmed or exceeds the limit
+出さない（予算）：{0}。下書きの総額 £{1} は分割でも今の予算と来季以降に収まらない	No offer (budget): {0}. The draft's total £{1} does not fit the current and coming budgets even in instalments
+出さない（分割）：{0}。分割払いの下書きを書いて読み戻せない	No offer (instalments): {0}. The instalments written to the draft cannot be read back
+出さない（分割後の移籍金）：{0}。{1}	No offer (fee after instalments): {0}. {1}
+分割払い：{0}。移籍予算の残りに合わせて{1}	Instalments: {0}. {1} to fit the remaining transfer budget
+「オファー」を特定できない（{0}）	The "Offer" button cannot be identified ({0})
+出さない（枠）：{0}は正式オファーが進行中	No offer (slot): {0} already has a formal offer in progress
+獲得オファーの送信記録を保存できない：{0}	The offer record cannot be saved: {0}
+獲得オファーの送信結果が不明：{0}。	Result of the offer unknown: {0}.
+獲得オファーの初回送信を照合待ち：{0}	Waiting to confirm the first offer: {0}
+ユース育成として	as a youth prospect
+先発の強化として	as a stronger starter
+控えGKとして	as backup goalkeeper
+層の強化、{0}	for squad depth, {0}
+SDの条件で	on the DoF's terms
+{0}{1}（{2}）、{3}（総保有コスト{4}、{5}{6}）	{0}{1} ({2}), {3} (total cost {4}, {5}{6})
+移籍金上限を確認できない	the fee limit cannot be confirmed
+下書きの想定総額を確認できない	the draft's expected total cannot be confirmed
+下書きの想定総額 £{0} が上限 £{1} を超える	the draft's expected total £{0} exceeds the limit £{1}
+オファーは出さない：{0}	No offers: {0}
+FMの移籍活動を確認できない。獲得オファーは保留。	FM's transfer activity cannot be confirmed. Offers on hold.
+獲得オファー：{0}は今日は出さない。FMで当アプリの管理外のオファーが進行中（{1}）	Offers: none for {0} today. An offer not managed by this app is in progress in FM ({1})
+今日のオファー処理は{0}秒で区切り、残りは翌日	Today's offers stop after {0} s; the rest follows the next day
+交渉中・再オファー待ち	negotiating or waiting for a new offer
+予算に収まらない	outside the budget
+代理人の条件で見送り	passed over the agent's terms
+代理人の条件が合わない	the agent's terms do not fit
+獲得オファー：{0}{1}は今日は出さない。候補{2}人：{3}	Offers: none for {0}{1} today. Candidates {2}: {3}
+（控え）	 (backup)
+{0} {1}人{2}	{0} {1}{2}
+{0}:{1}:代替候補	{0}:{1}: alternative
+補強計画：{0}（{1}）は交渉中。{2}{3}	Signing plan: {0} ({1}) in talks. {2}{3}
+主力・ローテーション	Key or rotation player
+予算と代理人条件を確認できた完全移籍の代替候補なし	No alternative for a permanent transfer with confirmed budget and agent's terms
+次の完全移籍候補 {0}。現在の予算と代理人条件で検討可能	Next target for a permanent transfer: {0}. Possible with the current budget and agent's terms
+。内部起用可能な選手は未確認	. No player in the club confirmed as an option
+。現有戦力の起用候補 {0}（{1}）	. Options in the current squad: {0} ({1})
+比較できる候補がいない	no comparable candidate
+代理人の条件の確認待ち	waiting to check the agent's terms
+{0} {1}人	{0} {1}
+獲得オファー：{0}は今日は出さない。{1}	Offers: none for {0} today. {1}
+獲得オファー：{0}：{1}はこの移籍期間に交渉決裂。ほかの候補を優先	Offers: {0}: talks with {1} broke down this window. Other candidates come first.
+今期決裂・後回し	Talks failed this window, lower priority
+この移籍期間に決裂した条件のため再提示しない	No repeat of terms that failed this transfer window
+オファーの後に{0}の加入で{1}が埋まったため保留	on hold because {0} joined after the offer and {1} is now filled
+要補強のポジションではない	not a needed position
+負傷の穴埋めは貸出で	injury gaps are filled by loans
+SD見送り	passed by the DoF
+財政で停止中	stopped by the finances
+同じポジションで交渉中	in talks for the same position
+昇格候補の評価待ち	waiting for the assessment of promotion candidates
+背伸びは要補強のポジションだけ	ambitious targets only for positions in need
+先にスカウト	Scout first
+今の予算に収まらない	outside the current budget
+シャドウリストの読み込み：	Loading the shadow list: 
+シャドウリストの保存：	Saving the shadow list: 
+サイドバック	Full Back
+ウイングバック	Wing-Back
+守備的MF	Defensive Midfielder
+セントラルMF	Central Midfielder
+攻撃的MF	Attacking Midfielder
+ウイング	Winger
+サイドハーフ	Wide Midfielder
+ポジション不明	Position unknown
+代理人に未照会	agent not asked yet
+希望週給が週給の余地に収まらない	the requested wage does not fit the wage room
+移籍金の目安を確認できない	the likely fee cannot be confirmed
+層の強化に使える移籍金上限が未確認	the fee limit for squad depth is unconfirmed
+移籍金の目安{0}が上限{1}を超える	the likely fee {0} exceeds the limit {1}
+移籍金の目安{0}が移籍予算を超える	the likely fee {0} exceeds the transfer budget
+総保有コストの上限を超える	exceeds the total cost limit
+獲る	Sign
+背伸び	Ambitious
+判定: {0}人	Verdicts: {0}
+判定: 	Verdicts: 
+FMで無所属を確認。フリー契約の可否は要確認	Unattached according to FM. Check whether a free signing is possible
+契約満了まで6か月以内。事前契約の可否はFMで確認	Contract ends within 6 months. Check in FM whether a pre-contract is possible
+現在故障中	currently injured
+故障履歴{0}件	{0} injuries in his history
+FMの故障情報 {0}	Injury information in FM: {0}
+FMの性格 {0}	Personality in FM: {0}
+長所	Pros
+懸念	Cons
+スカウト所見 {0}	Scout's view: {0}
+移籍活動	Transfer activity
+まだうちの誰もちゃんと見てない	nobody here has watched him properly yet
+情報が薄すぎて判断できない	too little information to judge
+レポートが{0}日前で古い	the report is {0} days old
+市場価値の上限の{0}倍を払う話になってる	the price is {0}× the top of his market value
+市場価値より{0}倍高い	{0}× his market value
+移籍予算の大半を使う	takes most of the transfer budget
+このポジションの採用方針（{0}）から外れる年齢	his age is outside the policy for this position ({0})
+{0}〜{1}歳	{0}–{1}
+先発レギュラー以上の補強で、SDの評価が先発の水準に届かない	a starter or better is needed, and the DoF does not rate him at that level
+先発レギュラー以上の補強で、残る選手に届かない	a starter or better is needed, and he does not reach the players who stay
+能力の見立てに幅がある	the estimate of his ability is wide
+SDの方針（{0}）より年上	older than the DoF's policy ({0})
+再販価値がない（{0}は売却益を重視）	no resale value ({0} values sale profit)
+役員会の目標（{0}）に反する年齢	his age goes against the board's objective ({0})
+役員会の方針（{0}）に反する年齢	his age goes against the board's policy ({0})
+一番手候補	first-choice candidate
+一番手	First choice
+育成	Development
+今の所属で{0}	{0} at his current club
+{0}。うちでは控えで、来ないか出場機会を失って停滞する	{0}. He would be backup here, so he would not come or would stagnate without games
+{0}。うちではローテーションで立場が下がる	{0}. He would lose status in rotation here
+{0}（格上のクラブ）。一番手でなければ移籍の動機が薄い	{0} (stronger club). Little reason to move unless he is first choice
+{0}。育成の立場では出場機会を求められる（貸出も含めて検討）	{0}. As a prospect he would ask for playing time (consider a loan too)
+ベテランのスカッドプレイヤー（性格「{0}」）、短期契約	veteran squad player (personality "{0}"), short contract
+再販価値がなく（{0}歳）、一番手を超える上積みでもない（{1}は売却益を重視）	no resale value at {0}, and no clear step up from the first choice ({1} values sale profit)
+今の契約が残り{0}年（安く獲れる見込み）	{0} years left on his contract (likely to be cheap)
+今いる選手より下で、伸びしろも足りない	below the current players, with too little room to grow
+方針の年齢から外れるし、決定的な上積みでもない	outside the policy's age and no decisive improvement
+そこは足りてる、取る理由が薄い	enough players there, little reason to sign him
+需要のない群で、SDの方針（{0}）より年上	not a needed group, and older than the DoF's policy ({0})
+需要のない群で、再販価値もない（{0}は売却益を重視）	not a needed group, and no resale value ({0} values sale profit)
+需要のない群で、決定的な上積みではない	not a needed group, and no decisive improvement
+SDの方針（{0}）より年上で、決定的な上積みでもない	older than the DoF's policy ({0}) and no decisive improvement
+今の一番手より上	better than the current first choice
+若くて、一番手を超えられる	young and able to pass the first choice
+層が薄いところを埋められる	fills a thin position
+控えとして計算できる	reliable as backup
+性格（{0}）で伸びを期待しにくい	his personality ({0}) makes growth unlikely
+潜在能力が☆4以上	potential of ★4 or more
+今の一番手より上（現在能力の下限で比較）	better than the current first choice (compared at the low end of his ability)
+現在能力の下限を確認できない	the low end of his ability cannot be confirmed
+今季の試合で必要な現在能力★{0}に届かない（下限★{1}）	does not reach the ability ★{0} needed for this season's matches (low end ★{1})
+先発と競える選手も含めて層を厚くする	adds depth, including competition for the starters
+今季も起用でき、将来の一番手を狙える	useful this season and a future first choice
+能力はまだ不明だが推薦が高い	ability unknown, but highly recommended
+能力が不明で推薦も高くない	ability unknown and not highly recommended
+先発レギュラー以上の補強で、見込みでも先発の水準・残る選手に届かない	a starter or better is needed, and even at best he reaches neither that level nor the players who stay
+見込みでも今の2番手に届かない	even at best he does not reach the current second choice
+需要のない群で、一番手を超える見込みもない	not a needed group, and unlikely to pass the first choice
+採用方針の年齢から外れ、決定的な上積みでもない	outside the policy's age and no decisive improvement
+評価額の下限でも移籍予算を超える	even the low end of his valuation exceeds the transfer budget
+一番手を超える見込み	likely to pass the first choice
+伸びしろで一番手を超える見込み	likely to pass the first choice with growth
+需要のある群を埋められる見込み	likely to fill a needed group
+スカウト情報取得時に掲載を確認	listing confirmed when the scouting data was read
+先発レギュラーがいない位置の先発候補	starting candidate in a position without a regular starter
+フォワード	Forward
+センターフォワード	Centre Forward
+同位置・同役割	same position and role
+同役割	same role
+同役割に比較対象がなく現週給を上限にする	nobody comparable in the same role, so the current wage is the limit
+{0}の週給中央値£{1}	median wage for {0} £{1}
+、SD評価額が比較対象より低い分を下げる	, lowered for a DoF's valuation below the comparison
+、SD評価額が比較対象より高い分を上げる	, raised for a DoF's valuation above the comparison
+{0}、{1} → 上限£{2}	{0}, {1} → limit £{2}
+{0}{1}人の週給 中央値£{2}・最高£{3}、上限£{4}	{0}: wages of {1} players, median £{2}, highest £{3}, limit £{4}
+{0}の週給の帯なし	no wage band for {0}
+合意済み	agreed
+自動交渉停止（{0}）	Automatic talks stopped ({0})
+{0}。既存の提示はFMで確認。	{0}. Check the existing offer in FM.
+層の強化（{0}：{1}）	Squad depth ({0}: {1})
+{0}の起用条件は{1}。	Playing time for {0}: {1}.
+一番手を獲る（{0}：{1}）	Sign a first choice ({0}: {1})
+一番手の格上げ：{0}を一番手として獲り、今の一番手は控えに回る。	Upgrade the first choice: sign one for {0} and move the current one to backup.
+先発を獲る（{0}：{1}）	Sign a starter ({0}: {1})
+{0}を先発として獲る。	Sign a starter for {0}.
+計画がない	there is no plan
+対象の移籍期間が変わった	the transfer window changed
+移籍期間が始まった	the window opened
+補強の対象ポジションが変わった	the needed positions changed
+交渉中の補強が変わった	the signings in talks changed
+月が替わった	a new month began
+理由の表示を変えた	the wording of the reasons changed
+今季の先発{0}枠に対し起用候補{1}人{2}。先発が{3}人不足する見込み	{1} candidates for {0} starting places this season{2}. {3} starters are likely to be missing
+（うち退団リスク{0}人）	 ({0} of them may leave)
+{0}は実質1人で控えがいない	only 1 effective player for {0}, no backup
+控えがいない	no backup
+主力の年齢が高い	key player getting old
+主力の契約が1年以内	key player's contract ends within 1 year
+主力に退団の可能性	key player may leave
+{0}の退団で自クラブ育成が目安を下回る。昇格・復帰も検討	when {0} leaves, club-trained players fall below the target. Promotions and returns are considered
+主力が長期離脱	key player out long-term
+来季以降の主力の補強になる	strengthens the key players of later seasons
+先発候補の状態を再確認中。代替候補の調査を継続	the state of the starting candidate is checked again. The search for alternatives goes on
+補強の優先対象が残っているため、計画外の獲得を保留	signings outside the plan on hold because priority positions remain
+退団補充に必要な現在能力を確認できない	the ability needed to replace the departure cannot be confirmed
+現在の補強計画の対象外で選手層が足りているため保留	on hold because it is outside the plan and the squad is deep enough
+移籍期間の計画：移籍期間を読めないため作らない	Transfer plan: not created because the window cannot be read
+移籍期間の計画：財政を読めないため前の案のまま	Transfer plan: the last one stays because the finances cannot be read
+起用も登録もしない放出対象	to be released, neither played nor registered
+予算	Budget
+今の移籍期間	current window
+次の移籍期間	next window
+移籍予算 {0}、週給の余地 {1}/週。放出予定のSD評価額の合計 {2}（入金が確定するまで予算に入れない）{3}	Transfer budget {0}, wage room {1}/week. DoF's valuation of planned departures {2} (not in the budget until paid){3}
+。今は補強を止める：{0}	. Signings are stopped for now: {0}
+獲得	Signing
+優先{0}：{1}	Priority {0}: {1}
+放出優先	Departures first
+来季以降の補強（余裕があるので検討）	For later seasons (considered because there is room)
+来季以降：保留	Later seasons: on hold
+負傷中の穴埋め	Cover for an injury
+補強候補を検討	Look for candidates
+登録締切日。登録枠が要る獲得は保留。	Registration deadline day. Signings that need a slot are on hold.
+。今季の補強が済み、予算に余裕がある時だけ獲る	. Only once this season's needs are filled and the budget allows it
+補強なし	No signings
+オファーを出さない	No offers
+プランナーに補強が必要な位置がない	no position in the planner needs strengthening
+放出	release
+掲載中	Listed
+代理人に当たる（決まらなければ掲載）	Ask the agent (listed if nothing is settled)
+代理人に当たって売り先を探す	Ask the agent to find a buyer
+クラブへ売り込む（決まらなければ掲載）	Offer to clubs (listed if nothing is settled)
+クラブへ売り込む（掲載はしない）	Offer to clubs (not listed)
+SDの売却方針が積極売却	DoF's policy: actively sell
+掲載中（打診があれば売る）	Listed (sold if an offer comes)
+打診があれば売る	Sold if an offer comes
+{0}。出すと同じ位置の人数が足りなくなる	{0}. Without him his position would be short
+SDの売却方針が売却推奨	DoF's policy: sale recommended
+出場機会のある貸出を受ける	Accept a loan with playing time
+育成のための貸出	loan for development
+契約	Contract
+移籍期間の計画を作成	Transfer plan created
+移籍期間の計画を改定	Transfer plan revised
+{0}：{1}〜、予算{2}、順位 {3}、放出予定{4}人（うち掲載中{5}人）	{0}: from {1}, budget {2}, order {3}, planned departures {4} ({5} listed)
+移籍期間の計画	Plan for the transfer window
+作成	created
+改定	revised
+移籍期間の計画：見直した（{0}）。次の見直しは翌月	Transfer plan: reviewed ({0}). Next review next month
+作り直しの指示	recreation ordered
+トップチーム昇格候補	first-team candidate
+育成レンタル	youth loan
+育成継続	keep developing
+ユース評価：	Youth assessment: 
+ユース評価：現在のFMロードに一致するデータを確認中	Youth assessment: waiting for data that matches the current FM load
+FMユースインテーク：{0}人／{1}	FM youth intake: {0} players / {1}
+ユース評価：トップチームの評価待ち	Youth assessment: waiting for the first-team assessment
+コーチの潜在評価なし	no rating of his potential by the coaches
+（SDの見方：育成は{0}歳まで）	 (DoF: development up to age {0})
+今の実力がトップチームの18番手（{0}★）以上	already at the level of the first team's 18th man ({0}★) or better
+自クラブ育成が不足。今季のプランナー掲載、トップチーム18番手と半星以内で控え候補	Club-trained players are short. In this season's planner and within half a star of the 18th man, so a backup candidate
+SDの見る潜在{0}★がトップチームの主力水準（{1}★）、試合経験のため貸出{2}	Potential of {0}★ in the DoF's eyes is first-team level ({1}★). Loan for match experience{2}
+SDの見る潜在{0}★がトップチームの18番手水準（{1}★）以上、クラブで育てる{2}	Potential of {0}★ in the DoF's eyes is at least the level of the 18th man ({1}★). Developed at the club{2}
+SDの見る潜在{0}★がトップチームに届かない{1}	Potential of {0}★ in the DoF's eyes does not reach the first team{1}
+若く、潜在がまだ読み切れない	young, his potential is not clear yet
+ユース（{0}）	Youth ({0})
+ユース評価：{0}人（{1}）{2}	Youth assessment: {0} players ({1}){2}
+／{0}：{1}（{2}、{3}歳、潜在{4}★）	 / {0}: {1} ({2}, {3}, potential {4}★)
+ユース契約：FM満了日を確認 {0}人、6か月以内 {1}人	Youth contracts: expiry confirmed in FM for {0}, {1} within 6 months
+残留に向けた契約確認	check the contract to keep him
+満了で放出を検討	consider releasing him at expiry
+満了前に再評価	assess again before expiry
+ユース契約：{0}（{1}、{2}歳）、FM満了日 {3}、{4}	Youth contract: {0} ({1}, {2}), expiry in FM {3}, {4}
+{0}（{1}、{2}歳、潜在{3}★）	{0} ({1}, {2}, potential {3}★)
+延長しない（ユース、満了で放出）	No renewal (youth, released at expiry)
+様子見（ユース、満了前に再評価）	Monitor (youth, assessed again before expiry)
+延長する（ユース、満了6か月以内、{0}）	Renew (youth, expires within 6 months, {0})
+現週給£{0}、ユースの週給の中央値£{1}を基準	current wage £{0}, based on the median youth wage £{1}
+読めない	cannot be read
+できなかった	not possible
+できない	not possible
+確認できない	cannot be confirmed
+上限を超える	over the limit
+未完了	not completed
+国内カップ戦要員	Domestic Cup Player
+カップ戦	Cups
+先発	Starter
+正GK	First-Choice Goalkeeper
+控え	Backup
+守備的	Defensive
+セントラル	Central
+攻撃的	Attacking
+センターハーフ	Central Midfielder
+トップ下	Attacking Midfielder
+売却による利益	Profit from sales
+多くの若手選手と契約	Signs many young players
+若手との契約に大金	Pays large sums for young players
+有望選手を期限付移籍	Loans out prospects
+倹約家	Frugal
+{0}万	{0}0K
+{0}人	{0}
+{0}秒	{0} s
+{0}歳	aged {0}
+{0}日	{0} days
+{0}回	{0} times
+{0}年	{0} years
+{0}か月	{0} months
+および	 and 
+残り{0}日	{0} days left
+残り {0} 日	{0} days left
+{0}日後に再開	reopens in {0} days
+地域クリア {0}	areas cleared {0}
+地域「{0}」が選択肢にない	area "{0}" is not among the options
+地域 {0}	area {0}
+スカウト「{0}」がいない	scout "{0}" is not there
+スカウト {0}/{1}	scouts {0}/{1}
+他フォーカスの結果を含む {0}	results of other focuses included {0}
+名前 {0}	name {0}
+条件を書き込めなかった	the conditions could not be written
+条件を書き込めなかった（作成していない）	the conditions could not be written (not created)
+作成前の確認で条件がずれていた（作成していない）	the conditions differed in the check before creation (not created)
+NG（役割なしで作る）	NG (created without a role)
+{0}: 「{1}」がリストにない（役割なしで作る）	{0}: "{1}" is not in the list (created without a role)
+ポジション不問 {0}	any position {0}
+地域	areas
+登録リストの上限	squad list limit
+同対象選手の試合登録上限	matchday limit for those players
+EU・EEA・協定国の対象外選手の契約上限	contract limit for players from outside the EU, EEA and treaty countries
+試合エントリー人数の上限	matchday squad limit
+試合エントリーの外国籍枠	foreign places in the matchday squad
+ホームグロウン登録の推奨人数	recommended home-grown players
+非EU等の所属枠	places for non-EU players
+ホームグロウンの最低人数	minimum of home-grown players
+トップチームの登録上限	first-team registration limit
+国内育成の最低人数	minimum trained in the country
+出場登録の全体上限	overall registration limit
+リーグ3のプロ契約上限	professional contract limit in Ligue 3
+リストAの上限	List A limit
+フルタイムのプロ契約最低人数	minimum of full-time professional contracts
+ドイツ国籍の最低人数	minimum of German nationals
+クラブ育成枠	places for club-trained players
+クラブ育成の最低人数	minimum of club-trained players
+クラブアイコン選手を除いた23歳以上の上限	limit of players aged 23 or over, without club icons
+イタリア国内育成枠	places for players trained in Italy
+23歳以上の登録上限	registration limit of players aged 23 or over
+Jリーグ {0}大会概要	J.League {0} competition outline
+フランス {0}プロ規約	France {0} professional rules
+{0}大会規則	{0} competition rules
+{0}ハンドブック	{0} handbook
+{0}公式登録リスト	{0} official registration lists
+FMの大会ルール {0}	FM's competition rules {0}
+{0}（{1}承認）	{0} (approved {1})
+{0}規約	{0} rules
+{0}版	{0} edition
+残り{0}年	{0} years left
+照会対象 {0}人、加入意思あり {1}人、比較候補 {2}人（オファー対象 {3}人、待ち {4}人、要調整 {5}人、シャドウ {6}人）	{0} to ask, {1} willing to join, {2} to compare ({3} for an offer, {4} waiting, {5} to adjust, {6} shadow)
+加入の意思なし {0}人、代理人なし {1}人、その他の回答未確認 {2}人	{0} not willing, {1} without agent, {2} other replies unknown
+SD　	DoF   
+アプリの表示言語：英語	App display language: English
+アプリの表示言語：日本語	App display language: Japanese
+表示言語の切り替え	Switch the display language
+条件の追加一覧に必要な条件がない	a needed condition is missing from FM's list
+条件を追加できたと確認できない	could not confirm that the conditions were added
+作成の下書きに必要な条件だけが付いていると確認できない	could not confirm that the draft has exactly the needed conditions
+条件の選択肢に必要な値がない	a needed value is missing from the choices of a condition
+FMはスタッフの上限と表示しているが、{0}は作る（結果が届くのは遅くなる可能性）	FM shows the staff at full capacity, but {0} is created (results may arrive later)
+{0}（継続。契約残り1年・契約満了・未契約・移籍可・期限付移籍可のどれか）のフォーカスを作成中…	Creating the focus {0} (Ongoing; any of: 1 year left, contract expired, unattached, transfer listed, loan listed)…
+{0}：フォーカスを完了にした（{1}に入っている）	{0}: focus completed (now part of {1})
+潜在は不問。★4以上で加点	Potential: any. ★4 or more raises priority
+現能力　先発★{0}・控え★{1}・来季★{2}　／　潜在不問（★4以上は優先度＋1）	Current ability: starters ★{0}, cover ★{1}, next season ★{2}   /   any potential (★4 or more: priority +1)
+優先度＋1　潜在能力★4以上（SDの推定）	Priority +1   potential ★4 or more (DoF estimate)
+優先度＋{0}　SDの獲得傾向に合致	Priority +{0}   fits the DoF's signing tendencies
+FMのゲームモジュールを確認できない	Could not identify the FM game module
+{0}（{1}）現能力★{2}・潜在{3}で作成中…	Creating {0} ({1}) with current ability ★{2}, potential {3}…
+不問	any
+先発補強に必要な現能力の下限★3を確認できない	the current ability of ★3 needed for a starter cannot be confirmed
+能力の検索条件が変わった	the ability conditions changed
+補強の優先度が変わった	the priority of the need changed
+国内を拠点とする選手と契約する	Sign domestic-based players
+若手との契約に大金を費やす	Spend on youth signings
+多くの若手選手と契約する	Sign many youth players
+選手1人に多くの予算を費やす	Use budget on one player
+大人数のトップチームを抱える	Have a large senior squad
+優先度の低いカップ戦に若手選手を起用する	Use young players in low priority cups
+控えのゴールキーパーを選択する	Select a substitute Goalkeeper
+早々に戦術を変更する	Make early tactical changes
+好みの戦術に選手をはめる	Fit players into preferred tactic
+ターゲットフォワードを使う	Use Target Forward
+カウンター攻撃を使う	Use counter-attacks
+代表チームに国内選手を選出する	Select domestic players for National Team
+下位リーグ所属選手と契約する	Sign lower league players
+レンタル移籍市場を利用する	Use loan market
+経験豊富な監督を雇う	Hire an experienced Manager
+外国籍の監督を雇う	Hire a foreign Manager
+クラブ内から監督を登用する	Hire a Manager from within the club
+元選手を監督として雇う	Hire a former player as Manager
+同胞を監督に雇う	Hire a compatriot as Manager
+セットプレイに頼る	Rely on set pieces
+トップチームの移籍・契約を担当するスポーツディレクターを雇う	Hire Director of Football for first team transfers and contracts
+ユースチームの移籍・契約を担当するスポーツディレクターを雇う	Hire Director of Football for youth team transfers and contracts
+ジェスチャー： 観客を盛り立てる	Gesture: Gets Crowd Going
+ジェスチャー： 審判団に抗議する	Gesture: Argues With Officials
+ジェスチャー： 静かに座る	Gesture: Sits Quietly
+ジェスチャー： テクニカルエリアを歩き回る	Gesture: Roams Technical Area
+ジェスチャー： スタンドに座る	Gesture: Sits In Stands
+服装： トレーニングウェア	Attire: Tracksuit
+服装： カジュアル	Attire: Casual
+アシスタントマネージャーを置かずに運営する	Operate without an Assistant Manager
+前払い	Pay fees upfront
+知名度重視の契約を目指す	Target high-profile signings
+昇格の場合、大幅な昇給を提示	Offer high Promotion wage percentage increases
+降格の場合、大幅な減給を提示	Offer high Relegation wage percentage decreases
+下位リーグで働く意欲あり	Have a willingness to work in the lower leagues
+国内カップ戦では、トップチーム以外のゴールキーパーを使用	Use non-first team goalkeeper for domestic cup games
+移籍予算に関して倹約家	Be frugal with the transfer budget
+大陸カップ戦では、トップチーム以外のゴールキーパーを使用	Use non-first team goalkeeper for continental cup games
+セカンドチームの選手として契約する	Sign players for the second team
+有望選手を期限付移籍させる	Loan out hot prospects
+アナリストを利用しない	Doesn't use Analysts
+リーグ戦より国内カップ戦を優先	Prioritise domestic cups over league
+リーグ戦より大陸カップ戦を優先	Prioritise continental cups over league
+守備ラインを上げる	Holds a high defensive line
+クロスを使う	Uses crosses
+アンダーラップを狙う	Looks for underlap
+オーバーラップを狙う	Looks for overlap
+エリア内までボールをつなぐ	Works the ball into the box
+後ろから組み立てる	Plays out of defence
+対戦相手をインサイドに追い込む	Force Opposition to Play Inside
+サイド攻撃重視	Focuses play down the flanks
+激しいプレスを使う	Uses intense pressing
+カウンタープレスを使う	Uses counter-pressing
+クロス阻止を狙う	Tries to prevent crosses
+セットプレイコーチに委任	Delegates to a Set Piece Coach
+インサイドキックが得意なウィングを起用	Use inside footed wingers
+買い戻し条項を使用	Use buyback clauses
+ユーティリティープレーヤーと契約	Sign versatile players
+チームに経験豊富なリーダーがいる	Have experienced leaders in squad
+伸びしろのある若手を優先し、青田買いの予算を増やす	young players with room to grow first, more money for prospects
+青田買いの予算を増やす	more money for prospects
+国内クラブの選手を加点	players at clubs in the same country gain points
+下位リーグの選手を加点	lower-league players gain points
+知名度の高い選手を加点	well-known players gain points
+複数の位置をこなす選手を加点	players who cover several positions gain points
+性格の良いベテランを加点し、枠の空きがある間は年齢の方針から外す	veterans of good character gain points and are exempt from the age policy while a veteran's place is open
+1人に予算の大半を使うことを許す	accepts spending most of the budget on one player
+控えの補強は期限付移籍を先に探す	looks for loans first when signing cover
+若手の売却で買い戻しを広く求める	asks for a buy-back on more sales of young players
+移籍金は頭金を多くし、後の季に残さない	pays more of a fee up front, leaves less for later seasons
+見立ての幅をデータで補わない	does not use data to narrow the scouts' range
+再販価値を重く見る	resale value weighs heavily
+若手の割高は許す	accepts high prices for young players
+若手の余剰はレンタル優先	surplus young players go on loan first
+傾向：{0} → {1}	Tendency: {0} → {1}
+国内クラブの選手	Plays for a club in the same country
+下位リーグの選手	Lower-league player
+知名度の高い選手	Well-known player
+複数の位置をこなす選手	Covers several positions
+経験豊富なリーダー	Experienced leader
+優先度{0}　{1}（SDの傾向）	Priority {0}   {1} (DoF's tendencies)
+優先度－{0}　SDの獲得傾向に合わない	Priority -{0}   does not fit the DoF's signing tendencies
+完全移籍を優先し、期限付移籍は代替手段にする	Prefer permanent transfers and use loans as a fallback
+該当する獲得候補を減点	Lower the priority of matching candidates
+所属クラブの国とリーグ	the clubs' countries and leagues
+知名度	reputation
+SDの傾向の確認：{0}を読めない。加点なしで進める	DoF's tendencies: {0} cannot be read; no points given
+SDの傾向の確認：{0}を{1}人分読んだ	DoF's tendencies: read {0} for {1} players
+先発待遇{0}人、先発{1}枠に同時起用可能{2}人	{0} with a starter's playing time, {2} of {1} starting places can be filled at once
+。控え{0}人（{1}）	. Backups: {0} ({1})
+{0}は{1}に配置	{0} plays as {1}
+{0}は負傷状態未確認	{0}: injury state unknown
+{0}は負傷中	{0} is injured
+{0}は登録未確認	{0}: registration unknown
+{0}は登録対象外・未登録	{0} cannot be registered
+{0}は別枠の候補	{0} is wanted in another place
+。状態未確認 {0}	. State unknown: {0}
+{0}：控え0人（目安1人、昇格候補込み）	{0}: no backup (target 1, including promotion candidates)
+プランナーを読み直せないため前の内容で作った	The planner could not be read again, so the plan uses what was read before
+。一覧にいるトップチーム外の{0}人は入れ替えられるので数えない	. {0} players outside the first team are on the list; they can be swapped out and are not counted
+カップ戦での先発の要望を判断できない	his wish to start in cups cannot be judged
+約束の内容を読めない	the promise he asks for cannot be read
+約束「{0}」を判断できない	the promise "{0}" cannot be judged
+獲得後すぐの貸出を希望。戦力として獲る方針と合わない	he wants to be loaned out straight away, but he is wanted for the squad
+{0}での起用の約束を希望。獲る位置と違う	he wants a promise to play as {0}, not the position he is wanted for
+FMの移籍活動：{0}人のオファーを読めない。その選手だけ見送り、次の日付でやり直す。	FM transfer activity: the offers for {0} player(s) cannot be read. Only they are left out, to be tried again on the next date.
+FMの移籍活動を確認できない。期限付移籍の打診は次の日付でやり直す。	FM's transfer activity cannot be confirmed. Loan enquiries will be tried again on the next date.
+FMの移籍活動を確認できない。獲得オファーは次の日付でやり直す。	FM's transfer activity cannot be confirmed. Offers will be tried again on the next date.
+。対案を出せず、条件が基準（{0}）に届かないため見送り	. No counter-offer is possible and the terms miss the standard ({0}), so it is rejected
+。対案を出せず、条件が基準（{0}）に届かないため見送り（{1}）	. No counter-offer is possible and the terms miss the standard ({0}), so it is rejected ({1})
+起用は先発以上	a starting role or better
+起用・給与負担 両方{0}％以上	playing time, both wage shares {0}% or more
+給与負担{0}％以上、買取はSDの売却下限以上	wage share {0}% or more, purchase at the DoF's minimum sale price or more
+処理中に日付か設定が変わった	the date or a setting changed meanwhile
+FMの貸出条件（起用・給与負担）を読めない	FM's loan terms (playing time, wage share) cannot be read
+FMの起用の選択肢から先発レギュラーを選べない（現在 {0}）	Regular Starter cannot be chosen from FM's playing time list (now {0})
+起用を先発レギュラーにしたがFMに反映されない（現在 {0}）	the playing time was set to Regular Starter but FM does not show it (now {0})
+未送信。{0}	Not sent. {0}
+未送信。FMのオファーの種類を期限付移籍にできない	Not sent. The offer cannot be made a loan in FM
+未送信。FMの買取条項の欄を読めない	Not sent. FM's purchase clauses cannot be read
+未送信。FMの下書きに買取条項が{0}件ある	Not sent. FM's draft has {0} purchase clause(s)
+確定したがFMに反映されない（現在 {0}）。	Confirmed, but FM does not show it (now {0}).
+確定したがFMに反映されない（現在 {0}、希望額 £{1}）。	Confirmed, but FM does not show it (now {0}, asking price £{1}).
+掲載なし	not listed
+状態を読めない	status unreadable
+別の指定	another status
+{0}{1}）が無く、取り下げを確認。次の候補へ進む	{0}{1}) is gone and was withdrawn. Moving on to the next target
+FMの記録で成立を確認	completion confirmed in FM's record
+FMの記録で不成立を確認	failure confirmed in FM's record
+{0}（FMの移籍活動から消えたことを確認）	{0} (confirmed as gone from FM's transfer activity)
+TransferRoom：{0}。{1}、給与負担 {2}／{3}、買取なし	TransferRoom: {0}. {1}, wage share {2} / {3}, no purchase
+打診をFMが受理	the offer was accepted by FM
+指定なし	not set
+交渉：{0}（{1}）：監督が出したオファーをSDが引き継いで交渉する。{2}	Talks: {0} ({1}): the DoF takes over the bid the manager made and negotiates it. {2}
+交渉：監督のオファー（{0}、#{1}）を引き継げない：{2}。次の確認でやり直す	Talks: the manager's bid ({0}, #{1}) cannot be taken over: {2}. Tried again at the next check
+監督の提示 {0}、移籍金の上限 {1}、{2}	the manager's bid {0}, fee limit {1}, {2}
+移籍金の上限 {0}、{1}	fee limit {0}, {1}
+獲得契約：{0}（{1}）：SDが引き継いだが交渉を打ち切る（{2}）。{3}	Signing contract: {0} ({1}): taken over by the DoF, but talks are broken off ({2}). {3}
+{0}、週給の上限£{1}。{2}	{0}, wage limit £{1}. {2}
+{0}、週給の上限£{1}（希望£{2}より下。{3}の給与の帯と週給の余地から）。{4}	{0}, wage limit £{1} (below the requested £{2}, from the wage band for {3} and the wage room). {4}
+相手クラブを読めない	the selling club cannot be read
+交渉の宛先を作れない	the talks cannot be addressed
+移籍金の上限を決められない	no fee limit can be set
+記録を保存できない	the record cannot be saved
+基準戦術	Base tactic
+補強判定 全{0}戦術（{1}）	Recruitment across {0} tactics ({1})
+プランナー：基準 {0}、補強判定 {1}	Planner: base {0}, recruitment across {1}
+プランナー：基準戦術を保存できない	Planner: could not save the base tactic
+プランナー：戦術一覧を取得できない	Planner: could not read the tactics
+プランナーを読み直せないため前の計画を維持	Could not reload the planner. Kept the previous plan.
+プランナー差分	Planner changes
+プランナー差分：	Planner changes: 
+プランナー差分：{0}枠変更、{1}ms	Planner: {0} changed slots in {1} ms
+プランナー差分：読み取れないため前回の内容を維持	Could not read planner changes. Kept the previous plan.
+優先度＋{0}　SDが獲得したい年齢	Priority +{0}   the age the DoF likes to sign
+優先度－{0}　希望週給が控え候補の中央値 £{1} を上回る	Priority -{0}   asks more than the middle cover candidate (£{1})
+22歳未満を加点	players under 22 gain points
+24歳未満を加点	players under 24 gain points
+優先度－{0}　SDが獲得したい年齢に合わない	Priority -{0}   outside the age the DoF likes to sign
+傾向：強度が高い獲得傾向に合わない選手を減点	Tendency: players who do not fit his strong signing tendencies lose points
+国外クラブの選手	Plays for a club abroad
+1部リーグの選手	Top-division player
+知名度の高くない選手	Not a well-known player
+位置が1つの選手	Covers one position
+ローンバック	Loan back
+ローンバックの要求：「{0}」→ {1}（{2}）	Loan-back request: "{0}" → {1} ({2})
+ローンバックの要求：「{0}」の選手を特定できない。FMで確認	Loan-back request: the player in "{0}" cannot be identified. Check in FM
+青田買いの選手のため承諾	accepted, signed for development
+青田買いではないため拒否	refused, not signed for development
+獲得の合意が変わったため要補強を読み直した：{0}	Needs read again after a change in agreed signings: {0}

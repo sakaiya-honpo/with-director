@@ -1,0 +1,13 @@
+<Project>
+  <!-- one version for the app and the plugins -->
+  <PropertyGroup>
+    <Version>0.9.35</Version>
+    <Product>with Director</Product>
+    <Authors>堺屋本舗 (sakaiyahonpo)</Authors>
+  </PropertyGroup>
+  <!-- The compiler writes the source folder into the dll and pdb, and stack traces repeat it: a neutral name instead of
+       the builder's user folder -->
+  <PropertyGroup>
+    <PathMap>$(MSBuildThisFileDirectory)=/src/</PathMap>
+  </PropertyGroup>
+</Project>

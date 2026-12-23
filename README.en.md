@@ -88,6 +88,10 @@ The zip is made in `dist`.
 The app's texts are written in Japanese in the source; their English is in `WithDirector/texts-en.tsv`. Corrections are welcome.
 Research functions are not in the normal build. Build the plugins with `-p:Research=true` to include them.
 
+## Support the development
+
+You can leave a tip on [Ko-fi](https://ko-fi.com/sakaiyahonpo). Tips are optional and do not change what the app can do.
+
 ## Licence
 
 Author: 堺屋本舗 (sakaiyahonpo)
